@@ -1,0 +1,38 @@
+# Classifies the narrative sample with Claude, scores both classifiers against the gold labels
+# (if present) and re-runs the analysis. Needs the ANTHROPIC_API_KEY repository secret.
+name: llm-classify
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Classify only the first N reports (blank = all)"
+        required: false
+permissions:
+  contents: write
+concurrency: pipeline
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -e .
+      - name: Classify with Claude
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m wearables.llm ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - name: Evaluate against gold labels
+        run: |
+          if [ -f data/labels/gold.csv ]; then python -m wearables.evaluate; else echo "No gold labels yet"; fi
+      - name: Analyze
+        run: python -m wearables.analyze
+      - name: Commit outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/processed reports
+          git commit -m "LLM classification results [skip ci]" || echo "No changes"
+          git pull --rebase
+          git push

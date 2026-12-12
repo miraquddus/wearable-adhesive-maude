@@ -8,6 +8,7 @@ on:
     paths:
       - "src/wearables/config.py"
       - "src/wearables/collect.py"
+      - "src/wearables/openfda.py"
       - ".github/workflows/pipeline.yml"
 permissions:
   contents: write

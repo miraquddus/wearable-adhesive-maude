@@ -11,7 +11,7 @@ import urllib.request
 from typing import Any
 
 BASE = "https://api.fda.gov/device/event.json"
-SAFE = ':"+[]()'
+SAFE = ':"+[]'  # parentheses are percent-encoded; some firewalls reject them raw
 
 
 class OpenFDAClient:
@@ -39,6 +39,9 @@ class OpenFDAClient:
             except urllib.error.HTTPError as err:
                 if err.code == 404:  # openFDA returns 404 when nothing matches
                     return {"meta": {"results": {"total": 0}}, "results": []}
+                if err.code in (400, 403):
+                    body = err.read()[:300].decode("utf-8", "replace") if err.fp else ""
+                    raise RuntimeError(f"openFDA {err.code} for {url}: {body}") from err
                 if err.code in (429, 500, 502, 503) and attempt < 4:
                     time.sleep(2 ** attempt)
                     continue
@@ -52,7 +55,8 @@ class OpenFDAClient:
 
     @staticmethod
     def _http_get(url: str) -> dict[str, Any]:
-        with urllib.request.urlopen(url, timeout=90) as resp:
+        req = urllib.request.Request(url, headers={"User-Agent": "wearable-adhesive-maude/0.1 (research)"})
+        with urllib.request.urlopen(req, timeout=90) as resp:
             return json.load(resp)
 
     # -- helpers ------------------------------------------------------------------------------

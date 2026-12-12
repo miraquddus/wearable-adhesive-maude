@@ -56,7 +56,7 @@ The keyword baseline is there to be beaten. The Claude classifier (`src/wearable
 
 Both classifiers are scored against a **hand-labeled gold set** of 200 narratives, sampled equally across groups and labeled with written guidelines (`data/labels/GUIDELINES.md`). The scores are accuracy, Cohen's kappa, macro-F1, per-class precision and recall, and the confusion matrix (`src/wearables/evaluate.py`).
 
-*Status: the gold labels and the LLM run are the next step. Results will be reported here, with no numbers until they exist.*
+**First LLM run (Dec 2026):** `claude-haiku-5-5` classified 200 prescription-CGM narratives with **no errors**, using about 177,000 tokens in total. It agreed with the keyword baseline on **81.5%** of reports. The disagreements are where the keyword rules are weakest. The LLM moved "irritation" reports to `blister_or_wound` when the text described raw or scabbing skin. It also marked a broken sensor tip left in the skin as not adhesive-related, even though the keyword rules had called it an infection. Agreement isn't accuracy, though. **Accuracy (kappa, macro-F1) will be reported once the 200-report hand-labeled gold set is complete.** Limited runs now classify the same stratified sample as the labeling tool, so the two line up.
 
 ## Evidence chatbot
 

@@ -12,12 +12,11 @@ patch_pump,Injury,34117
 patch_pump,Death,301
 patch_pump,Other,170
 patch_pump,(blank),4
-tubed_pump,Malfunction,11672591
-tubed_pump,Injury,7105832
-tubed_pump,Death,91718
-tubed_pump,Other,6756
-tubed_pump,(blank),1256
-tubed_pump,No answer provided,544
+tubed_pump,Malfunction,1468423
+tubed_pump,Injury,159464
+tubed_pump,Death,791
+tubed_pump,Other,54
+tubed_pump,(blank),3
 ecg_patch,Injury,883
 ecg_patch,Malfunction,615
 ecg_patch,Death,16

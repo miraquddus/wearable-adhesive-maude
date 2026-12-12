@@ -545,531 +545,306 @@ patch_pump,Structural Problem,1
 patch_pump,Unauthorized Access to Computer System,1
 patch_pump,Unsealed Device Packaging,1
 patch_pump,Visual Prompts will not Clear,1
-tubed_pump,Failure to Osseointegrate,2537151
-tubed_pump,Adverse Event Without Identified Device or Use Problem,1412429
-tubed_pump,Wireless Communication Problem,1060720
-tubed_pump,Loss of Osseointegration,926672
-tubed_pump,Break,833978
-tubed_pump,Crack,815835
-tubed_pump,"Incorrect, Inadequate or Imprecise Result or Readings",768446
-tubed_pump,Pumping Stopped,427697
-tubed_pump,Detachment of Device or Device Component,339711
-tubed_pump,No Device Output,335339
-tubed_pump,Degraded,328251
-tubed_pump,Osseointegration Problem,319150
-tubed_pump,Obstruction of Flow,296972
-tubed_pump,Mechanical Problem,274605
-tubed_pump,Patient Device Interaction Problem,270799
-tubed_pump,Battery Problem,267897
-tubed_pump,Insufficient Device Problem Information,260046
-tubed_pump,Corroded,239375
-tubed_pump,Fracture,235356
-tubed_pump,Power Problem,228233
-tubed_pump,Communication or Transmission Problem,227488
-tubed_pump,Appropriate Device Problem Term/Code Not Available,225558
-tubed_pump,Fluid/Blood Leak,213732
-tubed_pump,No Display/Image,199711
-tubed_pump,Low Readings,187955
-tubed_pump,Material Rupture,178722
-tubed_pump,Over-Sensing,168437
-tubed_pump,Material Integrity Problem,167416
-tubed_pump,Charging Problem,164196
-tubed_pump,Device Sensing Problem,147942
-tubed_pump,No Apparent Adverse Event,136693
-tubed_pump,Device Alarm System,134361
-tubed_pump,Incorrect Measurement,129076
-tubed_pump,High impedance,128506
-tubed_pump,Computer Software Problem,125420
-tubed_pump,Device Dislodged or Dislocated,123482
-tubed_pump,Leak/Splash,121440
-tubed_pump,Loss of or Failure to Bond,114185
-tubed_pump,Premature End-of-Life Indicator,113423
-tubed_pump,Imprecision,111470
-tubed_pump,Material Twisted/Bent,111119
-tubed_pump,Display or Visual Feedback Problem,110998
-tubed_pump,Premature Discharge of Battery,108268
-tubed_pump,Use of Device Problem,100456
-tubed_pump,Defective Device,99369
-tubed_pump,Display Difficult to Read,97986
-tubed_pump,Failure to Power Up,97416
-tubed_pump,Premature Separation,97276
-tubed_pump,Electrical /Electronic Property Problem,95291
-tubed_pump,Failure to Sense,91860
-tubed_pump,"Material Split, Cut or Torn",90928
-tubed_pump,Physical Resistance/Sticking,87369
-tubed_pump,Migration,86976
-tubed_pump,Circuit Failure,85608
-tubed_pump,Material Separation,85471
-tubed_pump,Protective Measures Problem,84740
-tubed_pump,Connection Problem,84617
-tubed_pump,Device Displays Incorrect Message,84331
-tubed_pump,Under-Sensing,81881
-tubed_pump,Contamination,78824
-tubed_pump,Signal Artifact/Noise,78604
-tubed_pump,Failure to Read Input Signal,77203
-tubed_pump,Unintended Application Program Shut Down,76300
-tubed_pump,Material Deformation,75593
-tubed_pump,High Capture Threshold,72969
-tubed_pump,Poor Quality Image,72036
-tubed_pump,Key or Button Unresponsive/not Working,70652
-tubed_pump,Device Appears to Trigger Rejection,69220
-tubed_pump,Device Difficult to Program or Calibrate,67052
-tubed_pump,Patient-Device Incompatibility,65012
-tubed_pump,Failure to Fire,62974
-tubed_pump,Inappropriate/Inadequate Shock/Stimulation,62935
-tubed_pump,Failure to Clean Adequately,61875
-tubed_pump,Insufficient Flow or Under Infusion,61092
-tubed_pump,Unable to Obtain Readings,59929
-tubed_pump,Output Problem,59552
-tubed_pump,Failure to Capture,59392
-tubed_pump,Malposition of Device,58766
-tubed_pump,Overheating of Device,56387
-tubed_pump,Pacing Problem,56272
-tubed_pump,False Alarm,52835
-tubed_pump,Improper or Incorrect Procedure or Method,51094
-tubed_pump,Computer Operating System Problem,49621
-tubed_pump,False Positive Result,49475
-tubed_pump,Filling Problem,49414
-tubed_pump,Inappropriate or Unexpected Reset,49173
-tubed_pump,Moisture or Humidity Problem,48869
-tubed_pump,Loose or Intermittent Connection,48600
-tubed_pump,Failure to Cycle,46236
-tubed_pump,Unexpected Shutdown,44292
-tubed_pump,Failure to Charge,43402
-tubed_pump,Difficult to Remove,43261
-tubed_pump,Activation Failure,42436
-tubed_pump,Unexpected Therapeutic Results,41795
-tubed_pump,Device-Device Incompatibility,41709
-tubed_pump,Therapeutic or Diagnostic Output Failure,41153
-tubed_pump,Naturally Worn,40447
-tubed_pump,Impedance Problem,40428
-tubed_pump,Infusion or Flow Problem,39521
-tubed_pump,Failure to Cut,39418
-tubed_pump,Mechanical Jam,38548
-tubed_pump,Difficult to Open or Close,37540
-tubed_pump,Migration or Expulsion of Device,35449
-tubed_pump,Device Contamination with Chemical or Other Material,34906
-tubed_pump,Unintended Movement,34875
-tubed_pump,Positioning Problem,34613
-tubed_pump,High Readings,34217
-tubed_pump,High Test Results,33367
-tubed_pump,Failure of Device to Self-Test,33294
-tubed_pump,Difficult to Insert,32782
-tubed_pump,Calibration Problem,32543
-tubed_pump,Complete Blockage,32254
-tubed_pump,Low impedance,32055
-tubed_pump,No Audible Alarm,31671
-tubed_pump,Defective Component,31365
-tubed_pump,Gas/Air Leak,30646
-tubed_pump,Excess Flow or Over-Infusion,30550
-tubed_pump,Contamination /Decontamination Problem,30256
-tubed_pump,Positioning Failure,29881
-tubed_pump,Peeled/Delaminated,29657
-tubed_pump,Material Fragmentation,29133
-tubed_pump,Capturing Problem,29001
-tubed_pump,Failure to Advance,28998
-tubed_pump,Defective Alarm,28860
-tubed_pump,Material Puncture/Hole,28046
-tubed_pump,Application Program Problem,27592
-tubed_pump,Failure to Calibrate,27050
-tubed_pump,Data Problem,27015
-tubed_pump,Deformation Due to Compressive Stress,26878
-tubed_pump,Application Program Freezes or Fails to Launch,26402
-tubed_pump,Delivered as Unsterile Product,24837
-tubed_pump,Erratic or Intermittent Display,24702
-tubed_pump,Date/Time-Related Software Problem,24162
-tubed_pump,Entrapment of Device,24142
-tubed_pump,Visual Prompts will not Clear,24106
-tubed_pump,Inadequacy of Device Shape and/or Size,23736
-tubed_pump,"Noise, Audible",23393
-tubed_pump,Material Frayed,23004
-tubed_pump,Failure to Form Staple,22214
-tubed_pump,"Activation, Positioning or Separation Problem",22185
-tubed_pump,Failure to Interrogate,21545
-tubed_pump,Off-Label Use,21371
-tubed_pump,Use of Incorrect Control/Treatment Settings,21311
-tubed_pump,Failure to Align,21139
-tubed_pump,Partial Blockage,20980
-tubed_pump,Device Markings/Labelling Problem,20293
-tubed_pump,Device Reprocessing Problem,20144
-tubed_pump,Energy Output Problem,20028
-tubed_pump,Improper Flow or Infusion,19964
-tubed_pump,Failure to Deliver Energy,19647
-tubed_pump,Inflation Problem,19257
-tubed_pump,Mechanics Altered,19109
-tubed_pump,Failure to Deliver,18831
-tubed_pump,Disconnection,18618
-tubed_pump,Product Quality Problem,18411
-tubed_pump,Loosening of Implant Not Related to Bone-Ingrowth,18363
-tubed_pump,Thermal Decomposition of Device,17930
-tubed_pump,Air/Gas in Device,17624
-tubed_pump,Unstable,17513
-tubed_pump,Low Test Results,17355
-tubed_pump,Retraction Problem,17001
-tubed_pump,Non Reproducible Results,16754
-tubed_pump,Complete Loss of Power,16725
-tubed_pump,Difficult to Advance,16474
-tubed_pump,Microbial Contamination of Device,16463
-tubed_pump,False Negative Result,16441
-tubed_pump,Failure to Infuse,15494
-tubed_pump,Priming Problem,15457
-tubed_pump,Component Missing,15344
-tubed_pump,No Flow,14882
-tubed_pump,Nonstandard Device,14607
-tubed_pump,Structural Problem,14271
-tubed_pump,Pumping Problem,13794
-tubed_pump,Fitting Problem,13648
-tubed_pump,Separation Failure,13601
-tubed_pump,Suction Problem,13299
-tubed_pump,Misfire,13195
-tubed_pump,Scratched Material,13046
-tubed_pump,Radiation Output Failure,12879
-tubed_pump,Decreased Sensitivity,12870
-tubed_pump,Burst Container or Vessel,12736
-tubed_pump,Inaccurate Delivery,12660
-tubed_pump,Intermittent Communication Failure,12622
-tubed_pump,Failure to Run on Battery,12541
-tubed_pump,Loss of Data,12120
-tubed_pump,Deflation Problem,11768
-tubed_pump,Device Handling Problem,11556
-tubed_pump,Human-Device Interface Problem,11336
-tubed_pump,Residue After Decontamination,10705
-tubed_pump,Pressure Problem,10685
-tubed_pump,Activation Problem,10649
-tubed_pump,Operating System Version or Upgrade Problem,10338
-tubed_pump,Packaging Problem,10183
-tubed_pump,Excessive Heating,9931
-tubed_pump,Perivalvular Leak,9915
-tubed_pump,Unintended System Motion,9806
-tubed_pump,Image Display Error/Artifact,9795
-tubed_pump,Misassembled,9771
-tubed_pump,Electromagnetic Interference,9683
-tubed_pump,Gradient Increase,9542
-tubed_pump,Inadequate User Interface,9514
-tubed_pump,Restricted Flow rate,9458
-tubed_pump,Device Slipped,9326
-tubed_pump,Biocompatibility,9313
-tubed_pump,Premature Activation,9098
-tubed_pump,Sharp Edges,8915
-tubed_pump,"Dull, Blunt",8896
-tubed_pump,Short Fill,8849
-tubed_pump,Output below Specifications,8686
-tubed_pump,Defibrillation/Stimulation Problem,8613
-tubed_pump,Optical Problem,8596
-tubed_pump,Temperature Problem,8481
-tubed_pump,Device Damaged by Another Device,8252
-tubed_pump,Difficult or Delayed Activation,8171
-tubed_pump,Failure to Deliver Shock/Stimulation,8060
-tubed_pump,"Tear, Rip or Hole in Device Packaging",8052
-tubed_pump,Decrease in Pressure,8034
-tubed_pump,Incomplete Coaptation,7998
-tubed_pump,Expulsion,7689
-tubed_pump,Incorrect Interpretation of Signal,7675
-tubed_pump,Premature Elective Replacement Indicator,7668
-tubed_pump,"Difficult to Fold, Unfold or Collapse",7640
-tubed_pump,Failure to Eject,7616
-tubed_pump,Unintended Collision,7481
-tubed_pump,"Manufacturing, Packaging or Shipping Problem",7436
-tubed_pump,Device Stenosis,7422
-tubed_pump,"Labelling, Instructions for Use or Training Problem",7417
-tubed_pump,Device Contaminated During Manufacture or Shipping,7187
-tubed_pump,Therapy Delivered to Incorrect Body Area,7143
-tubed_pump,Intermittent Loss of Power,7000
-tubed_pump,Difficult or Delayed Positioning,6981
-tubed_pump,Calcified,6961
-tubed_pump,Stretched,6841
-tubed_pump,Volume Accuracy Problem,6751
-tubed_pump,Delayed Charge Time,6650
-tubed_pump,Reset Problem,6598
-tubed_pump,Firing Problem,6501
-tubed_pump,Ambient Noise Problem,6471
-tubed_pump,Unstable Capture Threshold,6385
-tubed_pump,Increase in Pressure,6340
-tubed_pump,Failure to Recalibrate,6198
-tubed_pump,Material Discolored,6147
-tubed_pump,Melted,5978
-tubed_pump,Intravalvular regurgitation,5796
-tubed_pump,Separation Problem,5777
-tubed_pump,No Audible Prompt/Feedback,5747
-tubed_pump,Audible Prompt/Feedback Problem,5678
-tubed_pump,Material Protrusion/Extrusion,5659
-tubed_pump,Unsealed Device Packaging,5543
-tubed_pump,Intermittent Capture,5538
-tubed_pump,Device Difficult to Setup or Prepare,5517
-tubed_pump,Inaccurate Flow Rate,5493
-tubed_pump,Smoking,5481
-tubed_pump,Decrease in Suction,5452
-tubed_pump,Suction Failure,5418
-tubed_pump,Interrogation Problem,5339
-tubed_pump,Material Erosion,5293
-tubed_pump,Environmental Compatibility Problem,5254
-tubed_pump,No Visual Prompts/Feedback,5200
-tubed_pump,Device Fell,5141
-tubed_pump,Optical Obstruction,5053
-tubed_pump,Unintended Ejection,5049
-tubed_pump,Vibration,4899
-tubed_pump,Intermittent Continuity,4776
-tubed_pump,Electromagnetic Compatibility Problem,4636
-tubed_pump,Device Damaged Prior to Use,4612
-tubed_pump,Component Misassembled,4571
-tubed_pump,Gas Output Problem,4493
-tubed_pump,Gel Leak,4419
-tubed_pump,Failure to Pump,4413
-tubed_pump,Insufficient Cooling,4292
-tubed_pump,Electrical Power Problem,4290
-tubed_pump,Unraveled Material,4264
-tubed_pump,Sparking,4261
-tubed_pump,Collapse,4202
-tubed_pump,Low Audible Alarm,4086
-tubed_pump,Backflow,4039
-tubed_pump,Misconnection,4028
-tubed_pump,Failure to Disconnect,4009
-tubed_pump,Installation-Related Problem,3994
-tubed_pump,Device Contamination with Body Fluid,3916
-tubed_pump,Application Network Problem,3877
-tubed_pump,Self-Activation or Keying,3830
-tubed_pump,Fail-Safe Did Not Operate,3800
-tubed_pump,Device Remains Activated,3606
-tubed_pump,Grounding Malfunction,3565
-tubed_pump,Incomplete or Inadequate Connection,3549
-tubed_pump,Failure to Convert Rhythm,3547
-tubed_pump,Misfocusing,3513
-tubed_pump,Loss of Power,3478
-tubed_pump,Imprecise or Erratic Results,3428
-tubed_pump,Operating System Becomes Nonfunctional,3367
-tubed_pump,Material Invagination,3345
-tubed_pump,Insufficient Heating,3265
-tubed_pump,Fire,3252
-tubed_pump,Device Tipped Over,3219
-tubed_pump,No Pacing,3200
-tubed_pump,Flaked,3176
-tubed_pump,Coagulation in Device or Device Ingredient,3108
-tubed_pump,Dent in Material,3092
-tubed_pump,Device Ingredient or Reagent Problem,3082
-tubed_pump,Device Emits Odor,3022
-tubed_pump,Electrical Shorting,3016
-tubed_pump,Overfill,2965
-tubed_pump,Inability to Auto-Fill,2918
-tubed_pump,Misassembly During Maintenance/Repair,2880
-tubed_pump,Program or Algorithm Execution Problem,2753
-tubed_pump,Material Too Rigid or Stiff,2745
-tubed_pump,Ejection Problem,2672
-tubed_pump,Unintended Deflation,2634
-tubed_pump,Decreased Pump Speed,2628
-tubed_pump,Failure to Obtain Sample,2623
-tubed_pump,Missing Information,2611
-tubed_pump,Particulates,2587
-tubed_pump,Difficult or Delayed Separation,2573
-tubed_pump,Compatibility Problem,2568
-tubed_pump,Difficult to Flush,2523
-tubed_pump,Pacemaker Found in Back-Up Mode,2514
-tubed_pump,Extracardiac stimulation,2499
-tubed_pump,Lack of Effect,2449
-tubed_pump,Damaged Thread,2421
-tubed_pump,Improper Chemical Reaction,2387
-tubed_pump,Free or Unrestricted Flow,2353
-tubed_pump,Failure to Analyze Signal,2294
-tubed_pump,Material Disintegration,2271
-tubed_pump,Fail-Safe Problem,2186
-tubed_pump,Device Misassembled During Manufacturing /Shipping,2172
-tubed_pump,Alarm Not Visible,2169
-tubed_pump,Image Orientation Incorrect,2154
-tubed_pump,Illegible Information,2121
-tubed_pump,Failure to Seal,2107
-tubed_pump,Arcing,2098
-tubed_pump,Moisture Damage,2086
-tubed_pump,Failure to Shut Off,2022
-tubed_pump,Inaudible or Unclear Audible Prompt/Feedback,2000
-tubed_pump,Difficult to Open or Remove Packaging Material,1978
-tubed_pump,Intermittent Energy Output,1956
-tubed_pump,Flare or Flash,1924
-tubed_pump,Optical Distortion,1910
-tubed_pump,Component or Accessory Incompatibility,1905
-tubed_pump,Unintended Electrical Shock,1869
-tubed_pump,Material Perforation,1848
-tubed_pump,Device Damaged Prior to Receipt by User,1783
-tubed_pump,Application Program Version or Upgrade Problem,1753
-tubed_pump,Inaccurate Synchronization,1728
-tubed_pump,Inaccurate Information,1706
-tubed_pump,Failure to Deflate,1684
-tubed_pump,Failure to Prime,1611
-tubed_pump,Failure to Transmit Record,1556
-tubed_pump,Inadequate or Insufficient Training,1544
-tubed_pump,Inability to Irrigate,1499
-tubed_pump,Component Incompatible,1469
-tubed_pump,Missing Test Results,1381
-tubed_pump,Chemical Problem,1378
-tubed_pump,Pacing Asynchronously,1372
-tubed_pump,Contamination of Device Ingredient or Reagent,1335
-tubed_pump,Application Program Problem: Parameter Calculation Error,1322
-tubed_pump,Device Unsafe to Use in Environment,1310
-tubed_pump,Blocked Connection,1296
-tubed_pump,Environmental Particulates,1279
-tubed_pump,Unintended Power Up,1268
-tubed_pump,Accessory Incompatible,1267
-tubed_pump,Material Opacification,1252
-tubed_pump,Failure to Unfold or Unwrap,1227
-tubed_pump,Inappropriate Waveform,1202
-tubed_pump,Optical Discoloration,1145
-tubed_pump,Device Endoleak,1134
-tubed_pump,Sensing Intermittently,1133
-tubed_pump,Failure to Conduct,1081
-tubed_pump,Unexpected Mode Switch,1057
-tubed_pump,Telemetry Discrepancy,1055
-tubed_pump,Material Too Soft/Flexible,1051
-tubed_pump,Expiration Date Error,1050
-tubed_pump,No Pressure,1038
-tubed_pump,Tidal Volume Fluctuations,1035
-tubed_pump,Failure to Auto Stop,1028
-tubed_pump,Patient Data Problem,1007
-tubed_pump,Problem with Software Installation,993
-tubed_pump,Inappropriate Audible Prompt/Feedback,971
-tubed_pump,Low Sensing Threshold,901
-tubed_pump,Failure to Fold,900
-tubed_pump,Thickening of Material,894
-tubed_pump,Unstable Impedance,852
-tubed_pump,Device Operational Issue,837
-tubed_pump,Delayed Alarm,748
-tubed_pump,Failure to Select Signal,712
-tubed_pump,Application Program Problem: Dose Calculation Error,695
-tubed_pump,Incomplete or Missing Packaging,693
-tubed_pump,Wrong Label,636
-tubed_pump,Fogging,619
-tubed_pump,Misassembly by Users,605
-tubed_pump,Explosion,593
-tubed_pump,Increase in Suction,588
-tubed_pump,Solder Joint Fracture,571
-tubed_pump,Pacing Intermittently,557
-tubed_pump,Inadequate Filtration Process,526
-tubed_pump,Inadequate Ultra Filtration,509
-tubed_pump,Adhesive Too Strong,502
-tubed_pump,Electrostatic Discharge,496
-tubed_pump,High Sensing Threshold,484
-tubed_pump,Tactile Prompts/Feedback,436
-tubed_pump,Failure to Zero,425
-tubed_pump,Flushing Problem,425
-tubed_pump,Unauthorized Access to Computer System,418
-tubed_pump,Implant subsidence,407
-tubed_pump,Reflux within Device,402
-tubed_pump,Device Contaminated at the User Facility,399
-tubed_pump,Output above Specifications,398
-tubed_pump,Continuous Firing,385
-tubed_pump,Failure to Discharge,378
-tubed_pump,Arcing of Electrodes,377
-tubed_pump,Filtration Problem,377
-tubed_pump,Unclear Information,377
-tubed_pump,Ambient Temperature Problem,359
-tubed_pump,Unspecified Valve Regurgitation,353
-tubed_pump,Radiation Output Problem,345
-tubed_pump,Program or Algorithm Execution Failure,343
-tubed_pump,Problem with Sterilization,340
-tubed_pump,Application Program Problem: Medication Error,337
-tubed_pump,Misassembled During Installation,333
-tubed_pump,Inadequate Instructions for Healthcare Professional,309
-tubed_pump,Computer System Security Problem,307
-tubed_pump,Pitted,302
-tubed_pump,Medical Gas Supply Problem,284
-tubed_pump,No Tactile Prompts/Feedback,284
-tubed_pump,Excessive Cooling,278
-tubed_pump,Device Difficult to Maintain,276
-tubed_pump,Poor Visibility,273
-tubed_pump,Decoupling,270
-tubed_pump,Clumping in Device or Device Ingredient,263
-tubed_pump,Unexpected Color,254
-tubed_pump,Optical Decentration,247
-tubed_pump,Fungus in Device Environment,237
-tubed_pump,Pacing Inadequately,224
-tubed_pump,Failure to Disinfect,211
-tubed_pump,Battery Problem: High Impedance,197
-tubed_pump,Delayed Program or Algorithm Execution,195
-tubed_pump,Prophylactic removal due to corrective action,194
-tubed_pump,Device Provides Uninformative Message,189
-tubed_pump,Electrical Overstress,185
-tubed_pump,Measurement System Incompatibility,185
-tubed_pump,Failure to Degrade,183
-tubed_pump,Increased Pump Speed,182
-tubed_pump,Inadequate Lubrication,175
-tubed_pump,Inappropriate Tactile Prompt/Feedback,172
-tubed_pump,Inadequate Instructions for Non-Healthcare Professional,168
-tubed_pump,Failure to Reset,163
-tubed_pump,Intermittent Infusion,157
-tubed_pump,Unexpected/Unintended Radiation Output,156
-tubed_pump,Increased Sensitivity,150
-tubed_pump,Power Conditioning Problem,145
-tubed_pump,Intermittent Shock/Stimulation,136
-tubed_pump,Lack of Maintenance Documentation or Guidelines,135
-tubed_pump,Cross Reactivity,127
-tubed_pump,Biofilm coating in Device,125
-tubed_pump,Extra Components,117
-tubed_pump,No Fail-Safe Mechanism,116
-tubed_pump,Battery Problem: Low Impedance,107
-tubed_pump,Precipitate in Device or Device Ingredient,107
-tubed_pump,Radiation Overexposure,102
-tubed_pump,Radiofrequency Interference (RFI),100
-tubed_pump,Application Security Problem,91
-tubed_pump,Aborted Charge,90
-tubed_pump,Difficult to Interrogate,88
-tubed_pump,Overcorrection,87
-tubed_pump,Loss of Threshold,81
-tubed_pump,Fumes or Vapors,79
-tubed_pump,Powder Leak,79
-tubed_pump,Ventilation Problem in Device Environment,75
-tubed_pump,Incomplete or Inadequate Priming,71
-tubed_pump,Shielding Failure,63
-tubed_pump,Application Program Problem: Power Calculation Error,58
-tubed_pump,Failure to Back-Up,58
-tubed_pump,Intermittent Program or Algorithm Execution,54
-tubed_pump,Data Back-Up Problem,49
-tubed_pump,Premature Indicator Activation,47
-tubed_pump,Radiation Leak,42
-tubed_pump,Arcing at Paddles,37
-tubed_pump,Emergency Power Failure,33
-tubed_pump,Unexpected Deactivation,33
-tubed_pump,Unintended Compatibility,33
-tubed_pump,Radiation Underexposure,30
-tubed_pump,Energy Spectrum Incorrect,29
-tubed_pump,Undercorrection,22
-tubed_pump,Capacitative Coupling,21
-tubed_pump,Problem with Removal of Enzymatic Cleaner,19
-tubed_pump,Device label look-alike,10
-tubed_pump,High pH,9
-tubed_pump,Device Issue,8
-tubed_pump,Failure to Convert to Back-Up,8
-tubed_pump,Device Provides Unintelligible Message,7
-tubed_pump,Device packaging look-alike,6
-tubed_pump,Low pH,6
-tubed_pump,Component Falling,4
-tubed_pump,Malfunction,3
-tubed_pump,Occlusion Within Device,3
-tubed_pump,"Component(s), broken",2
-tubed_pump,Detachment Of Device Component,2
-tubed_pump,Device Operates Differently Than Expected,2
-tubed_pump,"Device, or device fragments remain in patient",2
-tubed_pump,"Adaptor, failure of",1
-tubed_pump,Balloon leak(s),1
-tubed_pump,Bubble(s),1
-tubed_pump,Cautery,1
-tubed_pump,Device Inoperable,1
-tubed_pump,Device Maintenance Issue,1
-tubed_pump,Device Stops Intermittently,1
-tubed_pump,Device remains implanted,1
-tubed_pump,Dislodged,1
-tubed_pump,Emergency stop button or switch failure,1
-tubed_pump,Explanted,1
-tubed_pump,Fail-Safe Design Failure,1
-tubed_pump,Failure To Adhere Or Bond,1
-tubed_pump,Folded,1
-tubed_pump,Foreign material,1
-tubed_pump,Inaccurate Dispensing,1
-tubed_pump,Insufficient Information,1
-tubed_pump,Insulation failure,1
-tubed_pump,"Lens (IOL), defective, problem not specified",1
-tubed_pump,Performance,1
-tubed_pump,System fails to activate,1
-tubed_pump,Tip breakage,1
-tubed_pump,"Tube(s), defective",1
-tubed_pump,Unintended Magnet Quench,1
-tubed_pump,"Wire(s), breakage of",1
+tubed_pump,Pumping Stopped,384902
+tubed_pump,Obstruction of Flow,119563
+tubed_pump,Charging Problem,107300
+tubed_pump,Incorrect Measurement,98590
+tubed_pump,Battery Problem,90888
+tubed_pump,Break,89951
+tubed_pump,Adverse Event Without Identified Device or Use Problem,76073
+tubed_pump,Mechanical Problem,75941
+tubed_pump,Communication or Transmission Problem,66000
+tubed_pump,Patient Device Interaction Problem,61878
+tubed_pump,Failure to Sense,47712
+tubed_pump,Power Problem,41024
+tubed_pump,False Alarm,34553
+tubed_pump,Filling Problem,33739
+tubed_pump,Insufficient Device Problem Information,31039
+tubed_pump,Failure to Charge,30422
+tubed_pump,Crack,27531
+tubed_pump,Key or Button Unresponsive/not Working,26998
+tubed_pump,Device Difficult to Program or Calibrate,26170
+tubed_pump,Material Integrity Problem,25915
+tubed_pump,Device Sensing Problem,23056
+tubed_pump,Poor Quality Image,20879
+tubed_pump,Date/Time-Related Software Problem,19106
+tubed_pump,No Display/Image,18985
+tubed_pump,Premature Discharge of Battery,18739
+tubed_pump,Detachment of Device or Device Component,18269
+tubed_pump,Improper or Incorrect Procedure or Method,17010
+tubed_pump,Display or Visual Feedback Problem,13782
+tubed_pump,Connection Problem,12925
+tubed_pump,Inappropriate or Unexpected Reset,12866
+tubed_pump,Device Alarm System,12759
+tubed_pump,Fracture,11469
+tubed_pump,Use of Device Problem,11285
+tubed_pump,Loose or Intermittent Connection,10774
+tubed_pump,Physical Resistance/Sticking,10480
+tubed_pump,Data Problem,10215
+tubed_pump,Leak/Splash,10086
+tubed_pump,Intermittent Communication Failure,9020
+tubed_pump,Circuit Failure,8574
+tubed_pump,Moisture or Humidity Problem,8511
+tubed_pump,Appropriate Device Problem Term/Code Not Available,8485
+tubed_pump,Fitting Problem,7491
+tubed_pump,Failure to Cycle,7482
+tubed_pump,No Apparent Adverse Event,7036
+tubed_pump,Insufficient Flow or Under Infusion,6930
+tubed_pump,Priming Problem,6605
+tubed_pump,Partial Blockage,6448
+tubed_pump,Device Displays Incorrect Message,6287
+tubed_pump,Wireless Communication Problem,5111
+tubed_pump,Computer Software Problem,4553
+tubed_pump,Material Twisted/Bent,4340
+tubed_pump,Failure to Power Up,4238
+tubed_pump,Overheating of Device,4153
+tubed_pump,Visual Prompts will not Clear,3698
+tubed_pump,Excess Flow or Over-Infusion,3574
+tubed_pump,Inadequate User Interface,3023
+tubed_pump,Structural Problem,2984
+tubed_pump,Fluid/Blood Leak,2823
+tubed_pump,Inaccurate Delivery,2680
+tubed_pump,Loss of Data,2582
+tubed_pump,Failure to Infuse,2578
+tubed_pump,Image Display Error/Artifact,2465
+tubed_pump,Electrical /Electronic Property Problem,2424
+tubed_pump,Unexpected Shutdown,2389
+tubed_pump,Failure of Device to Self-Test,2257
+tubed_pump,Air/Gas in Device,2148
+tubed_pump,Imprecision,2118
+tubed_pump,Improper Flow or Infusion,1926
+tubed_pump,Mechanical Jam,1847
+tubed_pump,Fail-Safe Did Not Operate,1684
+tubed_pump,Difficult to Insert,1543
+tubed_pump,Display Difficult to Read,1446
+tubed_pump,Use of Incorrect Control/Treatment Settings,1410
+tubed_pump,Unintended Movement,1253
+tubed_pump,Unexpected Therapeutic Results,1218
+tubed_pump,Temperature Problem,1040
+tubed_pump,Material Separation,1029
+tubed_pump,Loss of or Failure to Bond,999
+tubed_pump,No Visual Prompts/Feedback,953
+tubed_pump,Complete Blockage,880
+tubed_pump,Moisture Damage,855
+tubed_pump,Audible Prompt/Feedback Problem,773
+tubed_pump,No Audible Alarm,770
+tubed_pump,Premature Separation,766
+tubed_pump,Scratched Material,722
+tubed_pump,Device Markings/Labelling Problem,659
+tubed_pump,Failure to Read Input Signal,629
+tubed_pump,Application Program Freezes or Fails to Launch,586
+tubed_pump,Low Audible Alarm,574
+tubed_pump,Environmental Compatibility Problem,560
+tubed_pump,Material Frayed,527
+tubed_pump,"Activation, Positioning or Separation Problem",491
+tubed_pump,Melted,487
+tubed_pump,Fail-Safe Problem,441
+tubed_pump,Retraction Problem,441
+tubed_pump,Failure to Disconnect,414
+tubed_pump,Erratic or Intermittent Display,396
+tubed_pump,Infusion or Flow Problem,354
+tubed_pump,Device Dislodged or Dislocated,347
+tubed_pump,"Manufacturing, Packaging or Shipping Problem",340
+tubed_pump,Application Program Version or Upgrade Problem,265
+tubed_pump,Failure to Prime,258
+tubed_pump,Failure to Auto Stop,237
+tubed_pump,Off-Label Use,227
+tubed_pump,Material Deformation,224
+tubed_pump,Application Program Problem: Dose Calculation Error,213
+tubed_pump,Tactile Prompts/Feedback,202
+tubed_pump,Intermittent Loss of Power,190
+tubed_pump,"Incorrect, Inadequate or Imprecise Result or Readings",176
+tubed_pump,Protective Measures Problem,170
+tubed_pump,Human-Device Interface Problem,169
+tubed_pump,Nonstandard Device,154
+tubed_pump,Pumping Problem,141
+tubed_pump,Smoking,137
+tubed_pump,Disconnection,123
+tubed_pump,Device Contamination with Chemical or Other Material,121
+tubed_pump,Device Unsafe to Use in Environment,119
+tubed_pump,Program or Algorithm Execution Problem,115
+tubed_pump,Program or Algorithm Execution Failure,113
+tubed_pump,Calibration Problem,110
+tubed_pump,Device Fell,109
+tubed_pump,Sparking,105
+tubed_pump,Defective Device,101
+tubed_pump,No Flow,86
+tubed_pump,Reset Problem,86
+tubed_pump,Defective Alarm,85
+tubed_pump,Fire,83
+tubed_pump,Output Problem,80
+tubed_pump,Packaging Problem,79
+tubed_pump,Corroded,77
+tubed_pump,Failure to Align,77
+tubed_pump,Failure to Pump,74
+tubed_pump,Unintended Application Program Shut Down,67
+tubed_pump,Lack of Effect,65
+tubed_pump,Measurement System Incompatibility,63
+tubed_pump,Installation-Related Problem,60
+tubed_pump,Difficult or Delayed Activation,59
+tubed_pump,Failure to Deliver,59
+tubed_pump,Therapeutic or Diagnostic Output Failure,58
+tubed_pump,Inadequate or Insufficient Training,56
+tubed_pump,No Audible Prompt/Feedback,54
+tubed_pump,Low impedance,52
+tubed_pump,Alarm Not Visible,51
+tubed_pump,Separation Failure,46
+tubed_pump,Thermal Decomposition of Device,46
+tubed_pump,Difficult to Remove,43
+tubed_pump,Device Difficult to Setup or Prepare,42
+tubed_pump,Material Discolored,41
+tubed_pump,Solder Joint Fracture,40
+tubed_pump,"Noise, Audible",36
+tubed_pump,Power Conditioning Problem,33
+tubed_pump,Application Program Problem,30
+tubed_pump,Pressure Problem,28
+tubed_pump,Component Misassembled,27
+tubed_pump,Defective Component,27
+tubed_pump,Unintended Electrical Shock,27
+tubed_pump,Failure to Interrogate,25
+tubed_pump,Unauthorized Access to Computer System,23
+tubed_pump,"Material Split, Cut or Torn",22
+tubed_pump,Capturing Problem,21
+tubed_pump,Product Quality Problem,21
+tubed_pump,Failure to Back-Up,20
+tubed_pump,Increased Sensitivity,20
+tubed_pump,Failure to Run on Battery,18
+tubed_pump,Peeled/Delaminated,17
+tubed_pump,No Device Output,16
+tubed_pump,Stretched,16
+tubed_pump,Problem with Software Installation,15
+tubed_pump,Self-Activation or Keying,15
+tubed_pump,Vibration,15
+tubed_pump,Expulsion,14
+tubed_pump,Component Missing,13
+tubed_pump,Inappropriate/Inadequate Shock/Stimulation,13
+tubed_pump,Loss of Power,10
+tubed_pump,Aborted Charge,9
+tubed_pump,Application Program Problem: Medication Error,8
+tubed_pump,Contamination /Decontamination Problem,8
+tubed_pump,Device Emits Odor,8
+tubed_pump,No Fail-Safe Mechanism,8
+tubed_pump,Dent in Material,7
+tubed_pump,Application Security Problem,6
+tubed_pump,Device Damaged by Another Device,6
+tubed_pump,Failure to Calibrate,6
+tubed_pump,Failure to Eject,6
+tubed_pump,High Readings,6
+tubed_pump,Low Readings,6
+tubed_pump,Operating System Becomes Nonfunctional,6
+tubed_pump,Optical Discoloration,6
+tubed_pump,Unable to Obtain Readings,6
+tubed_pump,Biocompatibility,5
+tubed_pump,Decreased Pump Speed,5
+tubed_pump,Environmental Particulates,5
+tubed_pump,Image Orientation Incorrect,5
+tubed_pump,Inadequate Instructions for Non-Healthcare Professional,5
+tubed_pump,Naturally Worn,5
+tubed_pump,Patient-Device Incompatibility,5
+tubed_pump,Activation Problem,4
+tubed_pump,Chemical Problem,4
+tubed_pump,Contamination,4
+tubed_pump,Delayed Charge Time,4
+tubed_pump,Device-Device Incompatibility,4
+tubed_pump,Difficult or Delayed Separation,4
+tubed_pump,Failure to Shut Off,4
+tubed_pump,Material Puncture/Hole,4
+tubed_pump,Therapy Delivered to Incorrect Body Area,4
+tubed_pump,Activation Failure,3
+tubed_pump,Application Program Problem: Power Calculation Error,3
+tubed_pump,Blocked Connection,3
+tubed_pump,Contamination of Device Ingredient or Reagent,3
+tubed_pump,Gas/Air Leak,3
+tubed_pump,Incomplete or Inadequate Connection,3
+tubed_pump,Misassembly by Users,3
+tubed_pump,Misconnection,3
+tubed_pump,Pacing Asynchronously,3
+tubed_pump,Particulates,3
+tubed_pump,Arcing,2
+tubed_pump,Backflow,2
+tubed_pump,Computer Operating System Problem,2
+tubed_pump,Computer System Security Problem,2
+tubed_pump,Delayed Program or Algorithm Execution,2
+tubed_pump,Device Contamination with Body Fluid,2
+tubed_pump,Device Damaged Prior to Use,2
+tubed_pump,Device Handling Problem,2
+tubed_pump,Device Ingredient or Reagent Problem,2
+tubed_pump,Difficult to Interrogate,2
+tubed_pump,Failure to Reset,2
+tubed_pump,Flare or Flash,2
+tubed_pump,Increased Pump Speed,2
+tubed_pump,Intermittent Infusion,2
+tubed_pump,"Labelling, Instructions for Use or Training Problem",2
+tubed_pump,Material Disintegration,2
+tubed_pump,Material Fragmentation,2
+tubed_pump,Operating System Version or Upgrade Problem,2
+tubed_pump,Overcorrection,2
+tubed_pump,Patient Data Problem,2
+tubed_pump,Positioning Problem,2
+tubed_pump,Radiofrequency Interference (RFI),2
+tubed_pump,"Tear, Rip or Hole in Device Packaging",2
+tubed_pump,Unexpected Deactivation,2
+tubed_pump,Unintended Collision,2
+tubed_pump,Unintended Ejection,2
+tubed_pump,Ambient Noise Problem,1
+tubed_pump,Battery Problem: High Impedance,1
+tubed_pump,Battery Problem: Low Impedance,1
+tubed_pump,Biofilm coating in Device,1
+tubed_pump,Capacitative Coupling,1
+tubed_pump,Clumping in Device or Device Ingredient,1
+tubed_pump,Coagulation in Device or Device Ingredient,1
+tubed_pump,Compatibility Problem,1
+tubed_pump,Complete Loss of Power,1
+tubed_pump,Component Incompatible,1
+tubed_pump,Continuous Firing,1
+tubed_pump,Cross Reactivity,1
+tubed_pump,Damaged Thread,1
+tubed_pump,Data Back-Up Problem,1
+tubed_pump,Decrease in Suction,1
+tubed_pump,Deflation Problem,1
+tubed_pump,Degraded,1
+tubed_pump,Delayed Alarm,1
+tubed_pump,Device Contaminated During Manufacture or Shipping,1
+tubed_pump,Device Difficult to Maintain,1
+tubed_pump,Difficult to Open or Close,1
+tubed_pump,Electrical Power Problem,1
+tubed_pump,Electromagnetic Interference,1
+tubed_pump,Emergency Power Failure,1
+tubed_pump,Energy Output Problem,1
+tubed_pump,Entrapment of Device,1
+tubed_pump,Excessive Heating,1
+tubed_pump,Explosion,1
+tubed_pump,Extra Components,1
+tubed_pump,Failure to Advance,1
+tubed_pump,Failure to Discharge,1
+tubed_pump,Failure to Fold,1
+tubed_pump,Failure to Form Staple,1
+tubed_pump,Failure to Obtain Sample,1
+tubed_pump,Failure to Transmit Record,1
+tubed_pump,Failure to Zero,1
+tubed_pump,False Negative Result,1
+tubed_pump,High pH,1
+tubed_pump,Inaccurate Flow Rate,1
+tubed_pump,Inaccurate Information,1
+tubed_pump,Inaccurate Synchronization,1
+tubed_pump,Inadequacy of Device Shape and/or Size,1
+tubed_pump,Inadequate Instructions for Healthcare Professional,1
+tubed_pump,Incomplete or Inadequate Priming,1
+tubed_pump,Incorrect Interpretation of Signal,1
+tubed_pump,Inflation Problem,1
+tubed_pump,Intermittent Energy Output,1
+tubed_pump,Lack of Maintenance Documentation or Guidelines,1
+tubed_pump,Material Protrusion/Extrusion,1
+tubed_pump,Material Too Soft/Flexible,1
+tubed_pump,Mechanics Altered,1
+tubed_pump,Misassembled,1
+tubed_pump,No Pressure,1
+tubed_pump,Premature Elective Replacement Indicator,1
+tubed_pump,Premature End-of-Life Indicator,1
+tubed_pump,Residue After Decontamination,1
+tubed_pump,Separation Problem,1
+tubed_pump,Unintended Power Up,1
+tubed_pump,Unintended System Motion,1
 ecg_patch,Failure to Transmit Record,542
 ecg_patch,Patient-Device Incompatibility,490
 ecg_patch,Use of Device Problem,290

@@ -26,17 +26,18 @@
       "text_sample": {
         "n_sampled": 800,
         "label_pct": {
-          "early_detachment": 21.1,
-          "skin_irritation": 24.0,
-          "blister_or_wound": 28.4,
-          "allergic_reaction": 10.2,
-          "removal_injury": 0.4,
-          "not_adhesive_related": 15.9
+          "early_detachment": 21.0,
+          "skin_irritation": 20.4,
+          "blister_or_wound": 4.6,
+          "site_infection": 35.1,
+          "allergic_reaction": 8.0,
+          "removal_injury": 0.2,
+          "not_adhesive_related": 10.6
         },
-        "skin_outcome_pct_of_relevant": 74.9,
+        "skin_outcome_pct_of_relevant": 76.5,
         "detachment_factor_pct": {
           "sweat_or_exercise": 8.3,
-          "water": 4.1,
+          "water": 4.2,
           "heat_or_humidity": 0.0,
           "overpatch_or_barrier": 0.0,
           "clothing_snag": 0.0
@@ -72,12 +73,13 @@
         "label_pct": {
           "early_detachment": 6.9,
           "skin_irritation": 10.3,
-          "blister_or_wound": 66.9,
-          "allergic_reaction": 5.1,
+          "blister_or_wound": 0.6,
+          "site_infection": 70.3,
+          "allergic_reaction": 4.6,
           "removal_injury": 0.6,
-          "not_adhesive_related": 10.3
+          "not_adhesive_related": 6.9
         },
-        "skin_outcome_pct_of_relevant": 92.4,
+        "skin_outcome_pct_of_relevant": 92.6,
         "detachment_factor_pct": {
           "sweat_or_exercise": 0.0,
           "water": 0.0,
@@ -114,17 +116,18 @@
       "text_sample": {
         "n_sampled": 800,
         "label_pct": {
-          "early_detachment": 47.6,
-          "skin_irritation": 6.4,
-          "blister_or_wound": 8.1,
-          "allergic_reaction": 1.8,
+          "early_detachment": 49.5,
+          "skin_irritation": 6.1,
+          "blister_or_wound": 1.0,
+          "site_infection": 5.2,
+          "allergic_reaction": 1.5,
           "removal_injury": 0.0,
-          "not_adhesive_related": 36.1
+          "not_adhesive_related": 36.6
         },
-        "skin_outcome_pct_of_relevant": 25.4,
+        "skin_outcome_pct_of_relevant": 21.9,
         "detachment_factor_pct": {
-          "sweat_or_exercise": 4.5,
-          "water": 2.9,
+          "sweat_or_exercise": 4.3,
+          "water": 3.0,
           "heat_or_humidity": 0.8,
           "overpatch_or_barrier": 0.0,
           "clothing_snag": 0.0
@@ -135,43 +138,44 @@
     },
     "tubed_pump": {
       "label": "Tubed insulin pump",
-      "reports_2019_2026": 18878697,
-      "adhesion_coded": 452960,
-      "adhesion_coded_pct": 2.4,
-      "skin_coded": 480711,
-      "skin_coded_pct": 2.5,
-      "injury_pct": 37.6,
+      "reports_2019_2026": 1628735,
+      "adhesion_coded": 19267,
+      "adhesion_coded_pct": 1.2,
+      "skin_coded": 507,
+      "skin_coded_pct": 0.0,
+      "injury_pct": 9.8,
       "top_problem_codes": {
-        "Failure to Osseointegrate": 2537151,
-        "Adverse Event Without Identified Device or Use Problem": 1412429,
-        "Wireless Communication Problem": 1060720,
-        "Loss of Osseointegration": 926672,
-        "Break": 833978
+        "Pumping Stopped": 384902,
+        "Obstruction of Flow": 119563,
+        "Charging Problem": 107300,
+        "Incorrect Measurement": 98590,
+        "Battery Problem": 90888
       },
       "top_skin_patient_problems": {
-        "Inflammation": 193160,
-        "Swelling/ Edema": 111143,
-        "Hypersensitivity/Allergic reaction": 40889,
-        "Skin Inflammation/ Irritation": 38139,
-        "Erythema": 20441
+        "Skin Inflammation/ Irritation": 118,
+        "Skin Infection": 44,
+        "Itching Sensation": 43,
+        "Swelling/ Edema": 43,
+        "Abrasion": 42
       },
       "text_sample": {
         "n_sampled": 800,
         "label_pct": {
-          "early_detachment": 23.0,
-          "skin_irritation": 13.6,
-          "blister_or_wound": 16.9,
-          "allergic_reaction": 5.5,
+          "early_detachment": 36.0,
+          "skin_irritation": 6.6,
+          "blister_or_wound": 0.2,
+          "site_infection": 0.6,
+          "allergic_reaction": 0.4,
           "removal_injury": 0.1,
-          "not_adhesive_related": 40.9
+          "not_adhesive_related": 56.0
         },
-        "skin_outcome_pct_of_relevant": 61.1,
+        "skin_outcome_pct_of_relevant": 18.2,
         "detachment_factor_pct": {
-          "sweat_or_exercise": 7.6,
-          "water": 5.4,
-          "heat_or_humidity": 3.3,
-          "overpatch_or_barrier": 1.1,
-          "clothing_snag": 0.0
+          "sweat_or_exercise": 2.1,
+          "water": 3.1,
+          "heat_or_humidity": 1.0,
+          "overpatch_or_barrier": 1.0,
+          "clothing_snag": 1.0
         },
         "detachment_failure_day_median": null,
         "detachment_failure_day_n": 0
@@ -203,11 +207,12 @@
         "n_sampled": 573,
         "label_pct": {
           "early_detachment": 1.9,
-          "skin_irritation": 11.7,
-          "blister_or_wound": 19.2,
-          "allergic_reaction": 65.8,
+          "skin_irritation": 11.0,
+          "blister_or_wound": 9.1,
+          "site_infection": 14.8,
+          "allergic_reaction": 62.5,
           "removal_injury": 0.0,
-          "not_adhesive_related": 1.4
+          "not_adhesive_related": 0.7
         },
         "skin_outcome_pct_of_relevant": 98.1,
         "detachment_factor_pct": {

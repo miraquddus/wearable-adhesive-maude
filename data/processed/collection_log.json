@@ -788,300 +788,265 @@
   "tubed_pump": {
    "label": "Tubed insulin pump",
    "skin_terms": [
-    "Inflammation",
-    "Swelling/ Edema",
-    "Hypersensitivity/Allergic reaction",
     "Skin Inflammation/ Irritation",
-    "Erythema",
-    "Wound Dehiscence",
     "Skin Infection",
+    "Itching Sensation",
+    "Swelling/ Edema",
+    "Abrasion",
+    "Skin Irritation",
+    "Wound Dehiscence",
+    "Erythema",
+    "Burn(s)",
+    "Rash",
+    "Hypersensitivity/Allergic reaction",
     "Scar Tissue",
     "Swelling",
-    "Post Operative Wound Infection",
     "Burning Sensation",
-    "Eye Irritation",
-    "Burn(s)",
-    "Itching Sensation",
-    "Rash",
-    "Skin Irritation",
-    "Blister",
-    "Partial thickness (Second Degree) Burn",
-    "Abrasion",
+    "Inflammation",
     "Irritation",
+    "Skin Inflammation",
     "Ulcer",
-    "Scarring",
-    "Superficial (First Degree) Burn",
-    "Skin Discoloration",
-    "Skin Tears",
+    "Heartburn/Indigestion",
+    "Skin Burning Sensation",
     "Skin Erosion",
     "Pressure Sore/Ulcer",
-    "Corneal Ulcer",
-    "Eye Burn",
-    "Burn, Thermal",
-    "Skin Burning Sensation",
-    "Full thickness (Third Degree) Burn",
-    "Twitching",
-    "Heartburn/Indigestion",
-    "Localized Skin Lesion",
-    "Wound Infection",
-    "Corneal Abrasion",
-    "Urticaria",
+    "Scarring",
+    "Skin Tears",
+    "Blister",
     "Dyskinesia",
-    "Skin Inflammation",
-    "Skin Disorders",
-    "Contact Dermatitis",
-    "Corneal Scar",
+    "Superficial (First Degree) Burn",
+    "Twitching",
     "Caustic/Chemical Burns",
-    "Joint Swelling",
-    "Bowel Burn",
-    "Tissue Irritation",
+    "Eye Irritation",
+    "Partial thickness (Second Degree) Burn",
+    "Skin Discoloration",
     "Stomach Ulceration",
-    "Dry Skin",
-    "Ulceration",
-    "Medical Device Site Inflammation",
-    "Abnormal scarring",
-    "Upper Respiratory Tract Irritation",
-    "Miscarriage",
-    "Cryogenic Burn",
-    "Radiation Burn",
-    "Gastroesophageal Burn",
-    "Unspecified Skin and Subcutaneous Tissue Problem",
-    "Skin Maceration",
-    "Middle Ear Inflammation",
-    "Wound Odor",
-    "Suture Abrasion",
-    "Scar Excision",
-    "Administration Site Swelling",
-    "Radiodermatitis",
-    "Lead(s), Burn(s) From",
-    "Nipple Ulceration",
-    "Allergic reaction",
-    "Airway Burns"
+    "Urticaria"
    ],
    "windows": [
     {
      "start": "20190101",
      "end": "20190331",
-     "candidates": 11400,
+     "candidates": 371,
      "sampled": 25,
-     "skip": 1322
+     "skip": 41
     },
     {
      "start": "20190401",
      "end": "20190630",
-     "candidates": 12876,
+     "candidates": 436,
      "sampled": 25,
-     "skip": 1389
+     "skip": 43
     },
     {
      "start": "20190701",
      "end": "20190930",
-     "candidates": 15706,
+     "candidates": 597,
      "sampled": 25,
-     "skip": 15362
+     "skip": 371
     },
     {
      "start": "20191001",
      "end": "20191231",
-     "candidates": 19795,
+     "candidates": 646,
      "sampled": 25,
-     "skip": 11876
+     "skip": 262
     },
     {
      "start": "20200101",
      "end": "20200331",
-     "candidates": 14340,
+     "candidates": 483,
      "sampled": 25,
-     "skip": 4206
+     "skip": 141
     },
     {
      "start": "20200401",
      "end": "20200630",
-     "candidates": 12108,
+     "candidates": 429,
      "sampled": 25,
-     "skip": 4526
+     "skip": 142
     },
     {
      "start": "20200701",
      "end": "20200930",
-     "candidates": 13305,
+     "candidates": 462,
      "sampled": 25,
-     "skip": 4562
+     "skip": 249
     },
     {
      "start": "20201001",
      "end": "20201231",
-     "candidates": 13465,
+     "candidates": 618,
      "sampled": 25,
-     "skip": 7994
+     "skip": 273
     },
     {
      "start": "20210101",
      "end": "20210331",
-     "candidates": 12251,
+     "candidates": 613,
      "sampled": 25,
-     "skip": 4379
+     "skip": 469
     },
     {
      "start": "20210401",
      "end": "20210630",
-     "candidates": 12774,
+     "candidates": 585,
      "sampled": 25,
-     "skip": 7513
+     "skip": 379
     },
     {
      "start": "20210701",
      "end": "20210930",
-     "candidates": 13542,
+     "candidates": 701,
      "sampled": 25,
-     "skip": 6064
+     "skip": 231
     },
     {
      "start": "20211001",
      "end": "20211231",
-     "candidates": 12460,
+     "candidates": 796,
      "sampled": 25,
-     "skip": 3701
+     "skip": 461
     },
     {
      "start": "20220101",
      "end": "20220331",
-     "candidates": 11570,
+     "candidates": 556,
      "sampled": 25,
-     "skip": 7385
+     "skip": 181
     },
     {
      "start": "20220401",
      "end": "20220630",
-     "candidates": 14743,
+     "candidates": 499,
      "sampled": 25,
-     "skip": 11327
+     "skip": 434
     },
     {
      "start": "20220701",
      "end": "20220930",
-     "candidates": 20152,
+     "candidates": 820,
      "sampled": 25,
-     "skip": 5818
+     "skip": 133
     },
     {
      "start": "20221001",
      "end": "20221231",
-     "candidates": 19518,
+     "candidates": 306,
      "sampled": 25,
-     "skip": 4261
+     "skip": 280
     },
     {
      "start": "20230101",
      "end": "20230331",
-     "candidates": 16205,
+     "candidates": 256,
      "sampled": 25,
-     "skip": 8964
+     "skip": 81
     },
     {
      "start": "20230401",
      "end": "20230630",
-     "candidates": 16556,
+     "candidates": 205,
      "sampled": 25,
-     "skip": 10401
+     "skip": 22
     },
     {
      "start": "20230701",
      "end": "20230930",
-     "candidates": 16820,
+     "candidates": 212,
      "sampled": 25,
-     "skip": 2916
+     "skip": 130
     },
     {
      "start": "20231001",
      "end": "20231231",
-     "candidates": 17059,
+     "candidates": 146,
      "sampled": 25,
-     "skip": 16707
+     "skip": 66
     },
     {
      "start": "20240101",
      "end": "20240331",
-     "candidates": 18608,
+     "candidates": 165,
      "sampled": 25,
-     "skip": 16997
+     "skip": 128
     },
     {
      "start": "20240401",
      "end": "20240630",
-     "candidates": 23034,
+     "candidates": 106,
      "sampled": 25,
-     "skip": 16475
+     "skip": 43
     },
     {
      "start": "20240701",
      "end": "20240930",
-     "candidates": 25207,
+     "candidates": 126,
      "sampled": 25,
-     "skip": 22379
+     "skip": 26
     },
     {
      "start": "20241001",
      "end": "20241231",
-     "candidates": 17643,
+     "candidates": 110,
      "sampled": 25,
-     "skip": 11024
+     "skip": 41
     },
     {
      "start": "20250101",
      "end": "20250331",
-     "candidates": 15671,
+     "candidates": 51,
      "sampled": 25,
-     "skip": 13598
+     "skip": 15
     },
     {
      "start": "20250401",
      "end": "20250630",
-     "candidates": 14184,
+     "candidates": 86,
      "sampled": 25,
-     "skip": 3421
+     "skip": 42
     },
     {
      "start": "20250701",
      "end": "20250930",
-     "candidates": 15768,
+     "candidates": 147,
      "sampled": 25,
-     "skip": 5252
+     "skip": 42
     },
     {
      "start": "20251001",
      "end": "20251231",
-     "candidates": 16089,
+     "candidates": 187,
      "sampled": 25,
-     "skip": 7959
+     "skip": 99
     },
     {
      "start": "20260101",
      "end": "20260331",
-     "candidates": 21186,
+     "candidates": 298,
      "sampled": 25,
-     "skip": 10863
+     "skip": 197
     },
     {
      "start": "20260401",
      "end": "20260630",
-     "candidates": 39910,
+     "candidates": 546,
      "sampled": 25,
-     "skip": 12676
+     "skip": 248
     },
     {
      "start": "20260701",
      "end": "20260930",
-     "candidates": 47357,
+     "candidates": 499,
      "sampled": 25,
-     "skip": 12622
+     "skip": 313
     },
     {
      "start": "20261001",
      "end": "20261130",
-     "candidates": 17812,
+     "candidates": 223,
      "sampled": 25,
-     "skip": 7954
+     "skip": 12
     }
    ]
   },
@@ -1172,7 +1137,7 @@
      "end": "20201231",
      "candidates": 26,
      "sampled": 25,
-     "skip": 1
+     "skip": 0
     },
     {
      "start": "20210101",
@@ -1193,7 +1158,7 @@
      "end": "20210930",
      "candidates": 30,
      "sampled": 25,
-     "skip": 2
+     "skip": 5
     },
     {
      "start": "20211001",
@@ -1346,5 +1311,5 @@
   }
  },
  "n_requests": 332,
- "collected_at": "2026-12-12T18:01:37+00:00"
+ "collected_at": "2026-12-12T18:06:32+00:00"
 }

@@ -1,0 +1,1350 @@
+{
+ "start": "20190101",
+ "end": "20261130",
+ "groups": {
+  "cgm_rx": {
+   "label": "Prescription CGM",
+   "skin_terms": [
+    "Skin Infection",
+    "Erythema",
+    "Skin Inflammation/ Irritation",
+    "Itching Sensation",
+    "Rash",
+    "Swelling/ Edema",
+    "Skin Irritation",
+    "Hypersensitivity/Allergic reaction",
+    "Blister",
+    "Burning Sensation",
+    "Skin Burning Sensation",
+    "Scar Tissue",
+    "Swelling",
+    "Burn(s)",
+    "Inflammation",
+    "Scarring",
+    "Skin Discoloration",
+    "Skin Inflammation",
+    "Caustic/Chemical Burns",
+    "Contact Dermatitis",
+    "Abrasion",
+    "Skin Tears",
+    "Urticaria",
+    "Localized Skin Lesion",
+    "Skin Erosion",
+    "Twitching",
+    "Irritation",
+    "Superficial (First Degree) Burn",
+    "Partial thickness (Second Degree) Burn",
+    "Burn, Thermal",
+    "Heartburn/Indigestion",
+    "Ulcer",
+    "Wound Dehiscence",
+    "Full thickness (Third Degree) Burn",
+    "Wound Odor",
+    "Eye Burn",
+    "Eye Irritation",
+    "Unspecified Skin and Subcutaneous Tissue Problem",
+    "Wound Infection",
+    "Corneal Abrasion",
+    "Dry Skin",
+    "Pressure Sore/Ulcer",
+    "Ulceration",
+    "Abnormal scarring",
+    "Dyskinesia",
+    "Post Operative Wound Infection",
+    "Stomach Ulceration",
+    "Upper Respiratory Tract Irritation"
+   ],
+   "windows": [
+    {
+     "start": "20190101",
+     "end": "20190331",
+     "candidates": 515,
+     "sampled": 25,
+     "skip": 138
+    },
+    {
+     "start": "20190401",
+     "end": "20190630",
+     "candidates": 576,
+     "sampled": 25,
+     "skip": 311
+    },
+    {
+     "start": "20190701",
+     "end": "20190930",
+     "candidates": 508,
+     "sampled": 25,
+     "skip": 145
+    },
+    {
+     "start": "20191001",
+     "end": "20191231",
+     "candidates": 508,
+     "sampled": 25,
+     "skip": 50
+    },
+    {
+     "start": "20200101",
+     "end": "20200331",
+     "candidates": 465,
+     "sampled": 25,
+     "skip": 80
+    },
+    {
+     "start": "20200401",
+     "end": "20200630",
+     "candidates": 471,
+     "sampled": 25,
+     "skip": 352
+    },
+    {
+     "start": "20200701",
+     "end": "20200930",
+     "candidates": 482,
+     "sampled": 25,
+     "skip": 331
+    },
+    {
+     "start": "20201001",
+     "end": "20201231",
+     "candidates": 365,
+     "sampled": 25,
+     "skip": 249
+    },
+    {
+     "start": "20210101",
+     "end": "20210331",
+     "candidates": 427,
+     "sampled": 25,
+     "skip": 326
+    },
+    {
+     "start": "20210401",
+     "end": "20210630",
+     "candidates": 392,
+     "sampled": 25,
+     "skip": 277
+    },
+    {
+     "start": "20210701",
+     "end": "20210930",
+     "candidates": 381,
+     "sampled": 25,
+     "skip": 315
+    },
+    {
+     "start": "20211001",
+     "end": "20211231",
+     "candidates": 287,
+     "sampled": 25,
+     "skip": 6
+    },
+    {
+     "start": "20220101",
+     "end": "20220331",
+     "candidates": 259,
+     "sampled": 25,
+     "skip": 21
+    },
+    {
+     "start": "20220401",
+     "end": "20220630",
+     "candidates": 330,
+     "sampled": 25,
+     "skip": 66
+    },
+    {
+     "start": "20220701",
+     "end": "20220930",
+     "candidates": 412,
+     "sampled": 25,
+     "skip": 187
+    },
+    {
+     "start": "20221001",
+     "end": "20221231",
+     "candidates": 464,
+     "sampled": 25,
+     "skip": 380
+    },
+    {
+     "start": "20230101",
+     "end": "20230331",
+     "candidates": 662,
+     "sampled": 25,
+     "skip": 475
+    },
+    {
+     "start": "20230401",
+     "end": "20230630",
+     "candidates": 688,
+     "sampled": 25,
+     "skip": 237
+    },
+    {
+     "start": "20230701",
+     "end": "20230930",
+     "candidates": 894,
+     "sampled": 25,
+     "skip": 758
+    },
+    {
+     "start": "20231001",
+     "end": "20231231",
+     "candidates": 721,
+     "sampled": 25,
+     "skip": 504
+    },
+    {
+     "start": "20240101",
+     "end": "20240331",
+     "candidates": 702,
+     "sampled": 25,
+     "skip": 385
+    },
+    {
+     "start": "20240401",
+     "end": "20240630",
+     "candidates": 913,
+     "sampled": 25,
+     "skip": 301
+    },
+    {
+     "start": "20240701",
+     "end": "20240930",
+     "candidates": 1284,
+     "sampled": 25,
+     "skip": 1194
+    },
+    {
+     "start": "20241001",
+     "end": "20241231",
+     "candidates": 910,
+     "sampled": 25,
+     "skip": 100
+    },
+    {
+     "start": "20250101",
+     "end": "20250331",
+     "candidates": 685,
+     "sampled": 25,
+     "skip": 521
+    },
+    {
+     "start": "20250401",
+     "end": "20250630",
+     "candidates": 840,
+     "sampled": 25,
+     "skip": 443
+    },
+    {
+     "start": "20250701",
+     "end": "20250930",
+     "candidates": 952,
+     "sampled": 25,
+     "skip": 562
+    },
+    {
+     "start": "20251001",
+     "end": "20251231",
+     "candidates": 807,
+     "sampled": 25,
+     "skip": 503
+    },
+    {
+     "start": "20260101",
+     "end": "20260331",
+     "candidates": 821,
+     "sampled": 25,
+     "skip": 443
+    },
+    {
+     "start": "20260401",
+     "end": "20260630",
+     "candidates": 1402,
+     "sampled": 25,
+     "skip": 1351
+    },
+    {
+     "start": "20260701",
+     "end": "20260930",
+     "candidates": 5545,
+     "sampled": 25,
+     "skip": 2187
+    },
+    {
+     "start": "20261001",
+     "end": "20261130",
+     "candidates": 1118,
+     "sampled": 25,
+     "skip": 680
+    }
+   ]
+  },
+  "cgm_otc": {
+   "label": "Over-the-counter CGM",
+   "skin_terms": [
+    "Erythema",
+    "Skin Inflammation/ Irritation",
+    "Skin Infection",
+    "Rash",
+    "Itching Sensation",
+    "Swelling/ Edema",
+    "Burning Sensation",
+    "Hypersensitivity/Allergic reaction",
+    "Blister",
+    "Skin Discoloration",
+    "Inflammation",
+    "Skin Burning Sensation",
+    "Skin Erosion"
+   ],
+   "windows": [
+    {
+     "start": "20190101",
+     "end": "20190331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20190401",
+     "end": "20190630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20190701",
+     "end": "20190930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20191001",
+     "end": "20191231",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20200101",
+     "end": "20200331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20200401",
+     "end": "20200630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20200701",
+     "end": "20200930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20201001",
+     "end": "20201231",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20210101",
+     "end": "20210331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20210401",
+     "end": "20210630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20210701",
+     "end": "20210930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20211001",
+     "end": "20211231",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20220101",
+     "end": "20220331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20220401",
+     "end": "20220630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20220701",
+     "end": "20220930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20221001",
+     "end": "20221231",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20230101",
+     "end": "20230331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20230401",
+     "end": "20230630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20230701",
+     "end": "20230930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20231001",
+     "end": "20231231",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20240101",
+     "end": "20240331",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20240401",
+     "end": "20240630",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20240701",
+     "end": "20240930",
+     "candidates": 0,
+     "sampled": 0,
+     "skip": 0
+    },
+    {
+     "start": "20241001",
+     "end": "20241231",
+     "candidates": 11,
+     "sampled": 11,
+     "skip": 0
+    },
+    {
+     "start": "20250101",
+     "end": "20250331",
+     "candidates": 27,
+     "sampled": 25,
+     "skip": 2
+    },
+    {
+     "start": "20250401",
+     "end": "20250630",
+     "candidates": 25,
+     "sampled": 25,
+     "skip": 0
+    },
+    {
+     "start": "20250701",
+     "end": "20250930",
+     "candidates": 24,
+     "sampled": 24,
+     "skip": 0
+    },
+    {
+     "start": "20251001",
+     "end": "20251231",
+     "candidates": 20,
+     "sampled": 20,
+     "skip": 0
+    },
+    {
+     "start": "20260101",
+     "end": "20260331",
+     "candidates": 18,
+     "sampled": 18,
+     "skip": 0
+    },
+    {
+     "start": "20260401",
+     "end": "20260630",
+     "candidates": 27,
+     "sampled": 25,
+     "skip": 1
+    },
+    {
+     "start": "20260701",
+     "end": "20260930",
+     "candidates": 17,
+     "sampled": 17,
+     "skip": 0
+    },
+    {
+     "start": "20261001",
+     "end": "20261130",
+     "candidates": 10,
+     "sampled": 10,
+     "skip": 0
+    }
+   ]
+  },
+  "patch_pump": {
+   "label": "Patch insulin pump",
+   "skin_terms": [
+    "Erythema",
+    "Skin Inflammation/ Irritation",
+    "Swelling/ Edema",
+    "Skin Infection",
+    "Itching Sensation",
+    "Scar Tissue",
+    "Rash",
+    "Burning Sensation",
+    "Urticaria",
+    "Irritation",
+    "Skin Irritation",
+    "Hypersensitivity/Allergic reaction",
+    "Dyskinesia",
+    "Swelling",
+    "Burn(s)",
+    "Contact Dermatitis",
+    "Skin Tears",
+    "Inflammation",
+    "Skin Discoloration",
+    "Skin Erosion",
+    "Skin Inflammation",
+    "Ulcer",
+    "Caustic/Chemical Burns",
+    "Abrasion",
+    "Wound Dehiscence",
+    "Blister",
+    "Scarring",
+    "Heartburn/Indigestion",
+    "Post Operative Wound Infection"
+   ],
+   "windows": [
+    {
+     "start": "20190101",
+     "end": "20190331",
+     "candidates": 680,
+     "sampled": 25,
+     "skip": 146
+    },
+    {
+     "start": "20190401",
+     "end": "20190630",
+     "candidates": 913,
+     "sampled": 25,
+     "skip": 843
+    },
+    {
+     "start": "20190701",
+     "end": "20190930",
+     "candidates": 1041,
+     "sampled": 25,
+     "skip": 635
+    },
+    {
+     "start": "20191001",
+     "end": "20191231",
+     "candidates": 1102,
+     "sampled": 25,
+     "skip": 489
+    },
+    {
+     "start": "20200101",
+     "end": "20200331",
+     "candidates": 966,
+     "sampled": 25,
+     "skip": 6
+    },
+    {
+     "start": "20200401",
+     "end": "20200630",
+     "candidates": 1055,
+     "sampled": 25,
+     "skip": 210
+    },
+    {
+     "start": "20200701",
+     "end": "20200930",
+     "candidates": 808,
+     "sampled": 25,
+     "skip": 12
+    },
+    {
+     "start": "20201001",
+     "end": "20201231",
+     "candidates": 605,
+     "sampled": 25,
+     "skip": 104
+    },
+    {
+     "start": "20210101",
+     "end": "20210331",
+     "candidates": 706,
+     "sampled": 25,
+     "skip": 266
+    },
+    {
+     "start": "20210401",
+     "end": "20210630",
+     "candidates": 978,
+     "sampled": 25,
+     "skip": 119
+    },
+    {
+     "start": "20210701",
+     "end": "20210930",
+     "candidates": 1131,
+     "sampled": 25,
+     "skip": 330
+    },
+    {
+     "start": "20211001",
+     "end": "20211231",
+     "candidates": 957,
+     "sampled": 25,
+     "skip": 416
+    },
+    {
+     "start": "20220101",
+     "end": "20220331",
+     "candidates": 709,
+     "sampled": 25,
+     "skip": 433
+    },
+    {
+     "start": "20220401",
+     "end": "20220630",
+     "candidates": 1216,
+     "sampled": 25,
+     "skip": 533
+    },
+    {
+     "start": "20220701",
+     "end": "20220930",
+     "candidates": 2132,
+     "sampled": 25,
+     "skip": 2087
+    },
+    {
+     "start": "20221001",
+     "end": "20221231",
+     "candidates": 1316,
+     "sampled": 25,
+     "skip": 1068
+    },
+    {
+     "start": "20230101",
+     "end": "20230331",
+     "candidates": 1616,
+     "sampled": 25,
+     "skip": 1340
+    },
+    {
+     "start": "20230401",
+     "end": "20230630",
+     "candidates": 2013,
+     "sampled": 25,
+     "skip": 1574
+    },
+    {
+     "start": "20230701",
+     "end": "20230930",
+     "candidates": 2988,
+     "sampled": 25,
+     "skip": 2191
+    },
+    {
+     "start": "20231001",
+     "end": "20231231",
+     "candidates": 2997,
+     "sampled": 25,
+     "skip": 153
+    },
+    {
+     "start": "20240101",
+     "end": "20240331",
+     "candidates": 3698,
+     "sampled": 25,
+     "skip": 1424
+    },
+    {
+     "start": "20240401",
+     "end": "20240630",
+     "candidates": 5012,
+     "sampled": 25,
+     "skip": 1119
+    },
+    {
+     "start": "20240701",
+     "end": "20240930",
+     "candidates": 7562,
+     "sampled": 25,
+     "skip": 2881
+    },
+    {
+     "start": "20241001",
+     "end": "20241231",
+     "candidates": 5699,
+     "sampled": 25,
+     "skip": 2037
+    },
+    {
+     "start": "20250101",
+     "end": "20250331",
+     "candidates": 5964,
+     "sampled": 25,
+     "skip": 2200
+    },
+    {
+     "start": "20250401",
+     "end": "20250630",
+     "candidates": 7001,
+     "sampled": 25,
+     "skip": 5717
+    },
+    {
+     "start": "20250701",
+     "end": "20250930",
+     "candidates": 8260,
+     "sampled": 25,
+     "skip": 6887
+    },
+    {
+     "start": "20251001",
+     "end": "20251231",
+     "candidates": 10032,
+     "sampled": 25,
+     "skip": 6614
+    },
+    {
+     "start": "20260101",
+     "end": "20260331",
+     "candidates": 7787,
+     "sampled": 25,
+     "skip": 3655
+    },
+    {
+     "start": "20260401",
+     "end": "20260630",
+     "candidates": 9268,
+     "sampled": 25,
+     "skip": 3238
+    },
+    {
+     "start": "20260701",
+     "end": "20260930",
+     "candidates": 11404,
+     "sampled": 25,
+     "skip": 3446
+    },
+    {
+     "start": "20261001",
+     "end": "20261130",
+     "candidates": 3994,
+     "sampled": 25,
+     "skip": 1443
+    }
+   ]
+  },
+  "tubed_pump": {
+   "label": "Tubed insulin pump",
+   "skin_terms": [
+    "Inflammation",
+    "Swelling/ Edema",
+    "Hypersensitivity/Allergic reaction",
+    "Skin Inflammation/ Irritation",
+    "Erythema",
+    "Wound Dehiscence",
+    "Skin Infection",
+    "Scar Tissue",
+    "Swelling",
+    "Post Operative Wound Infection",
+    "Burning Sensation",
+    "Eye Irritation",
+    "Burn(s)",
+    "Itching Sensation",
+    "Rash",
+    "Skin Irritation",
+    "Blister",
+    "Partial thickness (Second Degree) Burn",
+    "Abrasion",
+    "Irritation",
+    "Ulcer",
+    "Scarring",
+    "Superficial (First Degree) Burn",
+    "Skin Discoloration",
+    "Skin Tears",
+    "Skin Erosion",
+    "Pressure Sore/Ulcer",
+    "Corneal Ulcer",
+    "Eye Burn",
+    "Burn, Thermal",
+    "Skin Burning Sensation",
+    "Full thickness (Third Degree) Burn",
+    "Twitching",
+    "Heartburn/Indigestion",
+    "Localized Skin Lesion",
+    "Wound Infection",
+    "Corneal Abrasion",
+    "Urticaria",
+    "Dyskinesia",
+    "Skin Inflammation",
+    "Skin Disorders",
+    "Contact Dermatitis",
+    "Corneal Scar",
+    "Caustic/Chemical Burns",
+    "Joint Swelling",
+    "Bowel Burn",
+    "Tissue Irritation",
+    "Stomach Ulceration",
+    "Dry Skin",
+    "Ulceration",
+    "Medical Device Site Inflammation",
+    "Abnormal scarring",
+    "Upper Respiratory Tract Irritation",
+    "Miscarriage",
+    "Cryogenic Burn",
+    "Radiation Burn",
+    "Gastroesophageal Burn",
+    "Unspecified Skin and Subcutaneous Tissue Problem",
+    "Skin Maceration",
+    "Middle Ear Inflammation",
+    "Wound Odor",
+    "Suture Abrasion",
+    "Scar Excision",
+    "Administration Site Swelling",
+    "Radiodermatitis",
+    "Lead(s), Burn(s) From",
+    "Nipple Ulceration",
+    "Allergic reaction",
+    "Airway Burns"
+   ],
+   "windows": [
+    {
+     "start": "20190101",
+     "end": "20190331",
+     "candidates": 11400,
+     "sampled": 25,
+     "skip": 1322
+    },
+    {
+     "start": "20190401",
+     "end": "20190630",
+     "candidates": 12876,
+     "sampled": 25,
+     "skip": 1389
+    },
+    {
+     "start": "20190701",
+     "end": "20190930",
+     "candidates": 15706,
+     "sampled": 25,
+     "skip": 15362
+    },
+    {
+     "start": "20191001",
+     "end": "20191231",
+     "candidates": 19795,
+     "sampled": 25,
+     "skip": 11876
+    },
+    {
+     "start": "20200101",
+     "end": "20200331",
+     "candidates": 14340,
+     "sampled": 25,
+     "skip": 4206
+    },
+    {
+     "start": "20200401",
+     "end": "20200630",
+     "candidates": 12108,
+     "sampled": 25,
+     "skip": 4526
+    },
+    {
+     "start": "20200701",
+     "end": "20200930",
+     "candidates": 13305,
+     "sampled": 25,
+     "skip": 4562
+    },
+    {
+     "start": "20201001",
+     "end": "20201231",
+     "candidates": 13465,
+     "sampled": 25,
+     "skip": 7994
+    },
+    {
+     "start": "20210101",
+     "end": "20210331",
+     "candidates": 12251,
+     "sampled": 25,
+     "skip": 4379
+    },
+    {
+     "start": "20210401",
+     "end": "20210630",
+     "candidates": 12774,
+     "sampled": 25,
+     "skip": 7513
+    },
+    {
+     "start": "20210701",
+     "end": "20210930",
+     "candidates": 13542,
+     "sampled": 25,
+     "skip": 6064
+    },
+    {
+     "start": "20211001",
+     "end": "20211231",
+     "candidates": 12460,
+     "sampled": 25,
+     "skip": 3701
+    },
+    {
+     "start": "20220101",
+     "end": "20220331",
+     "candidates": 11570,
+     "sampled": 25,
+     "skip": 7385
+    },
+    {
+     "start": "20220401",
+     "end": "20220630",
+     "candidates": 14743,
+     "sampled": 25,
+     "skip": 11327
+    },
+    {
+     "start": "20220701",
+     "end": "20220930",
+     "candidates": 20152,
+     "sampled": 25,
+     "skip": 5818
+    },
+    {
+     "start": "20221001",
+     "end": "20221231",
+     "candidates": 19518,
+     "sampled": 25,
+     "skip": 4261
+    },
+    {
+     "start": "20230101",
+     "end": "20230331",
+     "candidates": 16205,
+     "sampled": 25,
+     "skip": 8964
+    },
+    {
+     "start": "20230401",
+     "end": "20230630",
+     "candidates": 16556,
+     "sampled": 25,
+     "skip": 10401
+    },
+    {
+     "start": "20230701",
+     "end": "20230930",
+     "candidates": 16820,
+     "sampled": 25,
+     "skip": 2916
+    },
+    {
+     "start": "20231001",
+     "end": "20231231",
+     "candidates": 17059,
+     "sampled": 25,
+     "skip": 16707
+    },
+    {
+     "start": "20240101",
+     "end": "20240331",
+     "candidates": 18608,
+     "sampled": 25,
+     "skip": 16997
+    },
+    {
+     "start": "20240401",
+     "end": "20240630",
+     "candidates": 23034,
+     "sampled": 25,
+     "skip": 16475
+    },
+    {
+     "start": "20240701",
+     "end": "20240930",
+     "candidates": 25207,
+     "sampled": 25,
+     "skip": 22379
+    },
+    {
+     "start": "20241001",
+     "end": "20241231",
+     "candidates": 17643,
+     "sampled": 25,
+     "skip": 11024
+    },
+    {
+     "start": "20250101",
+     "end": "20250331",
+     "candidates": 15671,
+     "sampled": 25,
+     "skip": 13598
+    },
+    {
+     "start": "20250401",
+     "end": "20250630",
+     "candidates": 14184,
+     "sampled": 25,
+     "skip": 3421
+    },
+    {
+     "start": "20250701",
+     "end": "20250930",
+     "candidates": 15768,
+     "sampled": 25,
+     "skip": 5252
+    },
+    {
+     "start": "20251001",
+     "end": "20251231",
+     "candidates": 16089,
+     "sampled": 25,
+     "skip": 7959
+    },
+    {
+     "start": "20260101",
+     "end": "20260331",
+     "candidates": 21186,
+     "sampled": 25,
+     "skip": 10863
+    },
+    {
+     "start": "20260401",
+     "end": "20260630",
+     "candidates": 39910,
+     "sampled": 25,
+     "skip": 12676
+    },
+    {
+     "start": "20260701",
+     "end": "20260930",
+     "candidates": 47357,
+     "sampled": 25,
+     "skip": 12622
+    },
+    {
+     "start": "20261001",
+     "end": "20261130",
+     "candidates": 17812,
+     "sampled": 25,
+     "skip": 7954
+    }
+   ]
+  },
+  "ecg_patch": {
+   "label": "ECG monitoring patch",
+   "skin_terms": [
+    "Skin Inflammation/ Irritation",
+    "Hypersensitivity/Allergic reaction",
+    "Skin Irritation",
+    "Contact Dermatitis",
+    "Skin Infection",
+    "Blister",
+    "Itching Sensation",
+    "Erythema",
+    "Skin Burning Sensation",
+    "Rash",
+    "Burn(s)",
+    "Scar Tissue",
+    "Caustic/Chemical Burns",
+    "Burning Sensation",
+    "Skin Discoloration",
+    "Skin Tears",
+    "Superficial (First Degree) Burn",
+    "Swelling/ Edema",
+    "Urticaria",
+    "Abnormal scarring",
+    "Partial thickness (Second Degree) Burn",
+    "Wound Infection",
+    "Dry Skin",
+    "Full thickness (Third Degree) Burn",
+    "Heartburn/Indigestion",
+    "Inflammation",
+    "Localized Skin Lesion",
+    "Skin Disorders"
+   ],
+   "windows": [
+    {
+     "start": "20190101",
+     "end": "20190331",
+     "candidates": 20,
+     "sampled": 20,
+     "skip": 0
+    },
+    {
+     "start": "20190401",
+     "end": "20190630",
+     "candidates": 21,
+     "sampled": 21,
+     "skip": 0
+    },
+    {
+     "start": "20190701",
+     "end": "20190930",
+     "candidates": 18,
+     "sampled": 18,
+     "skip": 0
+    },
+    {
+     "start": "20191001",
+     "end": "20191231",
+     "candidates": 9,
+     "sampled": 9,
+     "skip": 0
+    },
+    {
+     "start": "20200101",
+     "end": "20200331",
+     "candidates": 23,
+     "sampled": 23,
+     "skip": 0
+    },
+    {
+     "start": "20200401",
+     "end": "20200630",
+     "candidates": 13,
+     "sampled": 13,
+     "skip": 0
+    },
+    {
+     "start": "20200701",
+     "end": "20200930",
+     "candidates": 26,
+     "sampled": 25,
+     "skip": 1
+    },
+    {
+     "start": "20201001",
+     "end": "20201231",
+     "candidates": 26,
+     "sampled": 25,
+     "skip": 1
+    },
+    {
+     "start": "20210101",
+     "end": "20210331",
+     "candidates": 21,
+     "sampled": 21,
+     "skip": 0
+    },
+    {
+     "start": "20210401",
+     "end": "20210630",
+     "candidates": 37,
+     "sampled": 25,
+     "skip": 4
+    },
+    {
+     "start": "20210701",
+     "end": "20210930",
+     "candidates": 30,
+     "sampled": 25,
+     "skip": 2
+    },
+    {
+     "start": "20211001",
+     "end": "20211231",
+     "candidates": 22,
+     "sampled": 22,
+     "skip": 0
+    },
+    {
+     "start": "20220101",
+     "end": "20220331",
+     "candidates": 25,
+     "sampled": 25,
+     "skip": 0
+    },
+    {
+     "start": "20220401",
+     "end": "20220630",
+     "candidates": 8,
+     "sampled": 8,
+     "skip": 0
+    },
+    {
+     "start": "20220701",
+     "end": "20220930",
+     "candidates": 5,
+     "sampled": 5,
+     "skip": 0
+    },
+    {
+     "start": "20221001",
+     "end": "20221231",
+     "candidates": 3,
+     "sampled": 3,
+     "skip": 0
+    },
+    {
+     "start": "20230101",
+     "end": "20230331",
+     "candidates": 6,
+     "sampled": 6,
+     "skip": 0
+    },
+    {
+     "start": "20230401",
+     "end": "20230630",
+     "candidates": 9,
+     "sampled": 9,
+     "skip": 0
+    },
+    {
+     "start": "20230701",
+     "end": "20230930",
+     "candidates": 9,
+     "sampled": 9,
+     "skip": 0
+    },
+    {
+     "start": "20231001",
+     "end": "20231231",
+     "candidates": 25,
+     "sampled": 25,
+     "skip": 0
+    },
+    {
+     "start": "20240101",
+     "end": "20240331",
+     "candidates": 9,
+     "sampled": 9,
+     "skip": 0
+    },
+    {
+     "start": "20240401",
+     "end": "20240630",
+     "candidates": 5,
+     "sampled": 5,
+     "skip": 0
+    },
+    {
+     "start": "20240701",
+     "end": "20240930",
+     "candidates": 22,
+     "sampled": 22,
+     "skip": 0
+    },
+    {
+     "start": "20241001",
+     "end": "20241231",
+     "candidates": 34,
+     "sampled": 25,
+     "skip": 9
+    },
+    {
+     "start": "20250101",
+     "end": "20250331",
+     "candidates": 46,
+     "sampled": 25,
+     "skip": 7
+    },
+    {
+     "start": "20250401",
+     "end": "20250630",
+     "candidates": 46,
+     "sampled": 25,
+     "skip": 19
+    },
+    {
+     "start": "20250701",
+     "end": "20250930",
+     "candidates": 79,
+     "sampled": 25,
+     "skip": 2
+    },
+    {
+     "start": "20251001",
+     "end": "20251231",
+     "candidates": 80,
+     "sampled": 25,
+     "skip": 37
+    },
+    {
+     "start": "20260101",
+     "end": "20260331",
+     "candidates": 99,
+     "sampled": 25,
+     "skip": 28
+    },
+    {
+     "start": "20260401",
+     "end": "20260630",
+     "candidates": 73,
+     "sampled": 25,
+     "skip": 11
+    },
+    {
+     "start": "20260701",
+     "end": "20260930",
+     "candidates": 17,
+     "sampled": 17,
+     "skip": 0
+    },
+    {
+     "start": "20261001",
+     "end": "20261130",
+     "candidates": 8,
+     "sampled": 8,
+     "skip": 0
+    }
+   ]
+  }
+ },
+ "n_requests": 332,
+ "collected_at": "2026-12-12T18:01:37+00:00"
+}

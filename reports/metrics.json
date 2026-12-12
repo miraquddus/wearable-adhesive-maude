@@ -1,0 +1,236 @@
+{
+  "label_source": "keyword",
+  "groups": {
+    "cgm_rx": {
+      "label": "Prescription CGM",
+      "reports_2019_2026": 2943193,
+      "adhesion_coded": 157296,
+      "adhesion_coded_pct": 5.3,
+      "skin_coded": 14577,
+      "skin_coded_pct": 0.5,
+      "injury_pct": 3.6,
+      "top_problem_codes": {
+        "Wireless Communication Problem": 932890,
+        "Incorrect, Inadequate or Imprecise Result or Readings": 628124,
+        "No Device Output": 323713,
+        "Low Readings": 184375,
+        "Detachment of Device or Device Component": 157151
+      },
+      "top_skin_patient_problems": {
+        "Skin Infection": 5416,
+        "Erythema": 5401,
+        "Skin Inflammation/ Irritation": 4708,
+        "Itching Sensation": 3421,
+        "Rash": 2519
+      },
+      "text_sample": {
+        "n_sampled": 800,
+        "label_pct": {
+          "early_detachment": 21.1,
+          "skin_irritation": 24.0,
+          "blister_or_wound": 28.4,
+          "allergic_reaction": 10.2,
+          "removal_injury": 0.4,
+          "not_adhesive_related": 15.9
+        },
+        "skin_outcome_pct_of_relevant": 74.9,
+        "detachment_factor_pct": {
+          "sweat_or_exercise": 8.3,
+          "water": 4.1,
+          "heat_or_humidity": 0.0,
+          "overpatch_or_barrier": 0.0,
+          "clothing_snag": 0.0
+        },
+        "detachment_failure_day_median": 7.0,
+        "detachment_failure_day_n": 23
+      }
+    },
+    "cgm_otc": {
+      "label": "Over-the-counter CGM",
+      "reports_2019_2026": 2965,
+      "adhesion_coded": 1741,
+      "adhesion_coded_pct": 58.7,
+      "skin_coded": 219,
+      "skin_coded_pct": 7.4,
+      "injury_pct": 8.2,
+      "top_problem_codes": {
+        "Detachment of Device or Device Component": 1741,
+        "Break": 499,
+        "Appropriate Device Problem Term/Code Not Available": 365,
+        "Adverse Event Without Identified Device or Use Problem": 147,
+        "Incorrect, Inadequate or Imprecise Result or Readings": 60
+      },
+      "top_skin_patient_problems": {
+        "Erythema": 131,
+        "Skin Inflammation/ Irritation": 97,
+        "Skin Infection": 32,
+        "Rash": 26,
+        "Itching Sensation": 23
+      },
+      "text_sample": {
+        "n_sampled": 175,
+        "label_pct": {
+          "early_detachment": 6.9,
+          "skin_irritation": 10.3,
+          "blister_or_wound": 66.9,
+          "allergic_reaction": 5.1,
+          "removal_injury": 0.6,
+          "not_adhesive_related": 10.3
+        },
+        "skin_outcome_pct_of_relevant": 92.4,
+        "detachment_factor_pct": {
+          "sweat_or_exercise": 0.0,
+          "water": 0.0,
+          "heat_or_humidity": 0.0,
+          "overpatch_or_barrier": 0.0,
+          "clothing_snag": 0.0
+        },
+        "detachment_failure_day_median": null,
+        "detachment_failure_day_n": 0
+      }
+    },
+    "patch_pump": {
+      "label": "Patch insulin pump",
+      "reports_2019_2026": 326192,
+      "adhesion_coded": 113386,
+      "adhesion_coded_pct": 34.8,
+      "skin_coded": 15901,
+      "skin_coded_pct": 4.9,
+      "injury_pct": 10.5,
+      "top_problem_codes": {
+        "Unintended Movement": 130948,
+        "Loss of or Failure to Bond": 113350,
+        "Material Twisted/Bent": 68293,
+        "Insufficient Device Problem Information": 35587,
+        "Fluid/Blood Leak": 31226
+      },
+      "top_skin_patient_problems": {
+        "Erythema": 6074,
+        "Skin Inflammation/ Irritation": 5589,
+        "Swelling/ Edema": 4326,
+        "Skin Infection": 3812,
+        "Itching Sensation": 1612
+      },
+      "text_sample": {
+        "n_sampled": 800,
+        "label_pct": {
+          "early_detachment": 47.6,
+          "skin_irritation": 6.4,
+          "blister_or_wound": 8.1,
+          "allergic_reaction": 1.8,
+          "removal_injury": 0.0,
+          "not_adhesive_related": 36.1
+        },
+        "skin_outcome_pct_of_relevant": 25.4,
+        "detachment_factor_pct": {
+          "sweat_or_exercise": 4.5,
+          "water": 2.9,
+          "heat_or_humidity": 0.8,
+          "overpatch_or_barrier": 0.0,
+          "clothing_snag": 0.0
+        },
+        "detachment_failure_day_median": null,
+        "detachment_failure_day_n": 0
+      }
+    },
+    "tubed_pump": {
+      "label": "Tubed insulin pump",
+      "reports_2019_2026": 18878697,
+      "adhesion_coded": 452960,
+      "adhesion_coded_pct": 2.4,
+      "skin_coded": 480711,
+      "skin_coded_pct": 2.5,
+      "injury_pct": 37.6,
+      "top_problem_codes": {
+        "Failure to Osseointegrate": 2537151,
+        "Adverse Event Without Identified Device or Use Problem": 1412429,
+        "Wireless Communication Problem": 1060720,
+        "Loss of Osseointegration": 926672,
+        "Break": 833978
+      },
+      "top_skin_patient_problems": {
+        "Inflammation": 193160,
+        "Swelling/ Edema": 111143,
+        "Hypersensitivity/Allergic reaction": 40889,
+        "Skin Inflammation/ Irritation": 38139,
+        "Erythema": 20441
+      },
+      "text_sample": {
+        "n_sampled": 800,
+        "label_pct": {
+          "early_detachment": 23.0,
+          "skin_irritation": 13.6,
+          "blister_or_wound": 16.9,
+          "allergic_reaction": 5.5,
+          "removal_injury": 0.1,
+          "not_adhesive_related": 40.9
+        },
+        "skin_outcome_pct_of_relevant": 61.1,
+        "detachment_factor_pct": {
+          "sweat_or_exercise": 7.6,
+          "water": 5.4,
+          "heat_or_humidity": 3.3,
+          "overpatch_or_barrier": 1.1,
+          "clothing_snag": 0.0
+        },
+        "detachment_failure_day_median": null,
+        "detachment_failure_day_n": 0
+      }
+    },
+    "ecg_patch": {
+      "label": "ECG monitoring patch",
+      "reports_2019_2026": 1520,
+      "adhesion_coded": 4,
+      "adhesion_coded_pct": 0.3,
+      "skin_coded": 839,
+      "skin_coded_pct": 55.2,
+      "injury_pct": 58.1,
+      "top_problem_codes": {
+        "Failure to Transmit Record": 542,
+        "Patient-Device Incompatibility": 490,
+        "Use of Device Problem": 290,
+        "Adverse Event Without Identified Device or Use Problem": 69,
+        "Patient Data Problem": 41
+      },
+      "top_skin_patient_problems": {
+        "Skin Inflammation/ Irritation": 482,
+        "Hypersensitivity/Allergic reaction": 172,
+        "Skin Irritation": 122,
+        "Contact Dermatitis": 67,
+        "Skin Infection": 67
+      },
+      "text_sample": {
+        "n_sampled": 573,
+        "label_pct": {
+          "early_detachment": 1.9,
+          "skin_irritation": 11.7,
+          "blister_or_wound": 19.2,
+          "allergic_reaction": 65.8,
+          "removal_injury": 0.0,
+          "not_adhesive_related": 1.4
+        },
+        "skin_outcome_pct_of_relevant": 98.1,
+        "detachment_factor_pct": {
+          "sweat_or_exercise": 18.2,
+          "water": 27.3,
+          "heat_or_humidity": 0.0,
+          "overpatch_or_barrier": 0.0,
+          "clothing_snag": 0.0
+        },
+        "detachment_failure_day_median": 3.0,
+        "detachment_failure_day_n": 3
+      }
+    }
+  },
+  "notes": [
+    "MAUDE reports cannot be used to estimate event rates or compare rates between devices (FDA).",
+    "Shares below describe the mix of reports within each device group, not how often problems happen.",
+    "2026 covers reports received through 30 November."
+  ],
+  "n_text_sample": 3148,
+  "adhesion_problem_codes": [
+    "Detachment of Device or Device Component",
+    "Detachment Of Device Component",
+    "Loss of or Failure to Bond"
+  ]
+}

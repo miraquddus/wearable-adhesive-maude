@@ -1,0 +1,1703 @@
+group,problem,count,is_skin
+cgm_rx,"No Clinical Signs, Symptoms or Conditions",2308277,False
+cgm_rx,No Consequences Or Impact To Patient,262874,False
+cgm_rx,Hyperglycemia,169653,False
+cgm_rx,No Known Impact Or Consequence To Patient,71825,False
+cgm_rx,Hypoglycemia,68926,False
+cgm_rx,Loss of consciousness,33566,False
+cgm_rx,Device Embedded In Tissue or Plaque,14095,False
+cgm_rx,Convulsion/Seizure,11261,False
+cgm_rx,Dizziness,11241,False
+cgm_rx,Foreign Body In Patient,11158,False
+cgm_rx,Diaphoresis,9775,False
+cgm_rx,Insufficient Information,7826,False
+cgm_rx,Fatigue,7786,False
+cgm_rx,Shaking/Tremors,7283,False
+cgm_rx,Vomiting,5600,False
+cgm_rx,Pain,5494,False
+cgm_rx,Skin Infection,5416,True
+cgm_rx,Erythema,5401,True
+cgm_rx,Nausea,5289,False
+cgm_rx,Confusion/ Disorientation,5205,False
+cgm_rx,Elevated Ketones/ Diabetic Ketoacidosis,5001,False
+cgm_rx,Skin Inflammation/ Irritation,4708,True
+cgm_rx,Headache,4707,False
+cgm_rx,Hemorrhage/Blood Loss/Bleeding,4223,False
+cgm_rx,Malaise,3933,False
+cgm_rx,Polydipsia,3538,False
+cgm_rx,Itching Sensation,3421,True
+cgm_rx,Rash,2519,True
+cgm_rx,Swelling/ Edema,2149,True
+cgm_rx,Blurred Vision,2141,False
+cgm_rx,Skin Irritation,2014,True
+cgm_rx,Urinary Frequency / Polyuria,1829,False
+cgm_rx,Discomfort,1561,False
+cgm_rx,"Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available",1557,False
+cgm_rx,Purulent Discharge,1526,False
+cgm_rx,Hypoglycemic Shock,1392,False
+cgm_rx,Dehydration,1262,False
+cgm_rx,Hypersensitivity/Allergic reaction,1167,True
+cgm_rx,Foreign Body Reaction,1164,False
+cgm_rx,Lethargy,1160,False
+cgm_rx,Unspecified Infection,1158,False
+cgm_rx,Fall,1140,False
+cgm_rx,Muscle Weakness/Atrophy,1049,False
+cgm_rx,Cognitive Changes,961,False
+cgm_rx,Bruise/Contusion,901,False
+cgm_rx,Abdominal Pain,842,False
+cgm_rx,Presyncope,700,False
+cgm_rx,Blister,682,True
+cgm_rx,Abscess,680,False
+cgm_rx,Tachycardia,675,False
+cgm_rx,Dry Mouth,669,False
+cgm_rx,Sleepiness/Drowsiness/Somnolence,647,False
+cgm_rx,Irritability,645,False
+cgm_rx,Anxiety,641,False
+cgm_rx,Burning Sensation,592,True
+cgm_rx,Reaction,545,False
+cgm_rx,Fluid Discharge,538,False
+cgm_rx,Coma,527,False
+cgm_rx,Dyspnea,508,False
+cgm_rx,Skin Burning Sensation,487,True
+cgm_rx,Hot Flashes/Flushes,474,False
+cgm_rx,Scar Tissue,464,True
+cgm_rx,Sweating,426,False
+cgm_rx,Syncope/Fainting,398,False
+cgm_rx,Fever,383,False
+cgm_rx,Seizures,379,False
+cgm_rx,Ambulation or Postural Difficulties,370,False
+cgm_rx,Numbness,333,False
+cgm_rx,Cramp(s) /Muscle Spasm(s),329,False
+cgm_rx,Chest Pain,312,False
+cgm_rx,Swelling,288,True
+cgm_rx,Burn(s),268,True
+cgm_rx,Cellulitis,246,False
+cgm_rx,Diarrhea,219,False
+cgm_rx,Nodule,219,False
+cgm_rx,Pallor,213,False
+cgm_rx,Laceration(s),205,False
+cgm_rx,Dysphasia,201,False
+cgm_rx,Balance Problems,195,False
+cgm_rx,Increased Appetite,173,False
+cgm_rx,No Information,173,False
+cgm_rx,Head Injury,172,False
+cgm_rx,Inflammation,170,True
+cgm_rx,Weakness,169,False
+cgm_rx,Scarring,152,True
+cgm_rx,Decreased Appetite,151,False
+cgm_rx,Ecchymosis,138,False
+cgm_rx,Skin Discoloration,138,True
+cgm_rx,Skin Inflammation,137,True
+cgm_rx,Emotional Changes,133,False
+cgm_rx,Hematoma,132,False
+cgm_rx,Chills,131,False
+cgm_rx,Bone Fracture(s),128,False
+cgm_rx,High Blood Pressure/ Hypertension,127,False
+cgm_rx,Electrolyte Imbalance,121,False
+cgm_rx,Memory Loss/Impairment,119,False
+cgm_rx,Distress,118,False
+cgm_rx,Bacterial Infection,116,False
+cgm_rx,Myalgia,113,False
+cgm_rx,Eczema,110,False
+cgm_rx,Blood Loss,109,False
+cgm_rx,Electric Shock,100,False
+cgm_rx,Neuropathy,98,False
+cgm_rx,Sleep Dysfunction,95,False
+cgm_rx,Aphonia,88,False
+cgm_rx,Visual Disturbances,85,False
+cgm_rx,Cardiac Arrest,83,False
+cgm_rx,Needle Stick/Puncture,75,False
+cgm_rx,Caustic/Chemical Burns,70,True
+cgm_rx,Reaction to Medicinal Component of Device,69,False
+cgm_rx,Visual Impairment,66,False
+cgm_rx,Concussion,65,False
+cgm_rx,Loss of Vision,64,False
+cgm_rx,Low Blood Pressure/ Hypotension,63,False
+cgm_rx,Contact Dermatitis,62,True
+cgm_rx,Paresthesia,62,False
+cgm_rx,Arrhythmia,60,False
+cgm_rx,Decreased Level  of Consciousness,60,False
+cgm_rx,Hypothermia,58,False
+cgm_rx,Renal Failure,58,False
+cgm_rx,Hallucination,55,False
+cgm_rx,Fainting,53,False
+cgm_rx,Sepsis,53,False
+cgm_rx,Stroke/CVA,53,False
+cgm_rx,Abrasion,51,True
+cgm_rx,Peeling,47,False
+cgm_rx,Skin Tears,47,True
+cgm_rx,Urticaria,44,True
+cgm_rx,Abdominal Cramps,41,False
+cgm_rx,Urinary Tract Infection,40,False
+cgm_rx,Hematemesis,39,False
+cgm_rx,Altered State of Consciousness,38,False
+cgm_rx,Palpitations,38,False
+cgm_rx,Pneumonia,38,False
+cgm_rx,Speech Disorder,37,False
+cgm_rx,Movement Disorder,36,False
+cgm_rx,Nerve Damage,33,False
+cgm_rx,Urinary Retention,32,False
+cgm_rx,Limb Fracture,31,False
+cgm_rx,Brain Injury,29,False
+cgm_rx,Paralysis,29,False
+cgm_rx,Vertebral Fracture,28,False
+cgm_rx,Drug Resistant Bacterial Infection,27,False
+cgm_rx,Localized Skin Lesion,27,True
+cgm_rx,Alteration in Body Temperature,26,False
+cgm_rx,Extreme Exhaustion,23,False
+cgm_rx,Injury,23,False
+cgm_rx,Local Reaction,23,False
+cgm_rx,Dysphagia/ Odynophagia,22,False
+cgm_rx,Eye Pain,22,False
+cgm_rx,No Code Available,22,False
+cgm_rx,Unspecified Tissue Injury,22,False
+cgm_rx,Wheal(s),22,False
+cgm_rx,Skin Erosion,21,True
+cgm_rx,Collapse,20,False
+cgm_rx,Contusion,20,False
+cgm_rx,Epistaxis,20,False
+cgm_rx,Unspecified Gastrointestinal Problem,20,False
+cgm_rx,Increased Respiratory Rate,19,False
+cgm_rx,Limb Pain,19,False
+cgm_rx,Skull Fracture,19,False
+cgm_rx,Delirium,18,False
+cgm_rx,Neck Pain,18,False
+cgm_rx,Death,17,False
+cgm_rx,Failure of Implant,16,False
+cgm_rx,Tingling,16,False
+cgm_rx,Twitching,16,True
+cgm_rx,Administration Site Reaction,15,False
+cgm_rx,Undesired Nerve Stimulation,15,False
+cgm_rx,Cough,14,False
+cgm_rx,Irritation,14,True
+cgm_rx,Voice alteration,14,False
+cgm_rx,Cramp(s),13,False
+cgm_rx,Tooth Fracture,13,False
+cgm_rx,Discharge,12,False
+cgm_rx,Eye Injury,12,False
+cgm_rx,Joint Dislocation,12,False
+cgm_rx,Myocardial Infarction,12,False
+cgm_rx,Shock from Patient Lead(s),12,False
+cgm_rx,Vertigo,12,False
+cgm_rx,Angina,11,False
+cgm_rx,Cerebral Edema,11,False
+cgm_rx,Easy Bruising,11,False
+cgm_rx,Hyperresponsive to stimuli,11,False
+cgm_rx,Intracranial Hemorrhage,11,False
+cgm_rx,Loss of Range of Motion,11,False
+cgm_rx,Low Oxygen Saturation,11,False
+cgm_rx,Tinnitus,11,False
+cgm_rx,Unspecified Hepatic or Biliary Problem,11,False
+cgm_rx,"Unspecified Mental, Emotional or Behavioral Problem",11,False
+cgm_rx,Damage to Ligament(s),9,False
+cgm_rx,Dysgeusia,9,False
+cgm_rx,Pancreatitis,9,False
+cgm_rx,"Shock, Insulin",9,False
+cgm_rx,Superficial (First Degree) Burn,9,True
+cgm_rx,Unspecified Heart Problem,9,False
+cgm_rx,Anaphylactic Shock,8,False
+cgm_rx,Back pain,8,False
+cgm_rx,Edema,8,False
+cgm_rx,Hip Fracture,8,False
+cgm_rx,Pyogenic Infection,8,False
+cgm_rx,Respiratory Arrest,8,False
+cgm_rx,Weight Changes,8,False
+cgm_rx,Bone Cement Implantation Syndrome,7,False
+cgm_rx,Decreased Respiratory Rate,7,False
+cgm_rx,Fungal Infection,7,False
+cgm_rx,Hyperkalemia,7,False
+cgm_rx,Impaired Healing,7,False
+cgm_rx,Kidney injury,7,False
+cgm_rx,Multiple Fractures,7,False
+cgm_rx,Neuralgia,7,False
+cgm_rx,Partial thickness (Second Degree) Burn,7,True
+cgm_rx,Shock,7,False
+cgm_rx,Urinary Incontinence,7,False
+cgm_rx,"Burn, Thermal",6,True
+cgm_rx,"Convulsion, Clonic",6,False
+cgm_rx,Heartburn/Indigestion,6,True
+cgm_rx,Liver Damage/Dysfunction,6,False
+cgm_rx,Muscle/Tendon Damage,6,False
+cgm_rx,Muscular Rigidity,6,False
+cgm_rx,Pregnancy,6,False
+cgm_rx,Renal Impairment,6,False
+cgm_rx,Respiratory Tract Infection,6,False
+cgm_rx,Cyanosis,5,False
+cgm_rx,Exposure to Body Fluids,5,False
+cgm_rx,Incontinence,5,False
+cgm_rx,Sore Throat,5,False
+cgm_rx,Taste Disorder,5,False
+cgm_rx,Ulcer,5,True
+cgm_rx,Unspecified Kidney or Urinary Problem,5,False
+cgm_rx,Unspecified Respiratory Problem,5,False
+cgm_rx,Wound Dehiscence,5,True
+cgm_rx,Arthralgia,4,False
+cgm_rx,Cardiovascular Dysfunction/Insufficiency,4,False
+cgm_rx,Cyst(s),4,False
+cgm_rx,Depression,4,False
+cgm_rx,Encephalocele,4,False
+cgm_rx,Facial Paralysis,4,False
+cgm_rx,Full thickness (Third Degree) Burn,4,True
+cgm_rx,Hypokalemia,4,False
+cgm_rx,Hyponatremia,4,False
+cgm_rx,Hypovolemic Shock,4,False
+cgm_rx,Phosphene Visualization,4,False
+cgm_rx,Salivary Hypersecretion,4,False
+cgm_rx,Septic Shock,4,False
+cgm_rx,Staphylococcus Aureus,4,False
+cgm_rx,Unspecified Eye / Vision Problem,4,False
+cgm_rx,Viral Infection,4,False
+cgm_rx,Wound Odor,4,True
+cgm_rx,Abnormal Vaginal Discharge,3,False
+cgm_rx,Anaphylactoid / Anaphylaxis,3,False
+cgm_rx,Aneurysm,3,False
+cgm_rx,Apnea,3,False
+cgm_rx,Breath odor,3,False
+cgm_rx,Choking,3,False
+cgm_rx,Difficulty Chewing,3,False
+cgm_rx,Eye Burn,3,True
+cgm_rx,Eye Irritation,3,True
+cgm_rx,Hearing Impairment,3,False
+cgm_rx,Hyperemia,3,False
+cgm_rx,Increased Sensitivity,3,False
+cgm_rx,Mydriasis,3,False
+cgm_rx,Necrosis,3,False
+cgm_rx,Respiratory Failure,3,False
+cgm_rx,Sexual Dysfunction,3,False
+cgm_rx,Unintended Radiation Exposure,3,False
+cgm_rx,Unspecified Skin and Subcutaneous Tissue Problem,3,True
+cgm_rx,Ventilator Dependent,3,False
+cgm_rx,Wound Infection,3,True
+cgm_rx,Anemia,2,False
+cgm_rx,Aspiration/Inhalation,2,False
+cgm_rx,Biliary Cirrhosis,2,False
+cgm_rx,Cancer,2,False
+cgm_rx,"Complaint, Ill-Defined",2,False
+cgm_rx,Constipation,2,False
+cgm_rx,Corneal Abrasion,2,True
+cgm_rx,Corneal Edema,2,False
+cgm_rx,Dry Skin,2,True
+cgm_rx,Ear Pain,2,False
+cgm_rx,Encephalopathy,2,False
+cgm_rx,Failure to Anastomose,2,False
+cgm_rx,Feeding Problem,2,False
+cgm_rx,Gastritis,2,False
+cgm_rx,Gastrointestinal Hemorrhage,2,False
+cgm_rx,Heart Failure/Congestive Heart Failure,2,False
+cgm_rx,Heat illness,2,False
+cgm_rx,Hemodynamic instability,2,False
+cgm_rx,Hyperbilirubinemia,2,False
+cgm_rx,Hyperplasia,2,False
+cgm_rx,Hypoxia,2,False
+cgm_rx,Intermenstrual Bleeding,2,False
+cgm_rx,Ischemia Stroke,2,False
+cgm_rx,Keratitis,2,False
+cgm_rx,Medical device site infection,2,False
+cgm_rx,Meningitis,2,False
+cgm_rx,Mitral Perforation,2,False
+cgm_rx,Multiple Organ Dysfunction Syndrome,2,False
+cgm_rx,Muscle Spasm(s),2,False
+cgm_rx,Nasal congestion,2,False
+cgm_rx,Non-malignant Neoplasm,2,False
+cgm_rx,Overdose,2,False
+cgm_rx,Paresis,2,False
+cgm_rx,Patient Problem/Medical Problem,2,False
+cgm_rx,Perforation of Esophagus,2,False
+cgm_rx,Pressure Sore/Ulcer,2,True
+cgm_rx,Quadriplegia,2,False
+cgm_rx,Restless Legs Syndrome,2,False
+cgm_rx,Sneezing,2,False
+cgm_rx,Spinal Cord Injury,2,False
+cgm_rx,Stacking Breaths,2,False
+cgm_rx,Thrombosis/Thrombus,2,False
+cgm_rx,Tissue Damage,2,False
+cgm_rx,Transient Ischemic Attack,2,False
+cgm_rx,Ulceration,2,True
+cgm_rx,Valvular Stenosis,2,False
+cgm_rx,Vitreous Detachment,2,False
+cgm_rx,Abdominal Distention,1,False
+cgm_rx,Abnormal scarring,1,True
+cgm_rx,Administration Site Pain,1,False
+cgm_rx,Angioedema,1,False
+cgm_rx,Apheresis,1,False
+cgm_rx,Arthritis,1,False
+cgm_rx,Asthma,1,False
+cgm_rx,Atrophy,1,False
+cgm_rx,Autoimmune Reaction,1,False
+cgm_rx,Claudication,1,False
+cgm_rx,Corneal Clouding/Hazing,1,False
+cgm_rx,Crushing Injury,1,False
+cgm_rx,Deformity/ Disfigurement,1,False
+cgm_rx,Dementia,1,False
+cgm_rx,Diminished Pulse Pressure,1,False
+cgm_rx,Diplopia/Double Vision,1,False
+cgm_rx,Dry Eye(s),1,False
+cgm_rx,Dyskinesia,1,True
+cgm_rx,Ectopic Heartbeat,1,False
+cgm_rx,Encephalitis,1,False
+cgm_rx,Erosion,1,False
+cgm_rx,Eructate,1,False
+cgm_rx,Exercise capacity decreased,1,False
+cgm_rx,External Prosthetic Device Pain,1,False
+cgm_rx,Extraskeletal ossification,1,False
+cgm_rx,Extravasation,1,False
+cgm_rx,Fecal Incontinence,1,False
+cgm_rx,Fibrosis,1,False
+cgm_rx,Flatus,1,False
+cgm_rx,Fungus,1,False
+cgm_rx,Glossitis,1,False
+cgm_rx,Granuloma,1,False
+cgm_rx,Hearing Loss,1,False
+cgm_rx,Hemoptysis,1,False
+cgm_rx,"Hemorrhage, Cerebral",1,False
+cgm_rx,Hepatitis,1,False
+cgm_rx,Hernia,1,False
+cgm_rx,Hiccups,1,False
+cgm_rx,High White Blood Cell Count,1,False
+cgm_rx,Hypercalcemia,1,False
+cgm_rx,Hyperesthesia,1,False
+cgm_rx,Hyperthermia,1,False
+cgm_rx,Hypopyon,1,False
+cgm_rx,Hypoventilation,1,False
+cgm_rx,Inadequate Osseointegration,1,False
+cgm_rx,Inadequate Pain Relief,1,False
+cgm_rx,Intraocular Pressure Increased,1,False
+cgm_rx,Intraoperative Pain,1,False
+cgm_rx,Joint Contracture,1,False
+cgm_rx,Joint effusion,1,False
+cgm_rx,Kidney Infection,1,False
+cgm_rx,Laceration(s) of Esophagus,1,False
+cgm_rx,Loose body in joint,1,False
+cgm_rx,Low Apgar Score,1,False
+cgm_rx,MetabolicÂ Acidosis,1,False
+cgm_rx,Neck Stiffness,1,False
+cgm_rx,No Patient Involvement,1,False
+cgm_rx,Osteomyelitis,1,False
+cgm_rx,Overinflation of Lung,1,False
+cgm_rx,Oversedation,1,False
+cgm_rx,Partial Hearing Loss,1,False
+cgm_rx,Peritonitis,1,False
+cgm_rx,Peroneal Nerve Palsy,1,False
+cgm_rx,Photophobia,1,False
+cgm_rx,Physical Asymmetry,1,False
+cgm_rx,Pleural Effusion,1,False
+cgm_rx,Polymyositis,1,False
+cgm_rx,Post Operative Wound Infection,1,True
+cgm_rx,Premature Labor,1,False
+cgm_rx,Psychosis,1,False
+cgm_rx,Ptosis,1,False
+cgm_rx,Pulmonary Edema,1,False
+cgm_rx,Pulmonary Embolism,1,False
+cgm_rx,Respiratory Acidosis,1,False
+cgm_rx,Respiratory Distress,1,False
+cgm_rx,Respiratory Distress Syndrome of Newborns,1,False
+cgm_rx,Seroma,1,False
+cgm_rx,Sinusitis,1,False
+cgm_rx,Snoring,1,False
+cgm_rx,Spinal Column Injury,1,False
+cgm_rx,Status Epilepticus,1,False
+cgm_rx,Stomach Ulceration,1,True
+cgm_rx,Stomatitis,1,False
+cgm_rx,Subcutaneous Nodule,1,False
+cgm_rx,Suicidal Ideation,1,False
+cgm_rx,Swollen Lymph Nodes/Glands,1,False
+cgm_rx,Syncope,1,False
+cgm_rx,Test Result,1,False
+cgm_rx,"Therapeutic Response, Decreased",1,False
+cgm_rx,Tics/Tremor,1,False
+cgm_rx,Unspecified Blood or Lymphatic problem,1,False
+cgm_rx,Unspecified Ear or Labyrinth Problem,1,False
+cgm_rx,Unspecified Musculoskeletal problem,1,False
+cgm_rx,Unspecified Nervous System Problem,1,False
+cgm_rx,Upper Respiratory Tract Irritation,1,True
+cgm_rx,Vaso-Vagal Response,1,False
+cgm_rx,Vasospasm,1,False
+cgm_rx,Wheezing,1,False
+cgm_rx,Zonular Dehiscence,1,False
+cgm_otc,"No Clinical Signs, Symptoms or Conditions",2247,False
+cgm_otc,Foreign Body In Patient,399,False
+cgm_otc,Pain,176,False
+cgm_otc,Erythema,131,True
+cgm_otc,Skin Inflammation/ Irritation,97,True
+cgm_otc,Bacterial Infection,86,False
+cgm_otc,Insufficient Information,53,False
+cgm_otc,Hemorrhage/Blood Loss/Bleeding,50,False
+cgm_otc,Abscess,43,False
+cgm_otc,Skin Infection,32,True
+cgm_otc,Discomfort,26,False
+cgm_otc,Rash,26,True
+cgm_otc,Itching Sensation,23,True
+cgm_otc,Foreign Body Reaction,22,False
+cgm_otc,"Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available",18,False
+cgm_otc,Swelling/ Edema,17,True
+cgm_otc,Loss of consciousness,16,False
+cgm_otc,Burning Sensation,15,True
+cgm_otc,Hypoglycemia,15,False
+cgm_otc,Cellulitis,13,False
+cgm_otc,Hypersensitivity/Allergic reaction,12,True
+cgm_otc,Purulent Discharge,12,False
+cgm_otc,Unspecified Infection,11,False
+cgm_otc,Bruise/Contusion,10,False
+cgm_otc,Blister,9,True
+cgm_otc,Fluid Discharge,7,False
+cgm_otc,Hyperglycemia,6,False
+cgm_otc,Malaise,6,False
+cgm_otc,Nodule,6,False
+cgm_otc,Device Embedded In Tissue or Plaque,5,False
+cgm_otc,Anxiety,4,False
+cgm_otc,Fever,4,False
+cgm_otc,Skin Discoloration,4,True
+cgm_otc,Syncope/Fainting,4,False
+cgm_otc,Dizziness,3,False
+cgm_otc,Confusion/ Disorientation,2,False
+cgm_otc,Fatigue,2,False
+cgm_otc,Inflammation,2,True
+cgm_otc,Limb Pain,2,False
+cgm_otc,Shaking/Tremors,2,False
+cgm_otc,Abdominal Pain,1,False
+cgm_otc,Cognitive Changes,1,False
+cgm_otc,Convulsion/Seizure,1,False
+cgm_otc,Diaphoresis,1,False
+cgm_otc,Drug Resistant Bacterial Infection,1,False
+cgm_otc,Elevated Ketones/ Diabetic Ketoacidosis,1,False
+cgm_otc,Granuloma,1,False
+cgm_otc,Headache,1,False
+cgm_otc,Hematoma,1,False
+cgm_otc,Nausea,1,False
+cgm_otc,Needle Stick/Puncture,1,False
+cgm_otc,Numbness,1,False
+cgm_otc,Reaction to Medicinal Component of Device,1,False
+cgm_otc,Skin Burning Sensation,1,True
+cgm_otc,Skin Erosion,1,True
+cgm_otc,Sleep Dysfunction,1,False
+patch_pump,Hyperglycemia,245038,False
+patch_pump,"No Clinical Signs, Symptoms or Conditions",58280,False
+patch_pump,Elevated Ketones/ Diabetic Ketoacidosis,9821,False
+patch_pump,No Information,7376,False
+patch_pump,Pain,7114,False
+patch_pump,Vomiting,7094,False
+patch_pump,Erythema,6074,True
+patch_pump,Skin Inflammation/ Irritation,5589,True
+patch_pump,Hemorrhage/Blood Loss/Bleeding,5485,False
+patch_pump,Hypoglycemia,5273,False
+patch_pump,Nausea,4473,False
+patch_pump,Swelling/ Edema,4326,True
+patch_pump,Skin Infection,3812,True
+patch_pump,Loss of consciousness,2376,False
+patch_pump,Purulent Discharge,2191,False
+patch_pump,Dizziness,1690,False
+patch_pump,Itching Sensation,1612,True
+patch_pump,Fatigue,1545,False
+patch_pump,Headache,1530,False
+patch_pump,Dehydration,1509,False
+patch_pump,Bruise/Contusion,1176,False
+patch_pump,Unspecified Infection,1116,False
+patch_pump,Scar Tissue,1014,True
+patch_pump,Malaise,1012,False
+patch_pump,Cognitive Changes,979,False
+patch_pump,Abscess,903,False
+patch_pump,Polydipsia,868,False
+patch_pump,Cellulitis,769,False
+patch_pump,Insufficient Information,742,False
+patch_pump,Rash,670,True
+patch_pump,Convulsion/Seizure,652,False
+patch_pump,Urinary Frequency / Polyuria,558,False
+patch_pump,Burning Sensation,535,True
+patch_pump,Abdominal Cramps,530,False
+patch_pump,Chest Pain,491,False
+patch_pump,Dyspnea,468,False
+patch_pump,Urticaria,448,True
+patch_pump,Irritation,442,True
+patch_pump,Skin Irritation,442,True
+patch_pump,Fever,423,False
+patch_pump,Diarrhea,370,False
+patch_pump,Hypersensitivity/Allergic reaction,356,True
+patch_pump,Discomfort,350,False
+patch_pump,Alteration in Body Temperature,317,False
+patch_pump,Blurred Vision,302,False
+patch_pump,Bacterial Infection,276,False
+patch_pump,Coma,274,False
+patch_pump,Dry Mouth,247,False
+patch_pump,Urinary Tract Infection,211,False
+patch_pump,Ambulation or Postural Difficulties,201,False
+patch_pump,Fall,189,False
+patch_pump,Dysphasia,176,False
+patch_pump,Anxiety,167,False
+patch_pump,Dyskinesia,166,True
+patch_pump,Syncope/Fainting,160,False
+patch_pump,Extreme Exhaustion,142,False
+patch_pump,Chills,132,False
+patch_pump,Numbness,128,False
+patch_pump,Pneumonia,125,False
+patch_pump,Fluid Discharge,122,False
+patch_pump,Swelling,118,True
+patch_pump,Burn(s),116,True
+patch_pump,Visual Disturbances,112,False
+patch_pump,Emotional Changes,97,False
+patch_pump,Contact Dermatitis,90,True
+patch_pump,Decreased Appetite,90,False
+patch_pump,Stroke/CVA,89,False
+patch_pump,Sepsis,88,False
+patch_pump,Myocardial Infarction,86,False
+patch_pump,Renal Failure,86,False
+patch_pump,Pallor,83,False
+patch_pump,Skin Tears,81,True
+patch_pump,Cardiac Arrest,80,False
+patch_pump,Inflammation,79,True
+patch_pump,Skin Discoloration,78,True
+patch_pump,Death,73,False
+patch_pump,Reaction,65,False
+patch_pump,Abdominal Pain,62,False
+patch_pump,Irritability,57,False
+patch_pump,Hematoma,55,False
+patch_pump,Seizures,52,False
+patch_pump,Vertigo,50,False
+patch_pump,Eczema,45,False
+patch_pump,Administration Site Reaction,44,False
+patch_pump,Neuropathy,42,False
+patch_pump,Speech Disorder,38,False
+patch_pump,Skin Erosion,37,True
+patch_pump,Skin Inflammation,37,True
+patch_pump,Confusion/ Disorientation,36,False
+patch_pump,Respiratory Failure,36,False
+patch_pump,Electrolyte Imbalance,35,False
+patch_pump,Blood Loss,34,False
+patch_pump,Cough,34,False
+patch_pump,Laceration(s),33,False
+patch_pump,Lethargy,31,False
+patch_pump,High Blood Pressure/ Hypertension,28,False
+patch_pump,Hypoglycemic Shock,27,False
+patch_pump,Ulcer,27,True
+patch_pump,Depression,25,False
+patch_pump,Caustic/Chemical Burns,24,True
+patch_pump,Weakness,22,False
+patch_pump,Paralysis,20,False
+patch_pump,Asthma,19,False
+patch_pump,Chemical Exposure,18,False
+patch_pump,Heart Failure,18,False
+patch_pump,Increased Appetite,18,False
+patch_pump,Sleep Dysfunction,18,False
+patch_pump,Weight Changes,18,False
+patch_pump,Septic Shock,17,False
+patch_pump,Abrasion,16,True
+patch_pump,Peeling,16,False
+patch_pump,Perforation,16,False
+patch_pump,Sweating,15,False
+patch_pump,Incontinence,14,False
+patch_pump,Bronchitis,13,False
+patch_pump,Fungal Infection,12,False
+patch_pump,Necrosis,12,False
+patch_pump,No Code Available,12,False
+patch_pump,Virus,12,False
+patch_pump,Anemia,10,False
+patch_pump,Aspiration Pneumonitis,10,False
+patch_pump,Wheal(s),10,False
+patch_pump,Brain Injury,9,False
+patch_pump,Cyst(s),9,False
+patch_pump,Foreign Body In Patient,9,False
+patch_pump,Tissue Breakdown,9,False
+patch_pump,Cardiopulmonary Arrest,8,False
+patch_pump,Fainting,8,False
+patch_pump,Hearing Impairment,7,False
+patch_pump,Urinary Retention,7,False
+patch_pump,Reaction to Medicinal Component of Device,6,False
+patch_pump,Staphylococcus Aureus,6,False
+patch_pump,Ischemia,5,False
+patch_pump,No Known Impact Or Consequence To Patient,5,False
+patch_pump,Viral Infection,5,False
+patch_pump,Wound Dehiscence,5,True
+patch_pump,Angina,4,False
+patch_pump,Apnea,4,False
+patch_pump,Encephalopathy,4,False
+patch_pump,Granuloma,4,False
+patch_pump,Hypernatremia,4,False
+patch_pump,Respiratory Tract Infection,4,False
+patch_pump,Airway Obstruction,3,False
+patch_pump,Blister,3,True
+patch_pump,Choking,3,False
+patch_pump,Edema,3,False
+patch_pump,Low Blood Pressure/ Hypotension,3,False
+patch_pump,Memory Loss/Impairment,3,False
+patch_pump,Palpitations,3,False
+patch_pump,"Shock, Insulin",3,False
+patch_pump,Tingling,3,False
+patch_pump,Tinnitus,3,False
+patch_pump,"Unspecified Mental, Emotional or Behavioral Problem",3,False
+patch_pump,Asystole,2,False
+patch_pump,Diaphoresis,2,False
+patch_pump,Diminished Pulse Pressure,2,False
+patch_pump,Discharge,2,False
+patch_pump,Erosion,2,False
+patch_pump,Injury,2,False
+patch_pump,Medical device site infection,2,False
+patch_pump,MetabolicÂ Acidosis,2,False
+patch_pump,Nodule,2,False
+patch_pump,Scarring,2,True
+patch_pump,Shaking/Tremors,2,False
+patch_pump,Sleepiness/Drowsiness/Somnolence,2,False
+patch_pump,Ventricular Fibrillation,2,False
+patch_pump,Anaphylactic Shock,1,False
+patch_pump,"Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available",1,False
+patch_pump,Bone Fracture(s),1,False
+patch_pump,Bronchopneumonia,1,False
+patch_pump,Distress,1,False
+patch_pump,Ecchymosis,1,False
+patch_pump,Electric Shock,1,False
+patch_pump,Exsanguination,1,False
+patch_pump,Failure of Implant,1,False
+patch_pump,Heartburn/Indigestion,1,True
+patch_pump,Hot Flashes/Flushes,1,False
+patch_pump,Hyperthyroidism,1,False
+patch_pump,Implant Pain,1,False
+patch_pump,Local Reaction,1,False
+patch_pump,Muscle Weakness/Atrophy,1,False
+patch_pump,Myalgia,1,False
+patch_pump,No Consequences Or Impact To Patient,1,False
+patch_pump,Post Operative Wound Infection,1,True
+patch_pump,Respiratory Arrest,1,False
+patch_pump,Retinal Tear,1,False
+patch_pump,Swollen Glands,1,False
+patch_pump,Tachycardia,1,False
+patch_pump,Visual Impairment,1,False
+tubed_pump,"No Clinical Signs, Symptoms or Conditions",10289930,False
+tubed_pump,Failure of Implant,1796741,False
+tubed_pump,Insufficient Information,1233636,False
+tubed_pump,No Consequences Or Impact To Patient,1017295,False
+tubed_pump,Pain,734341,False
+tubed_pump,Unspecified Infection,701283,False
+tubed_pump,Hyperglycemia,598275,False
+tubed_pump,Fibrosis,444770,False
+tubed_pump,No Known Impact Or Consequence To Patient,441357,False
+tubed_pump,No Patient Involvement,253760,False
+tubed_pump,Hypoglycemia,209497,False
+tubed_pump,Inflammation,193160,True
+tubed_pump,No Code Available,159099,False
+tubed_pump,Hemorrhage/Blood Loss/Bleeding,152194,False
+tubed_pump,Capsular Contracture,127594,False
+tubed_pump,Tissue Damage,127180,False
+tubed_pump,Swelling/ Edema,111143,True
+tubed_pump,"Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available",109809,False
+tubed_pump,Inadequate Pain Relief,90206,False
+tubed_pump,Inadequate Osseointegration,83407,False
+tubed_pump,Foreign Body In Patient,67008,False
+tubed_pump,Injury,61336,False
+tubed_pump,Abscess,61070,False
+tubed_pump,Discomfort,54567,False
+tubed_pump,Dizziness,51489,False
+tubed_pump,Osteolysis,50867,False
+tubed_pump,Deformity/ Disfigurement,50701,False
+tubed_pump,Fistula,49719,False
+tubed_pump,Numbness,49375,False
+tubed_pump,Headache,47841,False
+tubed_pump,No Information,46743,False
+tubed_pump,Elevated Ketones/ Diabetic Ketoacidosis,46198,False
+tubed_pump,Loss of consciousness,44814,False
+tubed_pump,Unspecified Tissue Injury,43848,False
+tubed_pump,Hypersensitivity/Allergic reaction,40889,True
+tubed_pump,Unspecified Respiratory Problem,40299,False
+tubed_pump,Dyspnea,39192,False
+tubed_pump,Skin Inflammation/ Irritation,38139,True
+tubed_pump,Implant Pain,37963,False
+tubed_pump,Hernia,34791,False
+tubed_pump,Adhesion(s),33069,False
+tubed_pump,Shock from Patient Lead(s),32586,False
+tubed_pump,Device Embedded In Tissue or Plaque,31904,False
+tubed_pump,Nausea,31116,False
+tubed_pump,Thrombosis/Thrombus,28138,False
+tubed_pump,Hyperresponsive to stimuli,27815,False
+tubed_pump,Arrhythmia,27722,False
+tubed_pump,Vomiting,27110,False
+tubed_pump,Pocket Erosion,27051,False
+tubed_pump,Bacterial Infection,26973,False
+tubed_pump,Joint Dislocation,26719,False
+tubed_pump,Hematoma,25635,False
+tubed_pump,Fatigue,25391,False
+tubed_pump,Abdominal Pain,24176,False
+tubed_pump,Obstruction/Occlusion,23568,False
+tubed_pump,Joint Laxity,23354,False
+tubed_pump,Bone Fracture(s),23019,False
+tubed_pump,Cancer,21833,False
+tubed_pump,Erosion,21807,False
+tubed_pump,Electric Shock,21777,False
+tubed_pump,Seroma,20705,False
+tubed_pump,Sepsis,20511,False
+tubed_pump,Erythema,20441,True
+tubed_pump,Wound Dehiscence,20177,True
+tubed_pump,Stroke/CVA,19724,False
+tubed_pump,Death,19431,False
+tubed_pump,Fall,19341,False
+tubed_pump,Heart Failure/Congestive Heart Failure,19037,False
+tubed_pump,Pericardial Effusion,19005,False
+tubed_pump,Peritonitis,18950,False
+tubed_pump,Low Blood Pressure/ Hypotension,18838,False
+tubed_pump,Skin Infection,18386,True
+tubed_pump,Blurred Vision,17473,False
+tubed_pump,Scar Tissue,16646,True
+tubed_pump,Vascular Dissection,16503,False
+tubed_pump,Cardiac Perforation,16468,False
+tubed_pump,Asthma,16436,False
+tubed_pump,Cardiac Arrest,16400,False
+tubed_pump,Perforation,15760,False
+tubed_pump,Blood Loss,15535,False
+tubed_pump,Ambulation or Postural Difficulties,15060,False
+tubed_pump,Chest Pain,15051,False
+tubed_pump,Shaking/Tremors,15023,False
+tubed_pump,Swelling,15000,True
+tubed_pump,Perforation of Vessels,14891,False
+tubed_pump,Post Operative Wound Infection,14772,True
+tubed_pump,Convulsion/Seizure,14767,False
+tubed_pump,Cardiac Tamponade,14732,False
+tubed_pump,Foreign Body Reaction,14651,False
+tubed_pump,Bradycardia,14141,False
+tubed_pump,Syncope/Fainting,13636,False
+tubed_pump,Loss of Range of Motion,13541,False
+tubed_pump,Tachycardia,13524,False
+tubed_pump,Diaphoresis,13276,False
+tubed_pump,Fever,13266,False
+tubed_pump,Disability,13229,False
+tubed_pump,Impaired Healing,13047,False
+tubed_pump,Unspecified Kidney or Urinary Problem,13017,False
+tubed_pump,Heart Block,12834,False
+tubed_pump,Necrosis,12724,False
+tubed_pump,Laceration(s),12589,False
+tubed_pump,Burning Sensation,12430,True
+tubed_pump,Confusion/ Disorientation,12356,False
+tubed_pump,Osteopenia/ Osteoporosis,12283,False
+tubed_pump,Undesired Nerve Stimulation,11980,False
+tubed_pump,Tissue Breakdown,11868,False
+tubed_pump,Malaise,11725,False
+tubed_pump,Purulent Discharge,11667,False
+tubed_pump,Nonunion/Delayed-union Bone Fracture,11446,False
+tubed_pump,Anxiety,11422,False
+tubed_pump,Eye Irritation,11233,True
+tubed_pump,Respiratory Tract Infection,11210,False
+tubed_pump,Hyperplasia,11196,False
+tubed_pump,Incontinence,11147,False
+tubed_pump,Fluid Discharge,10932,False
+tubed_pump,Cough,10121,False
+tubed_pump,Burn(s),10080,True
+tubed_pump,Sinus Perforation,10004,False
+tubed_pump,Itching Sensation,9885,True
+tubed_pump,Rash,9643,True
+tubed_pump,Urinary Tract Infection,9609,False
+tubed_pump,Visual Impairment,9567,False
+tubed_pump,Metal Related Pathology,9545,False
+tubed_pump,Muscle Weakness/Atrophy,9537,False
+tubed_pump,Urinary Incontinence,9474,False
+tubed_pump,"Therapeutic Effects, Unexpected",9470,False
+tubed_pump,Sore Throat,9379,False
+tubed_pump,Medical device site infection,9219,False
+tubed_pump,Non specific EKG/ECG Changes,9168,False
+tubed_pump,Hemolysis,8759,False
+tubed_pump,Ischemia,8670,False
+tubed_pump,Not Applicable,8495,False
+tubed_pump,Visual Disturbances,8318,False
+tubed_pump,Myocardial Infarction,8198,False
+tubed_pump,Stenosis,8166,False
+tubed_pump,Aortic Valve Insufficiency/ Regurgitation,8140,False
+tubed_pump,Nerve Damage,8094,False
+tubed_pump,Granuloma,7989,False
+tubed_pump,Atrial Fibrillation,7865,False
+tubed_pump,Rupture,7833,False
+tubed_pump,Emotional Changes,7264,False
+tubed_pump,Device Overstimulation of Tissue,7243,False
+tubed_pump,Urinary Frequency / Polyuria,7239,False
+tubed_pump,Skin Irritation,7150,True
+tubed_pump,Polydipsia,7081,False
+tubed_pump,Endocarditis,7061,False
+tubed_pump,Renal Failure,7002,False
+tubed_pump,Unspecified Heart Problem,6946,False
+tubed_pump,Aortic Valve Stenosis,6929,False
+tubed_pump,Failure to Anastomose,6794,False
+tubed_pump,Urinary Retention,6792,False
+tubed_pump,High Blood Pressure/ Hypertension,6783,False
+tubed_pump,Distress,6585,False
+tubed_pump,Ventricular Fibrillation,6569,False
+tubed_pump,Pneumothorax,6474,False
+tubed_pump,Tooth Fracture,6395,False
+tubed_pump,Test Result,6321,False
+tubed_pump,"Therapeutic Response, Decreased",6209,False
+tubed_pump,Muscular Rigidity,5996,False
+tubed_pump,Mitral Valve Insufficiency/ Regurgitation,5900,False
+tubed_pump,Aneurysm,5871,False
+tubed_pump,Breast Discomfort/Pain,5709,False
+tubed_pump,Bruise/Contusion,5554,False
+tubed_pump,Pneumonia,5513,False
+tubed_pump,Low Oxygen Saturation,5481,False
+tubed_pump,"Complaint, Ill-Defined",5439,False
+tubed_pump,Thrombosis,5397,False
+tubed_pump,Asystole,5242,False
+tubed_pump,Respiratory Failure,5211,False
+tubed_pump,Synovitis,5137,False
+tubed_pump,Sleep Dysfunction,5093,False
+tubed_pump,Internal Organ Perforation,5040,False
+tubed_pump,Intracranial Hemorrhage,4949,False
+tubed_pump,Patient Problem/Medical Problem,4862,False
+tubed_pump,Reaction,4843,False
+tubed_pump,Needle Stick/Puncture,4837,False
+tubed_pump,Bacteremia,4800,False
+tubed_pump,Embolism/Embolus,4800,False
+tubed_pump,Pulmonary Embolism,4788,False
+tubed_pump,Unintended Extubation,4774,False
+tubed_pump,Valvular Insufficiency/ Regurgitation,4748,False
+tubed_pump,Nodule,4696,False
+tubed_pump,Edema,4628,False
+tubed_pump,Limb Fracture,4573,False
+tubed_pump,Uterine Perforation,4569,False
+tubed_pump,Cyst(s),4513,False
+tubed_pump,Clinical Endoleak,4506,False
+tubed_pump,Diarrhea,4426,False
+tubed_pump,Cramp(s) /Muscle Spasm(s),4348,False
+tubed_pump,Local Reaction,4284,False
+tubed_pump,Cerebrospinal Fluid Leakage,4077,False
+tubed_pump,Limited Mobility Of The Implanted Joint,4077,False
+tubed_pump,Thrombus,4060,False
+tubed_pump,Cellulitis,4022,False
+tubed_pump,Cognitive Changes,3987,False
+tubed_pump,Gastrointestinal Hemorrhage,3972,False
+tubed_pump,Dry Mouth,3970,False
+tubed_pump,Weight Changes,3914,False
+tubed_pump,Ischemia Stroke,3883,False
+tubed_pump,Unspecified Hepatic or Biliary Problem,3854,False
+tubed_pump,Depression,3788,False
+tubed_pump,Anemia,3731,False
+tubed_pump,Hematuria,3713,False
+tubed_pump,Twiddlers Syndrome,3669,False
+tubed_pump,Abdominal Distention,3651,False
+tubed_pump,Dehydration,3623,False
+tubed_pump,Halo,3614,False
+tubed_pump,Lethargy,3551,False
+tubed_pump,Swollen Lymph Nodes/Glands,3507,False
+tubed_pump,Intraocular Pressure Increased,3495,False
+tubed_pump,Hydrocephalus,3484,False
+tubed_pump,Occlusion,3463,False
+tubed_pump,Paralysis,3444,False
+tubed_pump,Blister,3434,True
+tubed_pump,Constipation,3318,False
+tubed_pump,Capsular Bag Tear,3305,False
+tubed_pump,Chills,3293,False
+tubed_pump,Calcium Deposits/Calcification,3255,False
+tubed_pump,Air Embolism,3195,False
+tubed_pump,Thromboembolism,3125,False
+tubed_pump,Aseptic loosening,3117,False
+tubed_pump,Paresthesia,3116,False
+tubed_pump,Pseudoaneurysm,3090,False
+tubed_pump,Tooth Loss,3051,False
+tubed_pump,"Convulsion, Clonic",2945,False
+tubed_pump,Syncope,2941,False
+tubed_pump,Chronic Obstructive Pulmonary Disease (COPD),2936,False
+tubed_pump,Presyncope,2936,False
+tubed_pump,Eye Injury,2915,False
+tubed_pump,Head Injury,2847,False
+tubed_pump,Hypoxia,2806,False
+tubed_pump,Pleural Effusion,2775,False
+tubed_pump,Muscle/Tendon Damage,2756,False
+tubed_pump,Dysphagia/ Odynophagia,2721,False
+tubed_pump,Increased Sensitivity,2721,False
+tubed_pump,Hemodynamic instability,2720,False
+tubed_pump,Unspecified Nervous System Problem,2695,False
+tubed_pump,Weakness,2654,False
+tubed_pump,Transient Ischemic Attack,2626,False
+tubed_pump,Seizures,2615,False
+tubed_pump,Micturition Urgency,2590,False
+tubed_pump,Arthralgia,2580,False
+tubed_pump,Restenosis,2577,False
+tubed_pump,Mitral Regurgitation,2545,False
+tubed_pump,Cardiogenic Shock,2542,False
+tubed_pump,Coma,2536,False
+tubed_pump,Partial thickness (Second Degree) Burn,2487,True
+tubed_pump,Extravasation,2450,False
+tubed_pump,Wrinkling,2448,False
+tubed_pump,Aortic Regurgitation,2444,False
+tubed_pump,Extraskeletal ossification,2440,False
+tubed_pump,Heavier Menses,2434,False
+tubed_pump,Drug Resistant Bacterial Infection,2369,False
+tubed_pump,Tricuspid Valve Insufficiency/ Regurgitation,2344,False
+tubed_pump,Physical Asymmetry,2293,False
+tubed_pump,Irritability,2277,False
+tubed_pump,Complete Heart Block,2273,False
+tubed_pump,Angina,2260,False
+tubed_pump,Multiple Organ Dysfunction Syndrome,2232,False
+tubed_pump,Eye Pain,2228,False
+tubed_pump,Dry Eye(s),2217,False
+tubed_pump,Bowel Perforation,2204,False
+tubed_pump,Abrasion,2178,True
+tubed_pump,Fungal Infection,2156,False
+tubed_pump,Irritation,2138,True
+tubed_pump,Ulcer,2137,True
+tubed_pump,Chemical Exposure,2127,False
+tubed_pump,Breast Mass,2120,False
+tubed_pump,Movement Disorder,2116,False
+tubed_pump,Dysphasia,2107,False
+tubed_pump,Unintended Radiation Exposure,2100,False
+tubed_pump,Scarring,2099,True
+tubed_pump,Mitral Valve Stenosis,2085,False
+tubed_pump,Superficial (First Degree) Burn,2077,True
+tubed_pump,Dyspareunia,2066,False
+tubed_pump,Keratitis,1997,False
+tubed_pump,Skin Discoloration,1997,True
+tubed_pump,Septic Shock,1976,False
+tubed_pump,Autoimmune Disorder,1963,False
+tubed_pump,Neurological Deficit/Dysfunction,1933,False
+tubed_pump,Skin Tears,1932,True
+tubed_pump,Lymphoma,1917,False
+tubed_pump,Memory Loss/Impairment,1915,False
+tubed_pump,Cardiovascular Dysfunction/Insufficiency,1901,False
+tubed_pump,Muscle Stimulation,1852,False
+tubed_pump,Liver Damage/Dysfunction,1835,False
+tubed_pump,Hypervolemia,1833,False
+tubed_pump,Skin Erosion,1824,True
+tubed_pump,Neck Pain,1823,False
+tubed_pump,Corneal Edema,1802,False
+tubed_pump,Pressure Sore/Ulcer,1792,True
+tubed_pump,Autoimmune Reaction,1786,False
+tubed_pump,Decreased Appetite,1765,False
+tubed_pump,Epistaxis,1765,False
+tubed_pump,Hearing Impairment,1759,False
+tubed_pump,Pulmonary Dysfunction,1746,False
+tubed_pump,Hot Flashes/Flushes,1717,False
+tubed_pump,Unspecified Vascular Problem,1717,False
+tubed_pump,Heart Failure,1700,False
+tubed_pump,Palpitations,1691,False
+tubed_pump,Sweating,1683,False
+tubed_pump,Joint effusion,1681,False
+tubed_pump,Dysuria,1680,False
+tubed_pump,Neuropathy,1649,False
+tubed_pump,Hemorrhagic Stroke,1637,False
+tubed_pump,Ascites,1625,False
+tubed_pump,Arthritis,1595,False
+tubed_pump,Intimal Dissection,1587,False
+tubed_pump,Great Vessel Perforation,1577,False
+tubed_pump,Prolapse,1576,False
+tubed_pump,Balance Problems,1560,False
+tubed_pump,Sinusitis,1557,False
+tubed_pump,Viral Infection,1555,False
+tubed_pump,Unspecified Musculoskeletal problem,1543,False
+tubed_pump,Unspecified Eye / Vision Problem,1535,False
+tubed_pump,Hypoglycemic Shock,1534,False
+tubed_pump,Abnormal Vaginal Discharge,1531,False
+tubed_pump,Inappropriate Device Stimulation of Tissue,1531,False
+tubed_pump,Genital Bleeding,1527,False
+tubed_pump,Red Eye(s),1511,False
+tubed_pump,Joint Disorder,1501,False
+tubed_pump,Shock,1491,False
+tubed_pump,Sleepiness/Drowsiness/Somnolence,1478,False
+tubed_pump,Exposure to Body Fluids,1470,False
+tubed_pump,Renal Impairment,1463,False
+tubed_pump,Unspecified Gastrointestinal Problem,1438,False
+tubed_pump,Aneurysm expansion,1430,False
+tubed_pump,Endophthalmitis,1426,False
+tubed_pump,Pulmonary Edema,1416,False
+tubed_pump,Aspiration/Inhalation,1396,False
+tubed_pump,Thrombocytopenia,1396,False
+tubed_pump,Paresis,1394,False
+tubed_pump,"Unspecified Mental, Emotional or Behavioral Problem",1394,False
+tubed_pump,Loss of Vision,1379,False
+tubed_pump,Pelvic Inflammatory Disease,1370,False
+tubed_pump,Hair Loss,1363,False
+tubed_pump,Speech Disorder,1342,False
+tubed_pump,Malunion of Bone,1332,False
+tubed_pump,Reocclusion,1326,False
+tubed_pump,Tinnitus,1326,False
+tubed_pump,Corneal Ulcer,1318,True
+tubed_pump,Bronchitis,1311,False
+tubed_pump,Ventricular Tachycardia,1304,False
+tubed_pump,"Vessel Or Plaque, Device Embedded In",1285,False
+tubed_pump,Osteomyelitis,1276,False
+tubed_pump,Eye Burn,1269,True
+tubed_pump,"Infarction, Cerebral",1255,False
+tubed_pump,"Burn, Thermal",1248,True
+tubed_pump,Vasoconstriction,1206,False
+tubed_pump,Embolism,1193,False
+tubed_pump,Hemoptysis,1185,False
+tubed_pump,Menstrual Irregularities,1182,False
+tubed_pump,Respiratory Insufficiency,1175,False
+tubed_pump,Skin Burning Sensation,1175,True
+tubed_pump,Toxic Anterior Segment Syndrome (TASS),1171,False
+tubed_pump,Swollen Lymph Nodes,1169,False
+tubed_pump,Spinal Column Injury,1141,False
+tubed_pump,Apnea,1131,False
+tubed_pump,Extubate,1128,False
+tubed_pump,Hip Fracture,1115,False
+tubed_pump,Aortic Insufficiency,1102,False
+tubed_pump,High metal ion levels,1098,False
+tubed_pump,Foreign Body Embolism,1095,False
+tubed_pump,Brain Injury,1091,False
+tubed_pump,Reduced Blood Flow,1082,False
+tubed_pump,Ruptured Aneurysm,1069,False
+tubed_pump,Pancreatitis,1063,False
+tubed_pump,Vertigo,1060,False
+tubed_pump,Periprosthetic fracture,1057,False
+tubed_pump,Sensitivity of Teeth,1057,False
+tubed_pump,Subcutaneous Nodule,1053,False
+tubed_pump,Atrial Flutter,1050,False
+tubed_pump,Full thickness (Third Degree) Burn,1043,True
+tubed_pump,Airway Obstruction,1042,False
+tubed_pump,Breast Cancer,1023,False
+tubed_pump,Discharge,1017,False
+tubed_pump,Lactate Dehydrogenase Increased,1007,False
+tubed_pump,Host-Tissue Reaction,1005,False
+tubed_pump,Subluxation,1005,False
+tubed_pump,Menorrhagia,996,False
+tubed_pump,Foreign Body Sensation in Eye,990,False
+tubed_pump,Muscle Spasm(s),982,False
+tubed_pump,Tingling,951,False
+tubed_pump,Pelvic Pain,944,False
+tubed_pump,"Radiation Exposure, Unintended",930,False
+tubed_pump,"Hemorrhage, Cerebral",929,False
+tubed_pump,"Vascular System (Circulation), Impaired",910,False
+tubed_pump,Eye Infections,901,False
+tubed_pump,Pericarditis,886,False
+tubed_pump,Choking,878,False
+tubed_pump,Twitching,875,True
+tubed_pump,Cardiomyopathy,866,False
+tubed_pump,Heartburn/Indigestion,861,True
+tubed_pump,Intraocular Pressure Decreased,859,False
+tubed_pump,Regurgitation,850,False
+tubed_pump,Joint Impingement,847,False
+tubed_pump,Localized Skin Lesion,841,True
+tubed_pump,Staphylococcus Aureus,830,False
+tubed_pump,Respiratory Arrest,825,False
+tubed_pump,Coagulation Disorder,814,False
+tubed_pump,Infiltration into Tissue,809,False
+tubed_pump,Unequal Limb Length,798,False
+tubed_pump,Hypovolemia,793,False
+tubed_pump,Damage to Ligament(s),787,False
+tubed_pump,Wound Infection,782,True
+tubed_pump,Pulmonary Valve Stenosis,764,False
+tubed_pump,Crushing Injury,731,False
+tubed_pump,Ecchymosis,726,False
+tubed_pump,Aortic dissection,715,False
+tubed_pump,Encephalopathy,712,False
+tubed_pump,Fallopian Tube Perforation,706,False
+tubed_pump,Transvalvular Pressure Gradient Increased,706,False
+tubed_pump,Limb Pain,705,False
+tubed_pump,Breast Implant Associated Anaplastic Large Cell Lymphoma (BIA ALCL),704,False
+tubed_pump,Hemothorax,694,False
+tubed_pump,Cataract,688,False
+tubed_pump,Excessive Tear Production,686,False
+tubed_pump,Abdominal Cramps,683,False
+tubed_pump,Uveitis,683,False
+tubed_pump,Electrolyte Imbalance,677,False
+tubed_pump,Spinal Cord Injury,676,False
+tubed_pump,Back pain,670,False
+tubed_pump,Corneal Abrasion,653,True
+tubed_pump,Meningitis,649,False
+tubed_pump,Toxicity,644,False
+tubed_pump,Peritoneal effluent abnormal,636,False
+tubed_pump,Urticaria,636,True
+tubed_pump,Myalgia,635,False
+tubed_pump,Alteration In Body Temperature,631,False
+tubed_pump,Overdose,631,False
+tubed_pump,Hyphema,617,False
+tubed_pump,Sexual Dysfunction,609,False
+tubed_pump,Conjunctivitis,599,False
+tubed_pump,Alteration in Body Temperature,590,False
+tubed_pump,Bone Notching,584,False
+tubed_pump,Hypoesthesia,584,False
+tubed_pump,Pallor,579,False
+tubed_pump,Dyskinesia,571,True
+tubed_pump,"Insufficiency, Valvular",566,False
+tubed_pump,Sneezing,566,False
+tubed_pump,Coronary obstruction/occlusion,559,False
+tubed_pump,Ptosis,558,False
+tubed_pump,Skin Inflammation,555,True
+tubed_pump,Increased Intra-Peritoneal Volume (IIPV),549,False
+tubed_pump,Melena,548,False
+tubed_pump,Vitrectomy,541,False
+tubed_pump,Solid Tumor,525,False
+tubed_pump,Bruxism,523,False
+tubed_pump,Hypoventilation,523,False
+tubed_pump,Cramp(s),520,False
+tubed_pump,Decreased Respiratory Rate,517,False
+tubed_pump,Respiratory Distress,512,False
+tubed_pump,Skin Disorders,510,True
+tubed_pump,Vertebral Fracture,504,False
+tubed_pump,Fecal Incontinence,503,False
+tubed_pump,Vitreous Floaters,500,False
+tubed_pump,Retroperitoneal Hemorrhage,499,False
+tubed_pump,Cardiac Enzyme Elevation,494,False
+tubed_pump,Low Cardiac Output,494,False
+tubed_pump,Pulmonary Hypertension,494,False
+tubed_pump,Peripheral Edema,493,False
+tubed_pump,Vasculitis,492,False
+tubed_pump,Congestive Heart Failure,481,False
+tubed_pump,Liver Failure,481,False
+tubed_pump,Wheezing,480,False
+tubed_pump,Bursitis,476,False
+tubed_pump,Contact Dermatitis,475,True
+tubed_pump,Perforation of Esophagus,465,False
+tubed_pump,Right Ventricular Failure,461,False
+tubed_pump,Intermenstrual Bleeding,457,False
+tubed_pump,Radiolucent Lines,457,False
+tubed_pump,Neuralgia,454,False
+tubed_pump,Arthrofibrosis,451,False
+tubed_pump,Corneal Scar,449,True
+tubed_pump,Corneal Clouding/Hazing,445,False
+tubed_pump,Anaphylactic Shock,443,False
+tubed_pump,Pulmonary Valve Insufficiency/ Regurgitation,441,False
+tubed_pump,Cardiopulmonary Arrest,440,False
+tubed_pump,Nasal Obstruction,437,False
+tubed_pump,Cusp Tear,436,False
+tubed_pump,Cholangitis,433,False
+tubed_pump,Macular Edema,432,False
+tubed_pump,Caustic/Chemical Burns,428,True
+tubed_pump,Diplopia/Double Vision,425,False
+tubed_pump,Iatrogenic Source,423,False
+tubed_pump,Anaplastic Large Cell Lymphoma,420,False
+tubed_pump,Retinal Detachment,419,False
+tubed_pump,Atrial Perforation,411,False
+tubed_pump,Diminished Pulse Pressure,409,False
+tubed_pump,Suicidal Ideation,409,False
+tubed_pump,Administration Site Reaction,407,False
+tubed_pump,Ischemic Heart Disease,398,False
+tubed_pump,Pulmonary Emphysema,398,False
+tubed_pump,Nervous System Injury,396,False
+tubed_pump,Hypopyon,395,False
+tubed_pump,Hemolytic Anemia,393,False
+tubed_pump,Ectopic Pregnancy,392,False
+tubed_pump,Iritis,388,False
+tubed_pump,Adult Respiratory Distress Syndrome,387,False
+tubed_pump,Paraplegia,387,False
+tubed_pump,Aortic Dissection,386,False
+tubed_pump,Joint Contracture,386,False
+tubed_pump,Unspecified Blood or Lymphatic problem,383,False
+tubed_pump,Cerebral Edema,381,False
+tubed_pump,Peeling,377,False
+tubed_pump,Hallucination,374,False
+tubed_pump,Urethral Stenosis/Stricture,370,False
+tubed_pump,Laceration(s) of Esophagus,369,False
+tubed_pump,Corneal Pannus,362,False
+tubed_pump,Difficulty Chewing,360,False
+tubed_pump,Facial Paralysis,358,False
+tubed_pump,Concussion,357,False
+tubed_pump,Underdose,351,False
+tubed_pump,Tricuspid Regurgitation,343,False
+tubed_pump,Cyanosis,336,False
+tubed_pump,Kidney injury,336,False
+tubed_pump,Glaucoma,335,False
+tubed_pump,Fainting,333,False
+tubed_pump,Unspecified Ear or Labyrinth Problem,329,False
+tubed_pump,Reaction to Medicinal Component of Device,327,False
+tubed_pump,Unspecified Reproductive System or Breast Problem,327,False
+tubed_pump,Exsanguination,324,False
+tubed_pump,Hypothermia,323,False
+tubed_pump,Hyporesponsive to stimuli,321,False
+tubed_pump,Hypovolemic Shock,320,False
+tubed_pump,Thyroid Problems,318,False
+tubed_pump,Joint Swelling,316,True
+tubed_pump,Arteriosclerosis/ Atherosclerosis,312,False
+tubed_pump,Flashers,312,False
+tubed_pump,Bowel Burn,311,True
+tubed_pump,Valvular Stenosis,311,False
+tubed_pump,Posterior Capsule Opacification,310,False
+tubed_pump,Unspecified Immune System Problem,307,False
+tubed_pump,Rheumatoid Arthritis,304,False
+tubed_pump,Tissue Irritation,301,True
+tubed_pump,Aspiration Pneumonitis,294,False
+tubed_pump,Corneal Infiltrates,294,False
+tubed_pump,Pregnancy,290,False
+tubed_pump,Ventilator Dependent,290,False
+tubed_pump,Increased Appetite,285,False
+tubed_pump,"Headache, Lumbar Puncture",283,False
+tubed_pump,Claudication,276,False
+tubed_pump,Ear Pain,276,False
+tubed_pump,Retinal Tear,276,False
+tubed_pump,Ear infection,274,False
+tubed_pump,Altered State of Consciousness,270,False
+tubed_pump,Peripheral Nervous Injury,262,False
+tubed_pump,Physical Entrapment,259,False
+tubed_pump,Pulmonary Regurgitation,259,False
+tubed_pump,Increased Respiratory Rate,255,False
+tubed_pump,Photophobia,253,False
+tubed_pump,Decreased Level  of Consciousness,252,False
+tubed_pump,Hyperemia,250,False
+tubed_pump,"Hemorrhage, Subarachnoid",247,False
+tubed_pump,Chest Tightness/Pressure,246,False
+tubed_pump,High White Blood Cell Count,243,False
+tubed_pump,Pharyngitis,239,False
+tubed_pump,Embolus,235,False
+tubed_pump,Intervertebral Disc Compression or Protrusion,235,False
+tubed_pump,Stomach Ulceration,234,True
+tubed_pump,Flatus,233,False
+tubed_pump,Hematemesis,232,False
+tubed_pump,Intraoperative Cardiac Valve Injury,232,False
+tubed_pump,Eczema,231,False
+tubed_pump,Intraoperative Pain,231,False
+tubed_pump,Organ Dehiscence,231,False
+tubed_pump,Partial Hearing Loss,231,False
+tubed_pump,Oversedation,229,False
+tubed_pump,Taste Disorder,228,False
+tubed_pump,Joint locking,226,False
+tubed_pump,Neck Stiffness,225,False
+tubed_pump,Easy Bruising,223,False
+tubed_pump,Multiple Fractures,222,False
+tubed_pump,Extreme Exhaustion,220,False
+tubed_pump,Dementia,218,False
+tubed_pump,"Regurgitation, Valvular",215,False
+tubed_pump,Gastritis,214,False
+tubed_pump,Zonular Dehiscence,213,False
+tubed_pump,Cerebral Ventriculomegaly,209,False
+tubed_pump,Respiratory Acidosis,207,False
+tubed_pump,Tricuspid Valve Stenosis,204,False
+tubed_pump,Awareness During Anesthesia,202,False
+tubed_pump,Exit Block,195,False
+tubed_pump,Hyperpigmentation,194,False
+tubed_pump,Vitreous Hemorrhage,194,False
+tubed_pump,Kidney Infection,193,False
+tubed_pump,Vasospasm,193,False
+tubed_pump,Crepitus,192,False
+tubed_pump,Infectious Otitis Media,191,False
+tubed_pump,Anaphylactoid / Anaphylaxis,190,False
+tubed_pump,Septic loosening,188,False
+tubed_pump,Pregnancy with a Contraceptive Device,185,False
+tubed_pump,Ankylosis,182,False
+tubed_pump,Corneal Perforation,179,False
+tubed_pump,Premature Labor,174,False
+tubed_pump,Hyperextension,173,False
+tubed_pump,Strangulation,173,False
+tubed_pump,Tendinopathy,172,False
+tubed_pump,Erectile Dysfunction,170,False
+tubed_pump,Hyponatremia,170,False
+tubed_pump,Jaundice,169,False
+tubed_pump,Hemostasis,167,False
+tubed_pump,ST Segment Elevation,167,False
+tubed_pump,Feeding Problem,166,False
+tubed_pump,Biliary Leak,164,False
+tubed_pump,Bone Cement Implantation Syndrome,164,False
+tubed_pump,Hyperkalemia,164,False
+tubed_pump,Corneal Decompensation,160,False
+tubed_pump,Disseminated Intravascular Coagulation (DIC),160,False
+tubed_pump,Hiccups,160,False
+tubed_pump,Angioedema,159,False
+tubed_pump,Ectopic Heartbeat,158,False
+tubed_pump,Vitreous Loss,156,False
+tubed_pump,Irregular Pulse,150,False
+tubed_pump,Stomatitis,149,False
+tubed_pump,Pneumoperitoneum,148,False
+tubed_pump,Collapse,147,False
+tubed_pump,Idioventricular Rhythm,146,False
+tubed_pump,Status Epilepticus,146,False
+tubed_pump,"Intraocular Pressure, Delayed, Uncontrolled",145,False
+tubed_pump,Right Ventricular Dysfunction,144,False
+tubed_pump,Hyperbilirubinemia,143,False
+tubed_pump,Dural Tear,142,False
+tubed_pump,Aphonia,141,False
+tubed_pump,Bronchospasm,141,False
+tubed_pump,Nasal congestion,140,False
+tubed_pump,Upper Respiratory Tract Injury,140,False
+tubed_pump,"Reaction, Injection Site",139,False
+tubed_pump,Graft failure,137,False
+tubed_pump,Hormonal Imbalance,136,False
+tubed_pump,Dry Skin,135,True
+tubed_pump,Ulceration,135,True
+tubed_pump,Delirium,132,False
+tubed_pump,Stacking Breaths,130,False
+tubed_pump,Hypokalemia,126,False
+tubed_pump,Missed Dose,126,False
+tubed_pump,Intra-Abdominal Hemorrhage,124,False
+tubed_pump,Hepatitis,122,False
+tubed_pump,Medical Device Site Inflammation,121,True
+tubed_pump,Pupillary Block,117,False
+tubed_pump,"Hemorrhage, Subdural",116,False
+tubed_pump,Hearing Loss,113,False
+tubed_pump,Intraoperative Cardiac Injury,113,False
+tubed_pump,Toxic Shock Syndrome,113,False
+tubed_pump,Abnormal scarring,112,True
+tubed_pump,Sudden Cardiac Death,112,False
+tubed_pump,Mitral Insufficiency,110,False
+tubed_pump,Contusion,109,False
+tubed_pump,Loss Of Pulse,107,False
+tubed_pump,Skull Fracture,104,False
+tubed_pump,Wheal(s),104,False
+tubed_pump,Abnormal Blood Gases,102,False
+tubed_pump,Arthropathy,101,False
+tubed_pump,Atrial Tachycardia,101,False
+tubed_pump,Loss of fracture reduction,101,False
+tubed_pump,Abortion,100,False
+tubed_pump,"Fracture, Arm",100,False
+tubed_pump,Cartilage damage,98,False
+tubed_pump,Corneal Endothelial Cell Loss,98,False
+tubed_pump,Facial Nerve Paralysis,98,False
+tubed_pump,Liver Laceration(s),98,False
+tubed_pump,Retinal Injury,98,False
+tubed_pump,Infective Keratitis,97,False
+tubed_pump,Intraocular Infection,97,False
+tubed_pump,Voice alteration,97,False
+tubed_pump,Mastoiditis,96,False
+tubed_pump,Raynauds Phenomenon,96,False
+tubed_pump,Connective Tissue Disease,95,False
+tubed_pump,Pulmonary Insufficiency,95,False
+tubed_pump,Misdiagnosis,93,False
+tubed_pump,Overinflation of Lung,93,False
+tubed_pump,Vitreous Detachment,93,False
+tubed_pump,Missing Value Reason,92,False
+tubed_pump,Unintended Loss of Vascular Access,92,False
+tubed_pump,Bronchial Hemorrhage,90,False
+tubed_pump,Subclinical Infection,89,False
+tubed_pump,Peritoneal Laceration(s),88,False
+tubed_pump,Nipple Sensation Changes,85,False
+tubed_pump,Tics/Tremor,85,False
+tubed_pump,Hyperthermia,84,False
+tubed_pump,Upper Respiratory Tract Irritation,84,True
+tubed_pump,Hypothyroidism,83,False
+tubed_pump,Myocarditis,83,False
+tubed_pump,Vitritis,81,False
+tubed_pump,Congenital Defect/Deformity,80,False
+tubed_pump,Deposits,80,False
+tubed_pump,Gastrointestinal Regurgitation,80,False
+tubed_pump,Retinal Hemorrhage,80,False
+tubed_pump,Miscarriage,79,True
+tubed_pump,Corneal Stromal Edema,78,False
+tubed_pump,Hyperventilation,78,False
+tubed_pump,Low White Blood Cell Count,77,False
+tubed_pump,Phototoxicity,77,False
+tubed_pump,Vaginal Mucosa Damage,77,False
+tubed_pump,"Debris, Bone Shedding",75,False
+tubed_pump,Fetal Distress,75,False
+tubed_pump,Blood Protein Abnormal,73,False
+tubed_pump,Chemosis,73,False
+tubed_pump,Lupus,73,False
+tubed_pump,Rectal Anastomotic Leakage,73,False
+tubed_pump,Bronchopneumonia,71,False
+tubed_pump,Double Capsule,71,False
+tubed_pump,Salivary Hypersecretion,71,False
+tubed_pump,Stenosis of the esophagus,71,False
+tubed_pump,Vasodilatation,71,False
+tubed_pump,Cryogenic Burn,70,True
+tubed_pump,Breathing-related sleep disorder,68,False
+tubed_pump,Hypernatremia,68,False
+tubed_pump,Implant site sclerosis,68,False
+tubed_pump,Myocardial Hypertrophy,68,False
+tubed_pump,Bladder Dysfunction,67,False
+tubed_pump,Epilepsy,67,False
+tubed_pump,Radiation Burn,67,True
+tubed_pump,Sedation,67,False
+tubed_pump,"Therapeutic Response, Increased",67,False
+tubed_pump,Choroidal Hemorrhage,65,False
+tubed_pump,Gastroesophageal Burn,65,True
+tubed_pump,Respiratory Distress Syndrome of Newborns,65,False
+tubed_pump,Atrophy,64,False
+tubed_pump,Retinal Degeneration,64,False
+tubed_pump,Immunodeficiency,63,False
+tubed_pump,Spontaneous Abortion,63,False
+tubed_pump,Total Hearing Loss,63,False
+tubed_pump,Biliary Cirrhosis,60,False
+tubed_pump,Unspecified Skin and Subcutaneous Tissue Problem,60,True
+tubed_pump,Encephalitis,59,False
+tubed_pump,Pyogenic Infection,59,False
+tubed_pump,Uremia,58,False
+tubed_pump,High Pulmonary Arterial Wedge Pressure,57,False
+tubed_pump,Rhinitis,57,False
+tubed_pump,Sexually Transmitted Infection,57,False
+tubed_pump,Venipuncture,56,False
+tubed_pump,Infectious Otitis Externa,54,False
+tubed_pump,Intracranial Pressure Increased,54,False
+tubed_pump,Neovascularization,54,False
+tubed_pump,Quadriplegia,54,False
+tubed_pump,Compartment syndrome,52,False
+tubed_pump,Dysgeusia,52,False
+tubed_pump,Impotence,51,False
+tubed_pump,Pleural Empyema,51,False
+tubed_pump,Hemarthrosis,50,False
+tubed_pump,Mitral Perforation,50,False
+tubed_pump,Transmissible Spongiform Encephalopathy(TSE),50,False
+tubed_pump,Cholesteatoma,49,False
+tubed_pump,Conjunctival Hemorrhage,49,False
+tubed_pump,Fasciitis,49,False
+tubed_pump,Hypopigmentation,49,False
+tubed_pump,"Shock, Insulin",49,False
+tubed_pump,Abnormal mucus discharge,48,False
+tubed_pump,Bone Shedding Debris,48,False
+tubed_pump,Encephalocele,47,False
+tubed_pump,Interstitial Cystitis,47,False
+tubed_pump,Pneumocephalus,47,False
+tubed_pump,Sjogren's Syndrome,47,False
+tubed_pump,Positive antinuclear antibodies (ANA),46,False
+tubed_pump,Gangrene,45,False
+tubed_pump,Necrosis Of Flap Tissue,45,False
+tubed_pump,Skin Maceration,45,True
+tubed_pump,Cerebral Hyperperfusion Syndrome,44,False
+tubed_pump,"Death, Intrauterine Fetal",44,False
+tubed_pump,Non-malignant Neoplasm,44,False
+tubed_pump,Atherosclerosis,43,False
+tubed_pump,Low Pulmonary Arterial Wedge Pressure,43,False
+tubed_pump,Middle Ear Inflammation,43,True
+tubed_pump,Vaso-Vagal Response,43,False
+tubed_pump,Fibromyositis,42,False
+tubed_pump,Left Ventricular Dysfunction,42,False
+tubed_pump,"Convulsion, Tonic",41,False
+tubed_pump,Optical Nerve Damage,41,False
+tubed_pump,Wound Odor,41,True
+tubed_pump,Colitis,40,False
+tubed_pump,Pulmonary Infarction,40,False
+tubed_pump,Complex regional pain syndrome,39,False
+tubed_pump,Salivary Gland Problem,39,False
+tubed_pump,Transfusion Reaction,39,False
+tubed_pump,UGH (Uveitis Glaucoma Hyphema) Syndrome,39,False
+tubed_pump,Atelectasis,38,False
+tubed_pump,Loose body in joint,37,False
+tubed_pump,Urolithiasis,37,False
+tubed_pump,Cytomegalovirus (CMV) Infection,36,False
+tubed_pump,Increased Level of Consciousness,36,False
+tubed_pump,Tricuspid Insufficiency,36,False
+tubed_pump,Vitamin Deficiency,36,False
+tubed_pump,Eructate,35,False
+tubed_pump,Blood Bicarbonate Decreased,34,False
+tubed_pump,"Hemorrhage, Intraventricular",33,False
+tubed_pump,Hypocalcemia,33,False
+tubed_pump,Premature Menopause,33,False
+tubed_pump,Virus,33,False
+tubed_pump,Cervical Changes,32,False
+tubed_pump,Fungus,32,False
+tubed_pump,Hydronephrosis,32,False
+tubed_pump,Suture Abrasion,32,True
+tubed_pump,Muscle Hypotonia,31,False
+tubed_pump,Cancer Cells Dissemination,30,False
+tubed_pump,High Oxygen Saturation,30,False
+tubed_pump,Peripheral Vascular Disease,30,False
+tubed_pump,"Renal Disease, End Stage",30,False
+tubed_pump,Spinal Arachnoiditis,30,False
+tubed_pump,Corneal Touch,29,False
+tubed_pump,Disc Impingement,29,False
+tubed_pump,Neurogenic Shock,29,False
+tubed_pump,Fecal Urgency,28,False
+tubed_pump,Electro-Mechanical Dissociation,27,False
+tubed_pump,External Prosthetic Device Pain,27,False
+tubed_pump,Myocardial Contusion,27,False
+tubed_pump,Snoring,27,False
+tubed_pump,"Clouding, Central Corneal",26,False
+tubed_pump,Hypercalcemia,26,False
+tubed_pump,Pigment Dispersion Syndrome,26,False
+tubed_pump,Torsades-de-Pointes,26,False
+tubed_pump,Vesicovaginal Fistula,26,False
+tubed_pump,Exostosis (bone),25,False
+tubed_pump,Incompetent Cervix,25,False
+tubed_pump,Choroidal effusion,24,False
+tubed_pump,Hyperesthesia,24,False
+tubed_pump,Hyperthyroidism,24,False
+tubed_pump,Mitral Valve Prolapse,24,False
+tubed_pump,Radiation Overdose,24,False
+tubed_pump,Scar Excision,24,True
+tubed_pump,Sprain,24,False
+tubed_pump,Tactile Disorders,24,False
+tubed_pump,Spinal deformity,23,False
+tubed_pump,Deafness,22,False
+tubed_pump,Left Ventricular Failure,22,False
+tubed_pump,Mediastinal Shift,22,False
+tubed_pump,Administration Site Swelling,21,True
+tubed_pump,Anoxia,21,False
+tubed_pump,Decreased Peak Expiratory Flow rate,21,False
+tubed_pump,Glossitis,21,False
+tubed_pump,Leiomyosarcoma,21,False
+tubed_pump,MetabolicÂ Acidosis,21,False
+tubed_pump,Peroneal Nerve Palsy,21,False
+tubed_pump,Polymyositis,21,False
+tubed_pump,Psychosis,21,False
+tubed_pump,Radiodermatitis,20,True
+tubed_pump,Swollen Glands,20,False
+tubed_pump,Corneal Epithelial Microcysts,19,False
+tubed_pump,Corneal Thinning,19,False
+tubed_pump,Pupillary Disorder,19,False
+tubed_pump,Rectovaginal Fistula,19,False
+tubed_pump,Reperfusion Injury,19,False
+tubed_pump,Asphyxia,18,False
+tubed_pump,Breath odor,18,False
+tubed_pump,"Infection, Pyrogenic",18,False
+tubed_pump,"Lead(s), Burn(s) From",18,True
+tubed_pump,Mydriasis,18,False
+tubed_pump,Cardiac Septal Defect Residual Shunt,17,False
+tubed_pump,Choroidal detachment,17,False
+tubed_pump,Herpes,17,False
+tubed_pump,Idiopathic Intracranial Hypertension,17,False
+tubed_pump,Nerve Proximity Nos (Not Otherwise Specified),17,False
+tubed_pump,Restless Legs Syndrome,17,False
+tubed_pump,Achalasia,16,False
+tubed_pump,Acoustic Trauma,16,False
+tubed_pump,Cephalohematoma,16,False
+tubed_pump,Missed Abortion,16,False
+tubed_pump,Toxins In Children,16,False
+tubed_pump,Breast Feeding Problem,15,False
+tubed_pump,Forced Expiratory Volume Decreased,15,False
+tubed_pump,"Seizures, Grand-Mal",15,False
+tubed_pump,Bladder Wall Thickening,14,False
+tubed_pump,Microcystic Edema,14,False
+tubed_pump,Suffocation,14,False
+tubed_pump,"Ventricle, Abnormality Of",14,False
+tubed_pump,Acoustic Shock,13,False
+tubed_pump,Hypoxia in Utero,13,False
+tubed_pump,Perineal injury,13,False
+tubed_pump,Reinfusion,13,False
+tubed_pump,Scleroderma,13,False
+tubed_pump,Toxemia,13,False
+tubed_pump,Blood Bicarbonate Increased,12,False
+tubed_pump,Hypertrophy,12,False
+tubed_pump,Infertility,12,False
+tubed_pump,Radiation Sickness Syndrome,12,False
+tubed_pump,"Shock, Postoperative",12,False
+tubed_pump,Vaginal Dryness,12,False
+tubed_pump,"Antibiotics, Reaction To",11,False
+tubed_pump,Breast Neoplasm,11,False
+tubed_pump,Induced Abortion,11,False
+tubed_pump,Left Ventricular Hypertrophy,11,False
+tubed_pump,Phosphene Visualization,11,False
+tubed_pump,R On T Phenomenon,11,False
+tubed_pump,Exercise capacity decreased,10,False
+tubed_pump,"HIV, Human Immunodeficiency Virus",10,False
+tubed_pump,"Infection, Indirect",10,False
+tubed_pump,Mechanical Respiratory Tract Injury,10,False
+tubed_pump,"Seizures, Focal",10,False
+tubed_pump,Ventricular Flutter,10,False
+tubed_pump,Withdrawal Syndrome,10,False
+tubed_pump,Ageusia,9,False
+tubed_pump,Apicectomy,9,False
+tubed_pump,False Lumen Perfusion,9,False
+tubed_pump,Incomplete Induced Abortion,9,False
+tubed_pump,Muscular Tics,9,False
+tubed_pump,Overwear Syndrome,9,False
+tubed_pump,Respiratory Alkalosis,9,False
+tubed_pump,Acetabular protrusion,8,False
+tubed_pump,Apheresis,8,False
+tubed_pump,"Cataract, Induced",8,False
+tubed_pump,Chorioamnionitis,8,False
+tubed_pump,Ear injury,8,False
+tubed_pump,Heat illness,8,False
+tubed_pump,"Hemorrhage, Subgaleal",8,False
+tubed_pump,Hyperphosphatemia,8,False
+tubed_pump,UGH (Uveitis-Glaucoma-Hyphema) Syndrome,8,False
+tubed_pump,Labyrinthitis,7,False
+tubed_pump,"Microcysts, Epithelial",7,False
+tubed_pump,Radiation Underdose,7,False
+tubed_pump,"Seizures, Focal Motor",7,False
+tubed_pump,"Shock, Traumatic",7,False
+tubed_pump,Eye Strain/Fatigue,6,False
+tubed_pump,Fat embolism,6,False
+tubed_pump,Forced Expiratory Volume Increased,6,False
+tubed_pump,"Hemorrhage, Extradural",6,False
+tubed_pump,"Hypoesthesia, Arm/Hand",6,False
+tubed_pump,"Infection, Direct",6,False
+tubed_pump,Low Apgar Score,6,False
+tubed_pump,Nipple Ulceration,6,True
+tubed_pump,"Seizures, Absence",6,False
+tubed_pump,"Arachnoiditis, Spinal",5,False
+tubed_pump,Closed Capsulotomy,5,False
+tubed_pump,Electrocution,5,False
+tubed_pump,"Hypoesthesia, Foot/Leg",5,False
+tubed_pump,Increased Peak Expiratory Flow rate,5,False
+tubed_pump,Nasal Dryness,5,False
+tubed_pump,Neonatal Deformities,5,False
+tubed_pump,Tentorial Tears,5,False
+tubed_pump,Unknown (for use when the patient's condition is not known),5,False
+tubed_pump,Anterior Capsule Opacification,4,False
+tubed_pump,Nail disorder,4,False
+tubed_pump,Neonatal Hearing Impairment,4,False
+tubed_pump,Perinatal Brain Injury,4,False
+tubed_pump,"Shock, Surgical",4,False
+tubed_pump,Administration Site Pain,3,False
+tubed_pump,Arteriosclerosis,3,False
+tubed_pump,Complete Induced Abortion,3,False
+tubed_pump,Decreased Apgar,3,False
+tubed_pump,Optic Nerve Sheath Hemorrhage,3,False
+tubed_pump,"Patch Test, Abnormal Results Of",3,False
+tubed_pump,Right Ventricular Hypertrophy,3,False
+tubed_pump,ST Segment Depression,3,False
+tubed_pump,Sunset Syndrome,3,False
+tubed_pump,Venereal Disease,3,False
+tubed_pump,Allergic reaction,2,True
+tubed_pump,Amnionitis,2,False
+tubed_pump,Cyclitis,2,False
+tubed_pump,Dermatomyositis,2,False
+tubed_pump,First Use Syndrome,2,False
+tubed_pump,Hemoconcentration,2,False
+tubed_pump,"Optical Tissue, Breakdown Of",2,False
+tubed_pump,Therapy/non-surgical treatment/delayed/prolonged,2,False
+tubed_pump,Vasoplegia,2,False
+tubed_pump,Acne,1,False
+tubed_pump,Airway Burns,1,True
+tubed_pump,"Blinking, Excessive",1,False
+tubed_pump,Central Venous Pressure Abnormal,1,False
+tubed_pump,Colostomy,1,False
+tubed_pump,Complete Neonatal Hearing Loss,1,False
+tubed_pump,"Contamination, chemical",1,False
+tubed_pump,Corneal Warpage,1,False
+tubed_pump,Cytomegaloviral Retinitis,1,False
+tubed_pump,"Dementia, Dialysis",1,False
+tubed_pump,"Heart rate, increased",1,False
+tubed_pump,Ileus,1,False
+tubed_pump,Lesion,1,False
+tubed_pump,Liver Contusion,1,False
+tubed_pump,MetabolicÂ Alkalosis,1,False
+tubed_pump,Nonpyrogenic,1,False
+tubed_pump,Other (for use when an appropriate patient code cannot be identified),1,False
+tubed_pump,Periodontal Disease,1,False
+tubed_pump,Rheumatic Heart Disease,1,False
+tubed_pump,Subcutaneous Emphysema,1,False
+tubed_pump,"Toxoplasmosis, Acquired",1,False
+ecg_patch,Unspecified Heart Problem,575,False
+ecg_patch,Skin Inflammation/ Irritation,482,True
+ecg_patch,Hypersensitivity/Allergic reaction,172,True
+ecg_patch,Skin Irritation,122,True
+ecg_patch,Contact Dermatitis,67,True
+ecg_patch,Skin Infection,67,True
+ecg_patch,"No Clinical Signs, Symptoms or Conditions",42,False
+ecg_patch,Blister,32,True
+ecg_patch,Itching Sensation,28,True
+ecg_patch,Insufficient Information,26,False
+ecg_patch,Erythema,23,True
+ecg_patch,Anaphylactoid / Anaphylaxis,20,False
+ecg_patch,Skin Burning Sensation,17,True
+ecg_patch,Rash,13,True
+ecg_patch,Burn(s),11,True
+ecg_patch,Scar Tissue,10,True
+ecg_patch,Pain,9,False
+ecg_patch,Caustic/Chemical Burns,8,True
+ecg_patch,Burning Sensation,7,True
+ecg_patch,Cellulitis,7,False
+ecg_patch,Hemorrhage/Blood Loss/Bleeding,7,False
+ecg_patch,Skin Discoloration,6,True
+ecg_patch,Skin Tears,6,True
+ecg_patch,Superficial (First Degree) Burn,6,True
+ecg_patch,Unspecified Tissue Injury,6,False
+ecg_patch,Arrhythmia,5,False
+ecg_patch,Fluid Discharge,5,False
+ecg_patch,"Appropriate Clinical Signs, Symptoms and Conditions Term/Code Not Available",4,False
+ecg_patch,Bruise/Contusion,4,False
+ecg_patch,No Code Available,4,False
+ecg_patch,Swelling/ Edema,4,True
+ecg_patch,Urticaria,4,True
+ecg_patch,Abnormal scarring,3,True
+ecg_patch,Anaphylactic Shock,2,False
+ecg_patch,Dyspnea,2,False
+ecg_patch,Heart Block,2,False
+ecg_patch,Local Reaction,2,False
+ecg_patch,No Consequences Or Impact To Patient,2,False
+ecg_patch,No Known Impact Or Consequence To Patient,2,False
+ecg_patch,Partial thickness (Second Degree) Burn,2,True
+ecg_patch,Stroke/CVA,2,False
+ecg_patch,Tachycardia,2,False
+ecg_patch,Wound Infection,2,True
+ecg_patch,Anxiety,1,False
+ecg_patch,Atrial Flutter,1,False
+ecg_patch,Blood Loss,1,False
+ecg_patch,Cardiac Arrest,1,False
+ecg_patch,Chest Pain,1,False
+ecg_patch,Cough,1,False
+ecg_patch,Depression,1,False
+ecg_patch,Discomfort,1,False
+ecg_patch,Dizziness,1,False
+ecg_patch,Dry Skin,1,True
+ecg_patch,Full thickness (Third Degree) Burn,1,True
+ecg_patch,Heartburn/Indigestion,1,True
+ecg_patch,Hyperpigmentation,1,False
+ecg_patch,Impaired Healing,1,False
+ecg_patch,Inflammation,1,True
+ecg_patch,Localized Skin Lesion,1,True
+ecg_patch,Loss of consciousness,1,False
+ecg_patch,Nausea,1,False
+ecg_patch,Reaction,1,False
+ecg_patch,Skin Disorders,1,True
+ecg_patch,Syncope/Fainting,1,False
+ecg_patch,Tissue Breakdown,1,False
+ecg_patch,Unspecified Infection,1,False
+ecg_patch,"Ventricle, Abnormality Of",1,False
+ecg_patch,Wheezing,1,False

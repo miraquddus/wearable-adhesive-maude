@@ -67,7 +67,8 @@ def test_analyze_produces_metrics_and_figures(processed, tmp_path):
     assert g["adhesion_coded_pct"] == 10.0          # 10 of 100 per year in the fake data
     assert g["skin_coded_pct"] == 10.0
     assert sum(g["text_sample"]["label_pct"].values()) > 99
-    for f in ("01_coded_shares", "02_adhesion_by_year", "03_narrative_labels", "04_detachment_factors"):
+    assert "n_detachment" in g["text_sample"]
+    for f in ("01_coded_shares", "02_adhesion_by_year", "03_narrative_labels"):  # 04 needs >=20 reports/group
         assert (tmp_path / "figures" / f"{f}.png").exists()
     assert (processed / "labels_keyword.csv").exists()
 

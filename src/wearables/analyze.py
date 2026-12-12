@@ -119,14 +119,25 @@ def analyze(processed: Path, reports_dir: Path) -> dict:
 
     # Figure 2: adhesion-coded reports per year (counts, not rates)
     fig, ax = plt.subplots(figsize=(8, 3.8))
+    import math
+
+    ends = []
     for g in groups:
         d = yearly[yearly.group == g]
         ax.plot(d.year, d.adhesion_coded, color=COLORS[g], linewidth=2, marker="o", markersize=4)
-        last = d.iloc[-1]
-        ax.annotate(NAMES[g], (last.year, last.adhesion_coded), xytext=(6, 0), textcoords="offset points",
-                    fontsize=8, color=TEXT, va="center")
+        ends.append((math.log10(max(d.iloc[-1].adhesion_coded, 1)), g, d.iloc[-1]))
+    # Direct end labels, nudged apart (in log units) so they never overlap.
+    ends.sort()
+    placed: list[float] = []
+    for pos, g, last in ends:
+        if placed and pos - placed[-1] < 0.18:
+            pos = placed[-1] + 0.18
+        placed.append(pos)
+        ax.annotate(NAMES[g], (last.year, last.adhesion_coded), xytext=(last.year + 0.12, 10 ** pos),
+                    textcoords="data", fontsize=8, color=TEXT, va="center")
     ax.set_yscale("symlog", linthresh=10)
-    ax.set_xlim(2018.7, 2027.6)
+    ax.set_xlim(2018.7, 2027.9)
+    ax.set_xticks(range(2019, 2027))
     _style(ax, "Reports coded as detachment or failure to bond, by year received",
            "Counts of reports, not rates; log scale. 2026 is partial (through 30 Nov).")
     ax.grid(axis="y", color=GRID, linewidth=0.8)
@@ -177,17 +188,21 @@ def analyze(processed: Path, reports_dir: Path) -> dict:
     plt.close(fig)
 
     # Figure 4: contributing factors among detachment narratives
-    fac_df = pd.DataFrame({g: metrics["groups"][g].get("text_sample", {}).get("detachment_factor_pct", {}) for g in shown}).T
+    det_n = {g: int(((relevant.group == g) & (relevant["_label"] == "early_detachment")).sum()) for g in shown}
+    for g in shown:
+        metrics["groups"][g].setdefault("text_sample", {})["n_detachment"] = det_n[g]
+    plot_groups = [g for g in shown if det_n[g] >= 20]   # too few reports make percentages meaningless
+    fac_df = pd.DataFrame({g: metrics["groups"][g]["text_sample"]["detachment_factor_pct"] for g in plot_groups}).T
     if not fac_df.empty:
         fig, ax = plt.subplots(figsize=(9, 3.6))
         width = 0.8 / max(len(fac_df.index), 1)
         for i, g in enumerate(fac_df.index):
             xs = [j + i * width for j in range(len(FACTORS))]
-            ax.bar(xs, fac_df.loc[g].fillna(0), width=width * 0.92, color=COLORS[g], label=NAMES[g])
+            ax.bar(xs, fac_df.loc[g].fillna(0), width=width * 0.92, color=COLORS[g], label=f"{NAMES[g]} (n={det_n[g]})")
         ax.set_xticks([j + 0.4 - width / 2 for j in range(len(FACTORS))])
         ax.set_xticklabels([f.replace("_", " ") for f in FACTORS], fontsize=8)
         _style(ax, "Factors mentioned in early-detachment narratives",
-               "% of the group's sampled detachment reports that mention each factor.")
+               "% of the group's sampled detachment reports mentioning each factor; groups with fewer than 20 such reports omitted.")
         ax.grid(axis="y", color=GRID, linewidth=0.8)
         ax.grid(axis="x", visible=False)
         ax.legend(fontsize=8, frameon=False, ncol=3)

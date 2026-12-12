@@ -43,7 +43,8 @@
           "clothing_snag": 0.0
         },
         "detachment_failure_day_median": 7.0,
-        "detachment_failure_day_n": 23
+        "detachment_failure_day_n": 23,
+        "n_detachment": 168
       }
     },
     "cgm_otc": {
@@ -88,7 +89,8 @@
           "clothing_snag": 0.0
         },
         "detachment_failure_day_median": null,
-        "detachment_failure_day_n": 0
+        "detachment_failure_day_n": 0,
+        "n_detachment": 12
       }
     },
     "patch_pump": {
@@ -133,7 +135,8 @@
           "clothing_snag": 0.0
         },
         "detachment_failure_day_median": null,
-        "detachment_failure_day_n": 0
+        "detachment_failure_day_n": 0,
+        "n_detachment": 396
       }
     },
     "tubed_pump": {
@@ -178,7 +181,8 @@
           "clothing_snag": 1.0
         },
         "detachment_failure_day_median": null,
-        "detachment_failure_day_n": 0
+        "detachment_failure_day_n": 0,
+        "n_detachment": 288
       }
     },
     "ecg_patch": {
@@ -223,7 +227,8 @@
           "clothing_snag": 0.0
         },
         "detachment_failure_day_median": 3.0,
-        "detachment_failure_day_n": 3
+        "detachment_failure_day_n": 3,
+        "n_detachment": 11
       }
     }
   },

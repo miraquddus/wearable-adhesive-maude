@@ -70,3 +70,17 @@ def test_analyze_produces_metrics_and_figures(processed, tmp_path):
     for f in ("01_coded_shares", "02_adhesion_by_year", "03_narrative_labels", "04_detachment_factors"):
         assert (tmp_path / "figures" / f"{f}.png").exists()
     assert (processed / "labels_keyword.csv").exists()
+
+
+def test_extract_tolerates_missing_and_null_fields():
+    from wearables.collect import extract
+
+    rec = {"mdr_report_key": "1", "product_problems": ["Break", None], "device": [None],
+           "patient": [None, {"patient_problems": [None, "Rash"]}],
+           "mdr_text": [None, {"text_type_code": None, "text": None},
+                        {"text_type_code": "Description of Event or Problem", "text": "fell off"}]}
+    row = extract(rec, "cgm_rx")
+    assert row["product_problems"] == "Break"
+    assert row["patient_problems"] == "Rash"
+    assert row["narrative"] == "fell off"
+    assert row["brand_name"] == ""

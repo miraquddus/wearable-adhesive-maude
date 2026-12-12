@@ -61,13 +61,13 @@ def quarters() -> list[tuple[str, str]]:
 
 
 def extract(record: dict[str, Any], group: str) -> dict[str, Any]:
-    device = (record.get("device") or [{}])[0]
+    device = (record.get("device") or [{}])[0] or {}
     texts = record.get("mdr_text") or []
 
     def text_of(kind: str) -> str:
-        return " ".join(t.get("text", "") for t in texts if kind in t.get("text_type_code", ""))
+        return " ".join((t.get("text") or "") for t in texts if t and kind in (t.get("text_type_code") or ""))
 
-    patients = record.get("patient") or [{}]
+    patients = [p for p in (record.get("patient") or []) if p]
     patient_problems = sorted({p for pt in patients for p in (pt.get("patient_problems") or []) if p})
     return {
         "mdr_report_key": record.get("mdr_report_key"),
@@ -78,7 +78,7 @@ def extract(record: dict[str, Any], group: str) -> dict[str, Any]:
         "report_source": record.get("report_source_code"),
         "product_code": device.get("device_report_product_code"),
         "brand_name": (device.get("brand_name") or "").strip(),
-        "product_problems": "; ".join(record.get("product_problems") or []),
+        "product_problems": "; ".join(p for p in (record.get("product_problems") or []) if p),
         "patient_problems": "; ".join(patient_problems),
         "narrative": text_of("Description of Event")[:NARRATIVE_CHARS],
         "mfr_narrative": text_of("Manufacturer Narrative")[:NARRATIVE_CHARS],

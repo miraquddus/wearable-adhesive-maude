@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Classify only the first N reports (blank = all)"
+        description: "Classify only the N-report gold sample, stratified by group (blank = all reports)"
         required: false
 permissions:
   contents: write

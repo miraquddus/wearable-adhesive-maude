@@ -86,7 +86,11 @@ def run(client: Any, reports_csv: Path, out_dir: Path, model: str = DEFAULT_MODE
         limit: int | None = None, workers: int = 4) -> Path:
     rows = list(csv.DictReader(reports_csv.open(encoding="utf-8")))
     if limit:
-        rows = rows[:limit]
+        # Use the same stratified, fixed-seed sample as the hand-labeling tool, so a limited
+        # run covers exactly the reports in the gold set.
+        from .label import pick_sample
+
+        rows = pick_sample(rows, limit)
     cache_path = out_dir / "labels_llm.jsonl"
     done = {}
     if cache_path.exists():
@@ -133,7 +137,7 @@ def main() -> None:
     parser.add_argument("--reports", type=Path, default=Path("data/processed/reports_sample.csv"))
     parser.add_argument("--out", type=Path, default=Path("data/processed"))
     parser.add_argument("--model", default=DEFAULT_MODEL)
-    parser.add_argument("--limit", type=int)
+    parser.add_argument("--limit", type=int, help="Classify only the N-report gold sample (same as wearables.label).")
     args = parser.parse_args()
     if not os.environ.get("ANTHROPIC_API_KEY"):
         raise SystemExit("Set ANTHROPIC_API_KEY first.")

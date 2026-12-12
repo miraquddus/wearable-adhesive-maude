@@ -83,3 +83,13 @@ def test_assistant_step_limit_and_history(con):
     client = FakeClient([response(text("ok"))])
     EvidenceAssistant(client, con, model="m").ask("and patches?", history([("q", "a")]))
     assert [m["role"] for m in client.requests[0]["messages"]] == ["user", "assistant", "user"]
+
+
+def test_empty_text_blocks_are_not_sent_back(con):
+    client = FakeClient([
+        response(text(""), tool_use("run_sql", {"sql": "SELECT count(*) FROM reports"})),
+        response(text("done")),
+    ])
+    EvidenceAssistant(client, con, model="m").ask("count?")
+    assistant_turn = client.requests[1]["messages"][-2]
+    assert [b["type"] for b in assistant_turn["content"]] == ["tool_use"]

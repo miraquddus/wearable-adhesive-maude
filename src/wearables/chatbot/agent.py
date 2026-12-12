@@ -90,7 +90,7 @@ class EvidenceAssistant:
             result.steps += 1
             usage = getattr(resp, "usage", None)
             result.tokens += (getattr(usage, "input_tokens", 0) or 0) + (getattr(usage, "output_tokens", 0) or 0)
-            content = [_param(b) for b in resp.content]
+            content = [c for c in (_param(b) for b in resp.content) if c is not None]
             messages.append({"role": "assistant", "content": content})
             calls = [b for b in content if b["type"] == "tool_use"]
             if resp.stop_reason != "tool_use" or not calls:
@@ -108,14 +108,15 @@ class EvidenceAssistant:
         return result
 
 
-def _param(block: Any) -> dict[str, Any]:
+def _param(block: Any) -> dict[str, Any] | None:
     if isinstance(block, dict):
-        return block
+        return block if block.get("type") != "text" or (block.get("text") or "").strip() else None
     if block.type == "text":
-        return {"type": "text", "text": block.text}
+        # The API rejects empty text blocks, so they are dropped from the history.
+        return {"type": "text", "text": block.text} if block.text and block.text.strip() else None
     if block.type == "tool_use":
         return {"type": "tool_use", "id": block.id, "name": block.name, "input": block.input}
-    return {"type": "text", "text": ""}
+    return None
 
 
 def history(turns: list[tuple[str, str]]) -> list[dict[str, Any]]:

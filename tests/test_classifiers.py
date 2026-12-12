@@ -19,6 +19,10 @@ from wearables.label import pick_sample
     ("Removing the adhesive tore skin and caused pain", "removal_injury"),
     ("Sensor gave inaccurate readings", "not_adhesive_related"),
     ("Pod fell off and left a rash", "skin_irritation"),   # skin outcome outranks detachment
+    ("Pus at the site, prescribed antibiotics", "site_infection"),
+    ("Customer reported a skin reaction at the site", "skin_irritation"),
+    ("I was scared the sensor was broken", "not_adhesive_related"),
+    ("burning sensation and redness", "skin_irritation"),
 ])
 def test_keyword_labels(text, label):
     assert keywords.classify(text) == label

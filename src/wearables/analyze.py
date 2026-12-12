@@ -25,7 +25,7 @@ COLORS = {"cgm_rx": "#257de0", "cgm_otc": "#f47230", "patch_pump": "#00b894",
           "tubed_pump": "#f2a600", "ecg_patch": "#ee7fac"}
 TEXT, MUTED, GRID = "#191919", "#666666", "#e5e5e5"
 NAMES = {g: v["label"] for g, v in GROUPS.items()}
-SKIN_LABELS = ["skin_irritation", "blister_or_wound", "allergic_reaction", "removal_injury"]
+SKIN_LABELS = ["skin_irritation", "blister_or_wound", "site_infection", "allergic_reaction", "removal_injury"]
 
 
 def keyword_labels(reports: pd.DataFrame) -> pd.DataFrame:
@@ -161,7 +161,7 @@ def analyze(processed: Path, reports_dir: Path) -> dict:
     shown = [g for g in order if g in mix.index]
     left = pd.Series(0.0, index=shown)
     label_colors = {"early_detachment": "#257de0", "skin_irritation": "#f47230", "blister_or_wound": "#ec4647",
-                    "allergic_reaction": "#6a4ce2", "removal_injury": "#00b894", "not_adhesive_related": "#cccccc"}
+                    "site_infection": "#008a17", "allergic_reaction": "#6a4ce2", "removal_injury": "#00b894", "not_adhesive_related": "#cccccc"}
     for lab in LABELS:
         vals = mix.loc[shown, lab]
         ax.barh([NAMES[g] for g in shown], vals, left=left, color=label_colors[lab], height=0.6,

@@ -8,14 +8,15 @@ The gold labels are the reference that both classifiers are scored against, so t
 |---|---|---|
 | `early_detachment` | The device lifted, loosened or fell off before its intended wear period ended, and no skin injury is described. | "sensor fell off on day 4", "pod came off in the shower", "patch would not stay on" |
 | `skin_irritation` | Redness, itching, rash, bumps or irritation at the site, with no blisters or open skin. | "red itchy rash under the adhesive" |
-| `blister_or_wound` | Blisters, open wounds, raw or torn skin, burns, scarring or infection at the site. | "blistered skin", "open sore where the patch was" |
+| `blister_or_wound` | Blisters, open wounds, raw or torn skin, burns or scarring at the site. | "blistered skin", "open sore where the patch was" |
+| `site_infection` | Infection at the insertion or wear site: cellulitis, abscess, pus, or antibiotics given for the site. | "pus at the sensor site, prescribed antibiotics" |
 | `allergic_reaction` | The report itself calls it allergic: allergy, contact dermatitis, hives, or swelling attributed to allergy. | "allergic reaction to the adhesive" |
 | `removal_injury` | Pain or skin damage caused while taking the device or its adhesive off. | "skin came off when removing the sensor" |
 | `not_adhesive_related` | The adhesive or skin words appear, but the problem is something else: sensor readings, needle, software, insertion or packaging. | "sensor inaccurate; skin was fine" |
 
 ### Tie-break rules
 1. **Skin outcome beats detachment.** If the device fell off *and* the skin was injured, label the skin outcome.
-2. **Most severe skin outcome wins:** allergic_reaction (only if stated) > blister_or_wound > removal_injury > skin_irritation.
+2. **Most severe skin outcome wins:** site_infection > allergic_reaction (only if stated) > blister_or_wound > removal_injury > skin_irritation.
 3. **Don't infer allergy.** A rash is `skin_irritation` unless the text says allergy or contact dermatitis.
 4. **Manufacturer boilerplate** ("investigation is ongoing", "no conclusion can be drawn") doesn't change the label. Use what the event description says.
 5. If the narrative is too vague to decide, choose the closest label and note the report key. Don't skip it, because skipping biases the gold set.

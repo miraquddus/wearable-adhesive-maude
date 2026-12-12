@@ -31,7 +31,7 @@ GROUPS: dict[str, dict] = {
     },
     "tubed_pump": {
         "label": "Tubed insulin pump",
-        "search": "device.device_report_product_code:(QFG+LZG+OYC)+NOT+device.brand_name:omnipod",
+        "search": "device.device_report_product_code:(QFG+LZG+OYC)+AND+NOT+device.brand_name:omnipod",
         "wear_days": "2-3 (infusion set)",
         "note": "Pumps worn on a belt with an adhesive infusion set at the skin (Tandem, Medtronic and others).",
     },
@@ -72,7 +72,8 @@ SAMPLE_SEED = 20261212
 LABELS = {
     "early_detachment": "Device lifted, loosened or fell off the skin before the intended wear period ended.",
     "skin_irritation": "Redness, itching, rash or irritation at the device site, without blisters or open wounds.",
-    "blister_or_wound": "Blisters, open wounds, skin tearing, burns, scarring or infection at the device site.",
+    "blister_or_wound": "Blisters, open wounds, skin tearing, burns or scarring at the device site.",
+    "site_infection": "Infection at the insertion or wear site: cellulitis, abscess, pus, or treatment with antibiotics for the site.",
     "allergic_reaction": "Reaction the report explicitly calls allergic (allergy, contact dermatitis, hives, swelling attributed to allergy).",
     "removal_injury": "Pain or skin damage caused while removing the device or its adhesive.",
     "not_adhesive_related": "The adhesion/skin terms appear but the reported problem is something else (sensor error, needle, software, insertion).",

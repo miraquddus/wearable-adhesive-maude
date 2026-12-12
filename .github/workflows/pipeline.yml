@@ -1,5 +1,6 @@
 # Downloads the data from openFDA, runs the keyword baseline and the analysis, and commits
-# the outputs. Runs when the study definition or collector changes, or on demand.
+# the outputs. Runs when the study definition or collector changes, or on demand
+# (Actions tab > data-pipeline > Run workflow). Needs the OPENFDA_API_KEY repository secret.
 name: data-pipeline
 on:
   workflow_dispatch:

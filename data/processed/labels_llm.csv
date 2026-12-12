@@ -1,0 +1,201 @@
+mdr_report_key,llm_label,llm_factors,llm_failure_day,llm_confidence,llm_evidence
+8287669,blister_or_wound,,,high,"""SEVERE BLISTERING SKIN RASH"" when wearing an ADC FreeStyle Libre sensor"
+8289684,skin_irritation,,3,high,"""experienced skin irritation"" after three days of wearing an ADC FreeStyle Libre sensor"
+8290127,skin_irritation,,7,high,"ADVERSE SKIN REACTION AFTER WEARING THE ADC FREESTYLE LIBRE SENSOR FOR 7 DAYS, WITH SYMPTOMS OF SKIN IRRITATION AND A ""RED SPOT"""
+8290177,allergic_reaction,,3,high,CUSTOMER REPORTED ALLERGIC SKIN REACTION ON DAY 3 OF WEAR OF THE ADC FREESTYLE LIBRE SENSOR
+8291107,blister_or_wound,,,medium,ADVERSE SKIN REACTION SYMPTOMS DESCRIBED AS ITCHING AND BURNS AT THE INSERTION SITE
+8291134,site_infection,,,high,"""experienced an infection while wearing an ADC FreeStyle Libre sensor""; customer ""was treated with an unspecified antibiotic"""
+8291151,blister_or_wound,overpatch_or_barrier,3,high,"whenever I put them on, I develop major itching, a rash and blisters... after 3 days I have to remove it"
+8291178,blister_or_wound,,,medium,"""highly inflamed - raw. STILL RED AT THE PRESENT TIME. HE HAD BEEN SUFFERING A HORRIBLE ITCH"""
+8291207,site_infection,,,medium,"""BLISTERED, INFECTED, ITCHY, RED, WEEPING, AND VERY SORE"""
+8291325,skin_irritation,,8,high,"""UPON REMOVAL OF THE SENSOR, CUSTOMER OBSERVED SKIN IRRITATION, REDNESS, AND ITCHING AT THE SENSOR SITE"""
+8293002,skin_irritation,,,high,"""SEVERE SKIN IRRITATION"" while wearing an ADC FreeStyle Libre sensor"
+8293311,skin_irritation,,,medium,"""REDNESS, ITCHING, RAISED SKIN AND SOFT"" AT INSERTION SITE"
+8293326,allergic_reaction,,,medium,CUSTOMER REPORTED EXPERIENCING AN ALLERGIC SKIN REACTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+8293792,blister_or_wound,,2,medium,"skin irritation, redness, itching, and skin scabbing off after wearing the sensor for 2 days"
+8294374,skin_irritation,,7,medium,"ADVERSE SKIN REACTION AFTER WEARING THE ADC FREESTYLE LIBRE FOR 7 DAYS, WITH A SYMPTOM OF ITCHING"
+8294924,not_adhesive_related,,,medium,TIP OF AN ADC FREESTYLE LIBRE SENSOR WAS BROKEN AND REMAINED IN THE SKIN
+8295052,blister_or_wound,,,medium,"""SKIN IRRITATION, REDNESS, ITCHING, AND ¿SKIN PEELS OFF¿"""
+8295241,allergic_reaction,,1,high,"""A CUSTOMER REPORTED AN ALLERGIC REACTION ON DAY 1 OF WEAR OF THE ADC FREESTYLE LIBRE SENSOR."""
+8296715,skin_irritation,overpatch_or_barrier,,high,intense itching under the sensor with slight redness and rash at the insertion site
+8296997,site_infection,,,high,"""the sensor insertion area was found to be infected when the sensor was removed"" with green discharge and ER visit"
+8297018,allergic_reaction,,6,high,"""experienced an allergic skin reaction while wearing an ADC FreeStyle Libre sensor, after 6-days of wear"""
+8297100,allergic_reaction,,4,high,"symptoms of contact allergy, including itching, swelling, and redness"
+8297661,skin_irritation,,6,high,"""BIG ROUND RASH"" at the application site of her ADC FreeStyle Libre sensor after 6 days of wear"
+8297694,skin_irritation,,,medium,"""RED, WET, AND SMELLED"" and HCP prescribed unspecified cortisone cream for treatment"
+8297840,site_infection,,1,medium,"Child customer prescribed FUCIDEN STAPHYCID (fusidic acid, an antibiotic) after sensor fell off with blood around it"
+8619963,site_infection,,,medium,"""CUSTOMER REPORTED EXPERIENCING AN INFECTION DURING 10-DAY WEAR OF THE ADC FREESTYLE LIBRE SENSOR"""
+8620323,site_infection,,7,medium,"redness, itching, blisters and purulent fluid after 7 days of wearing the sensor"
+8620479,skin_irritation,,9,high,"adverse skin reaction after wearing the ADC FreeStyle Libre for 9 days, with symptoms of itching and burning"
+8620525,allergic_reaction,,3,high,A CUSTOMER REPORTED AN ALLERGIC SKIN REACTION ON DAY 3 OF WEAR OF THE ADC FREESTYLE LIBRE SENSOR
+8620527,skin_irritation,,,medium,"""experienced skin irritation at the sensor site and all over the body"""
+8620552,site_infection,,12,high,"""experiencing an infection after wearing the ADC FREESTYLE LIBRE for 12 DAYS"" treated with antiseptic and clarithromycin"
+8621616,skin_irritation,,1,medium,"""adverse skin reaction within a day of applying an ADC FreeStyle Libre sensor"""
+8621695,blister_or_wound,,14,medium,"Adverse skin reaction after wearing the ADC FreeStyle Libre for 14 days, with redness and skin erosion"
+8626101,site_infection,,,high,"experiencing an infection while wearing an ADC FreeStyle Libre sensor; ""small ball of pus"" at the sensor insertion site; prescribed fusidic acid (antibiotic)"
+8626228,allergic_reaction,,8,medium,"""CUSTOMER REPORTED AN ALLERGIC SKIN REACTION OF DAY 8 OF WEAR"""
+8627742,skin_irritation,,4,medium,PATIENT STATED THE SKIN REACTION STARTED 4 DAYS AFTER INSERTION AND IS LOCATED UNDER THE PLASTIC PORTION OF THE SENSOR POD
+8627922,skin_irritation,,14,medium,"""REDNESS AND ITCHING"" at the sensor site on the 14th day of wear"
+8628770,blister_or_wound,,,high,"""ADHESIVE LEFT A VERY BAD CHEMICAL REACTION ON MY SKIN, WITH A RASH AND A BLISTER"""
+8628912,allergic_reaction,,5,high,"""A CUSTOMER REPORTED AN ALLERGIC SKIN REACTION ON DAY 5 OF WEAR OF THE ADC FREESTYLE LIBRE SENSOR"""
+8629630,not_adhesive_related,,,high,A DETACHED AND RETAINED SENSOR WIRE; PROBABLE CAUSE A MISSING SENSOR WIRE
+8629792,site_infection,,,medium,"Redness, soreness, and inflammation; prescribed trimethoprim (oral antibiotic) for treatment"
+8630015,skin_irritation,,,high,CUSTOMER REPORTED OBSERVING REDNESS AND EXPERIENCING ITCHING UPON REMOVAL OF AN ADC FREESTYLE LIBRE SENSOR
+8630532,site_infection,,,high,"CUSTOMER EXPERIENCED AN INFECTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR; PRESCRIBED FUCIDINE 2% (FUSIDIC ACID, AN ANTIBIOTIC)"
+8632049,not_adhesive_related,,,medium,"""A DETACHED AND RETAINED SENSOR WIRE"" with wire pieces found in abdomen on X-ray"
+8632666,skin_irritation,,8,medium,"ADVERSE SKIN REACTION AFTER WEARING THE ADC FREESTYLE LIBRE FOR 8 DAYS, WITH SYMPTOMS OF ITCHING"
+8632862,skin_irritation,,3,medium,"ADVERSE SKIN REACTION AFTER WEARING THE ADC FREESTYLE LIBRE FOR 3 DAYS, WITH SYMPTOMS OF RASH"
+8632891,site_infection,,4,medium,experienced an allergic reaction and infection after wearing the ADC FREESTYLE LIBRE for 4 DAYS
+8633085,allergic_reaction,,4,high,"""experiencing an allergic reaction after 4 days of wearing the ADC FreeStyle Libre sensor"""
+8633199,blister_or_wound,,,medium,"""around the day the monitor lifted off my arm and underneath was a terrible blister or rash"""
+8633818,skin_irritation,,,high,CUSTOMER REPORTED EXPERIENCING AN ADVERSE SKIN IRRITATION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+8832282,site_infection,,,high,"WHEN THE SENSOR WAS REMOVED, THE INSERTION SITE WAS SWOLLEN AND INFECTED... DIAGNOSED WITH CELLULITE"
+8832913,skin_irritation,,7,high,experienced skin irritation while wearing ADC FreeStyle Libre sensors; insertion site notable for redness and buttons after 7-days of wear
+8834223,site_infection,,7,high,SKIN IRRITATION WITH INFECTION AFTER WEARING THE ADC FREESTYLE LIBRE SENSOR FOR 7 DAYS... PROVIDED UNSPECIFIED ANTIBIOTICS FOR TREATMENT
+8836861,removal_injury,,,high,when he removed the sensor... some skin came off with the sensor pod creating a hole the size of a pencil lead and he started bleeding
+8838406,site_infection,,10,medium,"symptoms of bruising, allergic reaction, and infection; HCP prescribed unspecified antibiotic cream"
+8838814,allergic_reaction,,,high,CUSTOMER REPORTED EXPERIENCING AN ALLERGIC SKIN REACTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+8839515,site_infection,,1,medium,"""SKIN RASH WITH A LITTLE PUS COMING OUT"" at sensor site; topical antibiotic Polysporin prescribed"
+8839535,site_infection,,,high,"""REPORTED EXPERIENCING AN INFECTION"" ; healthcare professional prescribed FUSIDIC ACID (ANTIBIOTIC) CREAM"
+8841633,site_infection,,,high,"""REPORTED EXPERIENCING AN INFECTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR""; prescribed fucidin cream and cloxacillin"
+8842201,blister_or_wound,,,medium,"""DARK SENSOR MARK, YELLOWING, LOOSENING SECRETION AND INJURED"""
+8842777,site_infection,,,low,PATIENT NOTICED PAIN AND A THICKNESS BENEATH THE SKIN ON THE INSERTION SITE
+8843356,skin_irritation,,,medium,CUSTOMER REPORTED EXPERIENCING SKIN IRRITATION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+8843357,allergic_reaction,,3,high,"""ALLERGIC SKIN IRRITATION AFTER 3 DAYS OF WEARING AN ADC FREESTYLE LIBRE SENSOR"""
+8843709,skin_irritation,,10,medium,"ADVERSE SKIN REACTION AFTER WEARING THE ADC FREESTYLE LIBRE SENSOR FOR 10 DAYS, WITH SYMPTOM DESCRIBED AS RASH"
+8843772,skin_irritation,,,medium,"""I HAD A SEVERELY RED RASH THAT RESEMBLED A BURN"""
+8843810,skin_irritation,,7,high,ADVERSE SKIN REACTION ON DAY 7 OF WEAR... DESCRIBED SKIN IRRITATION AT THE SENSOR SITE
+8843908,skin_irritation,,1,high,CUSTOMER DESCRIBED SYMPTOMS OF SKIN IRRITATION AT THE SENSOR SITE ON DAY 1 OF WEAR
+8845642,skin_irritation,,,medium,"""suffered the most severe erythematous skin reactions"" with high prednisolone, inpatient admissions"
+8846591,site_infection,,5,high,The patient experienced an abscess on the arm after wearing the sensor for 5-6 days
+8846817,skin_irritation,,14,medium,"ADVERSE SKIN REACTION AFTER 14 DAYS OF WEARING... SWELLING, SKIN REDNESS AND RETINAL ERYTHEMA UNDER THE SENSOR"
+8847638,site_infection,,,high,hard knot type lump with pus at the sensor wire insertion site
+8848684,skin_irritation,,,high,CUSTOMER EXPERIENCED SKIN IRRITATION AND RED MARKS WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+8848750,site_infection,,,medium,"insertion site was notable for the presence of redness, severe purulent discharge and itching"
+8848817,skin_irritation,,1,medium,SKIN REACTION... INSERTION SITE WAS NOTABLE FOR THE PRESENCE OF REDNESS AND VERY ITCHY
+8852309,allergic_reaction,heat_or_humidity;overpatch_or_barrier;water,,high,Physician reported contact dermatitis; customer tested allergic to isobornyl acrylate; red itchy eczema at sensor site
+9168341,allergic_reaction,,,high,"""EXPERIENCE AN ALLERGIC SKIN REACTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR"""
+9169166,blister_or_wound,,,medium,"experiencing symptoms described as itching, burning, vesicles and skin irritation"
+9169293,skin_irritation,,,high,experiencing symptoms described as skin irritation and redness
+9173123,not_adhesive_related,,,high,inaccuracy between the continuous glucose monitor (CGM) reading and the blood glucose (BG) meter reading
+9173391,site_infection,,,medium,"""INFECTION AT SENSOR SITE""; healthcare professional prescribed oral antibiotics and cetirizine"
+9173458,blister_or_wound,,,high,"REDNESS, BLISTER, BURNING SENSATION WITH HUGE BIG SCAR ON HER ARM"
+9174819,blister_or_wound,,,medium,The patient stated they have developed scarring at previous sensor insertion sites
+9175343,site_infection,,,high,DIAGNOSED WITH CELLULITIS AND TREATED WITH AN ANTIBIOTIC
+9175394,site_infection,,5,high,CUSTOMER REPORTED DEVELOPING A STAPH INFECTION WHILE WEARING THE ADC FREESTYLE LIBRE 14 DAY SENSOR
+9176849,site_infection,,,medium,experiencing symptoms described as allergic reaction and infection. Customer had contact with a healthcare provider and received treatment.
+9176994,skin_irritation,,,medium,"ADVERSE SKIN REACTION ... SYMPTOMS DESCRIBED AS ITCHINESS, REDNESS, AND RASH"
+9177056,early_detachment,,2,high,ADC FREESTYLE LIBRE SENSOR DETACHED FROM THE ADHESIVE AFTER 2 DAYS OF WEAR
+9177400,blister_or_wound,overpatch_or_barrier,,medium,"""I GOT CHEMICAL BURNS AND BLISTERS FROM THE ADHESIVE"" after trying manufacturer-recommended additional adhesive"
+9177524,skin_irritation,,,high,"""ITCHING, REDNESS AND SEEPAGE"" with topical steroid prescribed"
+9177525,allergic_reaction,,,high,EXAMINATION WHICH DETERMINED AN ALLERGY TO ISOBORNYL ACRYLATE (IBOA)
+9177531,allergic_reaction,,,high,EXAMINATION WHICH DETERMINED AN ALLERGY TO ISOBORNYL ACRYLATE (IBOA)
+9177542,site_infection,,3,high,REDNESS AND INFECTION AT SENSOR INSERTION SITE; RECEIVED AMOXICILLIN FOR TREATMENT
+9179865,not_adhesive_related,,,high,INACCURACY BETWEEN THE CONTINUOUS GLUCOSE MONITOR (CGM) READING AND THE BLOOD GLUCOSE (BG) METER READING
+9181252,site_infection,,,high,"""experiencing an infection while wearing an ADC Freestyle Libre sensor... pus at the sensor site"""
+9181614,skin_irritation,,,medium,"""SKIN IRRITATION, SWOLLEN, ITCHY AND RED"" at the sensor insertion site"
+9181785,skin_irritation,,,medium,"experienced symptoms described as skin irritation, skin redness, and lymph node"
+9181843,allergic_reaction,overpatch_or_barrier,,medium,"SHE HAS USED THE OVERLAY PATCH IN THE PAST BUT EXPERIENCES ITCHING, A RASH, AND SWOLLEN EYES WITHIN 24-HOUR AFTER PATCH APPLICATION"
+9181892,allergic_reaction,overpatch_or_barrier,,medium,"""experienced an allergic reaction to the over lay patch ... where her eyes were swollen"""
+9181903,not_adhesive_related,,,medium,PATIENT EXPERIENCED A MISSING SENSOR WIRE THAT REQUIRED MEDICAL INTERVENTION
+9181969,allergic_reaction,overpatch_or_barrier,1,medium,"SHE HAS USED THE OVERLAY PATCH IN THE PAST BUT EXPERIENCES ITCHING, A RASH, AND SWOLLEN EYES WITHIN 24-HOUR AFTER PATCH APPLICATION"
+9608619,not_adhesive_related,,,medium,A sensor wire remaining under the skin occurred. No injury or medical intervention was reported.
+9610943,blister_or_wound,overpatch_or_barrier,,high,it burns and leaves a chemical burn on her arm even if she uses a skin barrier; leaves the pt with a scar
+9611587,blister_or_wound,,,low,"""the patient reported that she had scars on her abdomen where her sensor had been inserted"""
+9611952,site_infection,,,high,"redness, pus and blood exuding from the sensor insertion site; diagnosed with an infection and prescribed oral antibiotics"
+9612589,allergic_reaction,,,high,"""experienced symptoms described as an allergic reaction"" and treated with steroid cream"
+9612837,skin_irritation,,,medium,experiencing a skin reaction... symptoms described as itching and red patches around sensor insertion site
+9613167,skin_irritation,,,high,CUSTOMER REPORTED EXPERIENCING A SKIN REACTION AND ITCHING WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+9615700,skin_irritation,,,high,when he removed the sensor patch... he experienced redness and itching at the abdominal patch site
+9615735,skin_irritation,,,low,left abdominal insertion area was significantly swollen the day after the sensor had been inserted
+9615880,not_adhesive_related,,,medium,IT WAS REPORTED THAT A MISSING SENSOR WIRE OCCURRED
+9616351,skin_irritation,,,high,"""RASH AND IT WAS ITCHY"" at the site of a FreeStyle Libre sensor"
+9616832,not_adhesive_related,,,medium,"""the sensor wire detached the same day it was inserted"" and ""transmitter was not fully snapped in"""
+9617627,site_infection,,,medium,received FUCIDIN H CREAM FOR TREATMENT after skin reaction while wearing sensor
+9617680,blister_or_wound,,,high,experienced a rash and blisters at the senor site
+9617681,site_infection,,,high,"symptoms described as itching, redness and pus; received NEBACETIN for treatment"
+9617771,skin_irritation,,,medium,experienced skin irritation and rash at the sensor site
+9622169,site_infection,,,medium,area remained red and firm to the touch; emergency department prescribed oral Keflex four times a day
+9623154,site_infection,,,medium,experienced symptoms described as PUSS and RASH
+9627131,skin_irritation,,,medium,experienced skin irritation at the sensor site
+9627160,skin_irritation,,,high,experienced a rash at the sensor site
+9627174,blister_or_wound,,,medium,"""DEVELOPING SEVERE BURNS / RASH / ITCHING UNDER THE SENSOR"""
+9627198,skin_irritation,,,high,experienced a rash at the sensor site
+9627570,not_adhesive_related,,,high,there was an inaccuracy between the continuous glucose monitor (CGM) reading and the blood glucose (BG) meter reading
+9628211,skin_irritation,,,high,"""PAINFUL, RED, AND ITCHY"" skin reaction while wearing an ADC FreeStyle Libre sensor"
+9629867,site_infection,,,medium,"""skin reaction at the site of the FreeStyle Libre sensor"" and healthcare professional prescribed an unspecified antibiotic as treatment"
+10209479,skin_irritation,,,low,experienced a skin reaction with the use of the ADC FreeStyle Libre sensor
+10210047,blister_or_wound,,,medium,"""symptoms of irritation, itching, and burns"" at the sensor site"
+10210082,site_infection,,,medium,"""ITCHING, SKIN IRRITATION, REDNESS AND PRESENCE OF PUS""; treated with MUPIROCIN CREAM"
+10210196,skin_irritation,,,high,experienced symptoms described as itching and redness at the insertion site
+10210292,site_infection,,,medium,"skin reaction at the site of the ADC FreeStyle Libre sensor, redness and ""lump on arm""; prescribed unspecified antibiotics"
+10214716,blister_or_wound,,,medium,"symptoms described as itching, redness and lesion at the insertion site"
+10214848,site_infection,,,high,experienced infection-like symptoms at the sensor site; prescribed cefalexin for treatment
+10215176,not_adhesive_related,,,medium,an inaccuracy between the continuous glucose monitor (CGM) and the blood glucose (BG) meter occurred
+10215268,blister_or_wound,,,medium,"experienced a skin reaction and ""open wounds"" with the use of the ADC FreeStyle Libre sensor"
+10215384,blister_or_wound,,,high,"""ITCHY WOUNDS UNDER THE SENSOR PATCH... HAD BLISTERS WITH FLUID""; later ""MARKS THAT LOOK LIKE SCAR TISSUE"""
+10215661,removal_injury,overpatch_or_barrier,,medium,when she pulled the patch off quickly as usual the site oozed and bled
+10215855,site_infection,,,medium,"THE CUSTOMER HAD CONTACT WITH A HEALTHCARE PROFESSIONAL, WHO PRESCRIBED CEPHALEXIN AS TREATMENT"
+10217539,not_adhesive_related,,,high,THE FIRST TWO SENSORS FAILED AFTER 15H; SHE MISTOOK THE SCREEN AFTER ACTIVATION
+10218014,blister_or_wound,overpatch_or_barrier,,medium,"""literally 'burning' spots on my arm""; tried barrier wipes and barrier films"
+9910505,skin_irritation,,,high,"experienced a rash, itching, and redness at the sensor site"
+9910579,allergic_reaction,overpatch_or_barrier,,medium,"PATIENT HAD ""CONTACT ALLERGY"" AND ... SKIN REACTIONS FROM THE SENSOR PATCH"
+9916061,site_infection,,,medium,healthcare professional who provided MUPIROCIN TOPICAL ANTIBIOTIC for treatment
+9916462,site_infection,,,medium,Healthcare professional prescribed amoxicillin 500mg (oral antibiotic) and Betadine as treatment for sensor site reaction
+9917395,skin_irritation,,,medium,CUSTOMER REPORTED EXPERIENCING A SKIN REACTION WITH THE USE OF THE ADC FREESTYLE LIBRE SENSOR
+9921083,early_detachment,,,medium,"during a clinical study, the sensor came off early and the sensor wire appeared shorter than usual"
+9921290,skin_irritation,,,medium,A SKIN REACTION AT THE SITE OF THE ADC FREESTYLE LIBRE SENSOR... PRESCRIBED TRIAMCINOLONE ACETONIDE 0.1% CREAM
+9923051,site_infection,,,high,"experienced redness and puss at the sensor site ... prescribed the antibiotic/corticosteroid, Betacorten G (betamethasone/gentamicin) cream"
+9924414,site_infection,,,medium,The customer was prescribed an unspecified antibiotic cream as treatment
+9926102,allergic_reaction,,,low,the patient stated that the skin reaction was a probable allergy to the sensor patch adhesive
+9928286,skin_irritation,,,high,The patient stated a red rash was present at the sensor pod site
+10475075,skin_irritation,,,high,CUSTOMER REPORTED EXPERIENCING A SKIN REACTION AND ITCHING WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR
+10475202,skin_irritation,,,high,experienced itching and redness at the sensor site
+10475386,site_infection,,,high,experienced symptoms described as inflammation and pus at the sensor site; advised to use Cefradine antibiotic
+10475392,site_infection,,,medium,"Swelling, ""knot under the skin,"" and ""bee sting"" feeling; healthcare professional prescribed unspecified antibiotics for treatment"
+10476169,not_adhesive_related,,,high,intermittent inaccuracies between the CGM reading and the BG meter reading
+10476773,site_infection,,,high,"swelling, purulent discharge, and pain at the sensor site; treated with Rinderon-VG (corticosteroid/antibiotic)"
+10476916,skin_irritation,,,medium,"""RED, RASH AND ITCHING"" at insertion site and ""BIG RED CIRCLE"" upon removal"
+10478347,skin_irritation,,,high,"""HAD A SYMPTOM OF IRRITATION AT THE SENSOR SITE AND HAD CONTACT WITH A HEALTHCARE PROVIDER WHO PRESCRIBED HYDROCORTISONE"""
+10480120,site_infection,,,medium,experienced unspecified symptoms suggestive of an infection; prescribed fluclox acillin antibiotic for treatment
+10480659,early_detachment,,8,high,ADC FREESTYLE LIBRE SENSOR FELL OFF AFTER 8 DAYS OF WEAR
+10481980,site_infection,,,high,"""it was discovered that she had developed an abscess at the site"" and abscess lanced by HCP"
+10482559,skin_irritation,,,high,experienced redness and itching at the sensor site
+10482609,site_infection,,,high,"Hard, painful, red bump at insertion site; incision and drainage; oral antibiotics prescribed; site still has pus"
+10482676,site_infection,,,high,the patient stated the reaction consisted of itchiness and an infection; prescribed fluclox acillin oral antibiotic four times a day for 7 days
+10482691,removal_injury,,,medium,THE ADC FREESTYLE LIBRE SENSOR FILAMENT REMAINED IN ARM AFTER SENSOR REMOVAL. THERE WAS PAIN AND BLEEDING
+10482722,blister_or_wound,,,medium,"skin reaction at the site of the ADC FreeStyle Libre sensor, with the symptoms of blisters and itching"
+10482741,blister_or_wound,,1,medium,"noticed a skin reaction on one side of the patch location, with a red irritated rash and blister"
+10483111,blister_or_wound,,,medium,"SKIN REACTION ... SYMPTOMS OF ITCHES, BLISTERS, AND REDNESS"
+10483207,allergic_reaction,,,high,"""experienced an allergic reaction and blisters at the sensor site"""
+10487486,blister_or_wound,,,medium,WHEN THE SENSOR FELL OFF ... IT LEFT A BURN ON HIS ARM THAT WAS OOZING YELLOW PUSS
+10488170,skin_irritation,,,high,"skin reaction at the site of the ADC FreeStyle Libre sensor, with the symptom of irritation"
+10489755,skin_irritation,,,high,"experienced a skin reaction while wearing an ADC FreeStyle Libre sensor and experienced symptoms described as rashes, itching, and severe irritation"
+10491520,skin_irritation,,,high,"""RED, RASH AND ITCHY WHICH WOULD TAKE WEEKS TO GO AWAY"""
+10491612,site_infection,,,medium,"skin reaction at the site of the ADC FreeStyle Libre sensor, with the symptom described as infection"
+10493369,not_adhesive_related,,,high,INACCURACY BETWEEN THE CONTINUOUS GLUCOSE MONITOR (CGM) READING AND THE BLOOD GLUCOSE (BG) METER READING
+10929272,site_infection,overpatch_or_barrier,,medium,"""the abscess was partially drained, and he was treated with antibiotics"""
+10929352,allergic_reaction,,,high,"""THE CUSTOMER EXPERIENCED INSERTION SITE ALLERGY AND HAD CONTACT WITH A HEALTHCARE PROFESSIONAL"""
+10929502,site_infection,,,medium,Healthcare professional prescribed DERMACOMBIN OINTMENT and MUPIROCIN OINTMENT as treatment
+10931018,site_infection,,,high,Customer was seen at a hospital where he/she was diagnosed with an infection and provided unspecified antibiotics for treatment.
+10931404,site_infection,,,medium,received antibiotic cream for treatment
+10931471,skin_irritation,,,medium,"SKIN REACTION WITH THE FREESTYLE LIBRE SENSOR, WITH SYMPTOMS OF BURNING SENSATION, ITCHING, AND SWOLLEN"
+10932163,allergic_reaction,,,medium,"SKIN REACTION... SWELLING, REDNESS, ITCHING, AND LIQUID AT THE SENSOR SITE... PRESCRIBED AN UNSPECIFIED ALLERGY CREAM"
+10932215,skin_irritation,,,medium,"""RED SKIN, ITCHING, HOT, AND A LITTLE PAIN"""
+10935361,not_adhesive_related,,,medium,BROKEN SENSOR WIRE OCCURRED... PATIENT COULD FEEL THE WIRE IN HER SKIN AND THERE WAS A RED BUMP ON HER ARM
+10935435,allergic_reaction,,,medium,"""CONTACT DERMATITIS CAUSED BY GLUCOSE SENSORS"" ; ""suspected allergic contact dermatitis"""
+10935624,not_adhesive_related,,,high,CGM share app stopped giving a reading; monitor indicated it required two calibrations; no readings on mobile app
+10935800,site_infection,,,high,experienced an abscess at the sensor site ... prescribed antibiotics (Pyostacine for 15 days 2x/d)
+10936992,site_infection,,,high,experienced symptoms described as infection and abscess at the sensor site
+10938410,site_infection,,,high,"had a fever, cellulitis, pain, and swelling at the sensor site. The customer required a course of antibiotic"
+10943392,not_adhesive_related,,,high,inaccuracy between the continuous glucose monitor (CGM) reading and the blood glucose (BG) meter reading
+10944826,skin_irritation,,,high,SKIN REACTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR AND EXPERIENCED SYMPTOMS DESCRIBED AS ITCHING AND REDNESS
+10945089,skin_irritation,,,high,EXPERIENCED A SKIN REACTION WHILE WEARING AN ADC FREESTYLE LIBRE SENSOR AND EXPERIENCED SKIN IRRITATION
+10945140,not_adhesive_related,,,high,LOW READINGS ISSUE WAS REPORTED WITH THE ADC FREESTYLE LIBRE 2 SENSOR... DUE TO EXCESS INSULIN FELL OFF A STOOL
+10945519,skin_irritation,,,medium,"SKIN REACTION AT THE SITE OF THE FREESTYLE LIBRE SENSOR, WITH SYMPTOMS OF IRRITATION, REDNESS, ITCHING, AND SWELLING"
+10946372,skin_irritation,,,high,"experienced itching, irritation, and a red spot at the sensor site"
+10953148,site_infection,,,high,"Symptoms of pain, hot to the touch, discharge, ""bad smell""; prescribed MUPIROCIN antibiotic for treatment"
+10953459,allergic_reaction,,,medium,THE PATIENT STATED THEY HAD AN ALLERGIC SKIN REACTION THAT SHE INDICATED WAS DUE TO THE CHANGE IN THE SENSOR PATCH ADHESIVE
+10959723,blister_or_wound,,,high,reporting symptoms described as itching and blistering at the sensor site
+10960193,site_infection,,,medium,"""skin reaction while wearing an ADC Freestyle Libre sensor... received unspecified antibiotic cream for treatment"""
+10960684,site_infection,,,high,the medical team indicated that the site was infected due to a severe rash developing at the insertion site; blood culture positive for staph aureus; treated with three IV antibiotics
